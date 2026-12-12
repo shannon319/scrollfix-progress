@@ -1,0 +1,30 @@
+name: Regenerate progress.md
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/progress.json"
+      - "scripts/build-md.mjs"
+
+permissions:
+  contents: write
+
+jobs:
+  build-md:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/build-md.mjs
+      - name: Commit progress.md if it changed
+        run: |
+          if git diff --quiet -- progress.md; then
+            echo "progress.md is already current"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add progress.md
+          git commit -m "Regenerate progress.md from progress.json"
+          git push

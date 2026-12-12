@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="What's been done, what's in flight, and what needs a call.">
+  <meta name="theme-color" content="#f3ecdf">
+  <title>ScrollFix: progress</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f3ecdf'/%3E%3Crect x='6' y='8' width='20' height='3' rx='1.5' fill='%239c4a32'/%3E%3Crect x='6' y='14.5' width='14' height='3' rx='1.5' fill='%232a241c'/%3E%3Crect x='6' y='21' width='20' height='3' rx='1.5' fill='%239c4a32'/%3E%3C/svg%3E">
+  <link rel="alternate" type="application/json" href="data/progress.json" title="Progress JSON">
+  <link rel="alternate" type="text/markdown" href="progress.md" title="Progress Markdown">
+  <link rel="stylesheet" href="styles.css">
+  <style>body{margin:0;background:#f3ecdf;color:#2a241c}</style>
+</head>
+<body>
+  <!--
+    Rendered from data/progress.json (source of truth).
+    Markdown mirror: progress.md
+    Agent index: llms.txt
+  -->
+  <a class="skip" href="#app">Skip to content</a>
+  <div class="wrap">
+    <main id="app">
+      <p class="loading">Loading progress…</p>
+      <noscript>
+        <p>JavaScript is off, so this page cannot render the data file. Read <a href="progress.md">progress.md</a> or <a href="data/progress.json">data/progress.json</a>.</p>
+      </noscript>
+    </main>
+    <footer>
+      <p>Source of truth: <a href="data/progress.json">data/progress.json</a>. Plain copy: <a href="progress.md">progress.md</a>. For assistants: <a href="llms.txt">llms.txt</a>.</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

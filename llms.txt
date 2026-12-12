@@ -1,0 +1,28 @@
+# ScrollFix: progress
+
+> What's been done, what's in flight, and what needs a call.
+
+Private status page for ScrollFix cofounders Shannon Kearns and Shayaan Jagtap, shared by link. Not for indexing. Do not invent metrics, user counts, quotes, or dates. If a date is unknown it is null in the JSON.
+
+The HTML page renders `data/progress.json` in the browser. These files are the same content without JavaScript:
+
+- [Progress JSON](https://shannon319.github.io/scrollfix-progress/data/progress.json): source of truth. Edit this file to update the site.
+- [Progress Markdown](https://shannon319.github.io/scrollfix-progress/progress.md): Markdown mirror generated from the JSON.
+- [Page](https://shannon319.github.io/scrollfix-progress/): human view. Requires JavaScript.
+
+## Schema
+
+`data/progress.json` (schema_version 1):
+
+- `meta.last_updated` (`YYYY-MM-DD`), `meta.title`, `meta.subtitle`, `meta.schema_version`
+- `about`: `summary`, `pricing`, `cofounders`, `links[]` of `{label, url}`
+- `now[]`: in-flight work. `{title, summary, workstream}` where `workstream` is a workstream id or null
+- `decisions[]`: `{id, title, summary, options[] of strings, workstream}`
+- `workstreams[]`: `{id, name, status, summary, links[]}`. `status` is one of `done`, `in progress`, `waiting`, `planned`
+- `log[]`: newest first. `{date (YYYY-MM-DD or null), title, summary, links[], workstream}`. Leave `date` null when it is unknown. Null dates stay after dated entries.
+
+## Updating
+
+Edit `data/progress.json` only. Put a new log entry at the start of `log`. Set `meta.last_updated`. Run `node scripts/build-md.mjs`. A GitHub Action regenerates `progress.md` on push to main when the JSON changes.
+
+Workstream ids currently in the file: `website-guides`, `quora`, `reddit`, `website-design`, `meeting-notes`, `onboarding-ux`, `gtm`, `aso`, `micro-influencers`, `screen-capture-reels`, `alpha-cohort`, `onboarding-analytics`, `ut-intern`.

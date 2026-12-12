@@ -1,0 +1,3 @@
+# Shared by link. Not for search indexes.
+User-agent: *
+Disallow: /
