@@ -260,6 +260,4 @@ footer p { margin: 0; }
 
 @media (max-width: 520px) {
   .wrap { width: min(42rem, calc(100% - 1.5rem)); }
-  .status-filters { width: 100%; }
-  .status-filters button { flex: 1 1 auto; }
 }
