@@ -1,6 +1,6 @@
 <!-- Generated from data/progress.json by scripts/build-md.mjs. Do not edit by hand. -->
 
-# ScrollFix: progress
+# ScrollFix progress
 
 What's been done, what's in flight, and what needs a call.
 
@@ -17,204 +17,204 @@ Cofounders: Shannon Kearns and Shayaan Jagtap. Shayaan built the iPhone app.
 - [App Store](https://apps.apple.com/us/app/scrollfix-hide-shorts-reels/id6812030577)
 - [Website](https://www.scrollfixapp.com/)
 
-## Now
+## Accomplished
 
-### Quora answers
+### Website guides
 
-Workstream: Quora answers (`quora`)
+Dec 12, 2026
 
-Shannon posted the first 3 cofounder answers on 2026-12-12. Revised wording for those 3 is queued: open with the frustration that the platforms profit from short-form, and mention that ads and other distractions are filtered too. New answers go up about every 3 days on a recurring schedule.
+[Website guides](https://www.scrollfixapp.com/guides)
 
-### Reddit posts
+- [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
+- [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
+- [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
+- [Seven-day intentional social media](https://www.scrollfixapp.com/guides/seven-day-intentional-social-media)
+- [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
+- [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
+- [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
+- [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/3)
 
-Workstream: Reddit (`reddit`)
+### Quora
 
-The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.
+Dec 12, 2026
 
-### Homepage headline
-
-Workstream: Website and design (`website-design`)
-
-Options for a new homepage headline were previewed on a Vercel demo of the Figma homepage redesign and are waiting on a pick.
-
-### Content and channel plan
-
-Workstream: GTM strategy (`gtm`)
-
-Next up: plan answer-engine articles at 2 to 3 a week, look at affiliate sites, and explore an X strategy.
-
-## Needs a decision
-
-### Site headline
-
-Id: `site-headline`
-
-Workstream: Website and design (`website-design`)
-
-Options for a new homepage headline were previewed and are waiting on a pick.
-
-## Workstreams
-
-Order is the order in data/progress.json. Status is one of: done, in progress, waiting, planned.
-
-### Website guides (SEO)
-
-- Id: `website-guides`
-- Status: done
-
-Seven rewritten how-to guides were published to scrollfixapp.com on 2026-12-12, on the same URLs: block Instagram Reels on iPhone; filtered browsers vs app blockers; YouTube without recommendations; seven-day intentional social media; hide Instagram Explore and suggested posts; disable YouTube Shorts on iPhone; Screen Time for Reels and Shorts.
-
-Facts were checked against Apple and YouTube help pages. The yearly price is $19.99. A YouTube "text posts" filter claim that isn't in the app was removed. A note was added that Screen Time Time Allowances were formerly App Limits. FAQ schema and "Updated Dec 12, 2026" dates were added.
-
-- [Landing page pull request #3](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/3)
-
-### Quora answers
-
-- Id: `quora`
-- Status: in progress
-
-Researched Quora questions about hiding Reels and Shorts. On 2026-12-12 Shannon posted the first 3 answers as cofounder, with disclosure: how to turn off Instagram Reels; how to turn off YouTube Shorts; and staying in touch after deleting Instagram.
-
-Revised wording for those 3, per Shannon's notes, is queued to apply: open with the frustration that the platforms profit from short-form, and mention that ads and other distractions are filtered too.
-
-New answers go up about every 3 days on a recurring schedule.
+- [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
+- [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
+- [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 
 ### Reddit
 
-- Id: `reddit`
-- Status: in progress
+Dec 12, 2026
 
-On 2026-12-12 Shannon posted as co-founder. The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.
+- [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
+- [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 
-The pricing angle is accessible pricing: $1.99/month or $19.99/year with a free trial, while some competitor apps charge up to $9.99 a month. SocialLite, ScrollGuard, UNDOOMED and LoomWeb also offer monthly plans, so we don't claim competitors lock users into a year.
+### Website design
 
-The r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is the path. r/IPhoneApps doesn't allow promo posts.
-
-- [r/iosapps App Shelf comment](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
-
-### Website and design
-
-- Id: `website-design`
-- Status: waiting
-
-A homepage redesign was done in Figma. A headline preview demo was built on a Vercel preview and is waiting on a pick.
+- Homepage redesign done in Figma
 
 ### Meeting notes
 
-- Id: `meeting-notes`
-- Status: done
+- Granola notes filed to the shared Drive folder
 
-Granola meeting notes were filed to the shared ScrollFix Drive folder.
+## In progress
+
+### Quora
+
+Status: in progress
+
+Three cofounder answers posted Dec 12, with disclosure. Wording revisions are queued. New answers about every 3 days.
+
+- [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
+- [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
+- [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
+- Queued wording: open with platforms profiting from short-form, and mention that ads and other distractions are filtered too
+- New answers about every 3 days
+
+### Reddit
+
+Status: in progress
+
+Shannon posted as co-founder on Dec 12. The App Shelf comment is live. Two posts were removed. Next is karma, then a repost. Sign-in is in progress.
+
+- [r/iosapps App Shelf comment is live](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/SideProject post was removed](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
+- [r/ProductivityApps post was removed (needs 10 karma in that sub)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+- Next: helpful, link-free comments, then repost
+- Sign-in is in progress
+- Accessible pricing: $1.99/month or $19.99/year with a free trial. Some competitor apps charge up to $9.99 a month
+
+## Needs a decision
+
+### Homepage headline
+
+Id: `site-headline`
+
+Workstream: Website design (`website-design`)
+
+Headline options were previewed. A pick is still open.
+
+- Headline options were previewed
+- A pick is still open
+
+## Up next
 
 ### Onboarding UX
 
-- Id: `onboarding-ux`
-- Status: planned
+Status: planned
 
-From the Oct 25 planning notes: an onboarding UX pass covering CTA clarity, trial clarity, plain-language and loading-state copy, and a trial countdown.
+- CTA and trial clarity
+- Plain-language and loading-state copy
+- Trial countdown
 
 ### GTM strategy
 
-- Id: `gtm`
-- Status: planned
+Status: planned
 
-From the Oct 25 planning notes: a loose GTM strategy. Brand story; positioning vs Socialite, ScrollGuard and Undo, which all message around blocking, versus a warm, lightly sarcastic "time reclaimed" angle; and 2 to 3 channels to test first.
+- Brand story
+- Positioning vs Socialite, ScrollGuard, and Undo (they message around blocking; our angle is a warm, lightly sarcastic "time reclaimed")
+- 2 to 3 channels to test first
+- Plan answer-engine articles at 2 to 3 a week
+- Look at affiliate sites
+- Explore an X strategy
 
 ### App Store Optimization
 
-- Id: `aso`
-- Status: planned
+Status: planned
 
-From the Oct 25 planning notes: App Store Optimization. Evaluating the Astro tool, which needs approval since it's paid.
+- Evaluating the Astro tool
+- Needs approval because it is paid
 
 ### Micro-influencers
 
-- Id: `micro-influencers`
-- Status: planned
+Status: planned
 
-From the Oct 25 planning notes: micro-influencers in digital wellness.
+- Digital wellness
 
 ### Screen-capture reels
 
-- Id: `screen-capture-reels`
-- Status: planned
+Status: planned
 
-From the Oct 25 planning notes: simple screen-capture reels.
+- Simple screen-capture reels
 
 ### Alpha cohort
 
-- Id: `alpha-cohort`
-- Status: planned
+Status: planned
 
-From the Oct 25 planning notes: an alpha cohort of 5 to 10 neutral users, run Superhuman-style.
+- 5 to 10 neutral users
+- Run Superhuman-style
 
 ### Onboarding analytics
 
-- Id: `onboarding-analytics`
-- Status: planned
+Status: planned
 
-From the Oct 25 planning notes: an onboarding analytics event plan. RevenueCat is in place, but onboarding events aren't tagged yet.
+- RevenueCat is in place
+- Onboarding events are not tagged yet
 
 ### UT intern program
 
-- Id: `ut-intern`
-- Status: planned
+Status: planned
 
-From the Oct 25 planning notes: exploring a UT intern program.
+- Exploring a UT intern program
 
 ## Activity log
 
 Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.
 
-### 2026-12-12 — Founder posts went up on Reddit
+### 2026-12-12: Founder posts went up on Reddit
 
 Workstream: Reddit (`reddit`)
 
-On 2026-12-12 Shannon posted as co-founder. The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.
+Shannon posted as co-founder. The App Shelf comment is live. The r/SideProject post was removed, likely by a spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator (needs 10 karma in that sub). Next: helpful, link-free comments, then repost. Pricing angle: $1.99/month or $19.99/year with a free trial, while some competitor apps charge up to $9.99 a month.
 
-The pricing angle is accessible pricing: $1.99/month or $19.99/year with a free trial, while some competitor apps charge up to $9.99 a month.
+- [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
+- [r/ProductivityApps post (removed)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 
-- [r/iosapps App Shelf comment](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+### 2026-12-12: Seven how-to guides published
 
-### 2026-12-12 — Seven how-to guides published
+Workstream: Website guides (`website-guides`)
 
-Workstream: Website guides (SEO) (`website-guides`)
+Seven guides published on the same URLs. Facts checked against Apple and YouTube help: yearly price $19.99, a YouTube text-posts filter claim was removed, Time Allowances were formerly App Limits, and FAQ schema plus Updated Dec 12, 2026 dates were added.
 
-Published seven rewritten how-to guides to scrollfixapp.com on the same URLs: block Instagram Reels on iPhone; filtered browsers vs app blockers; YouTube without recommendations; seven-day intentional social media; hide Instagram Explore and suggested posts; disable YouTube Shorts on iPhone; Screen Time for Reels and Shorts.
+- [Guides hub](https://www.scrollfixapp.com/guides)
+- [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
+- [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
+- [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
+- [Seven-day intentional social media](https://www.scrollfixapp.com/guides/seven-day-intentional-social-media)
+- [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
+- [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
+- [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
+- [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/3)
 
-Facts were checked against Apple and YouTube help pages. The yearly price is $19.99. A YouTube "text posts" filter claim that isn't in the app was removed. A note was added that Screen Time Time Allowances were formerly App Limits. FAQ schema and "Updated Dec 12, 2026" dates were added.
+### 2026-12-12: First three Quora answers posted
 
-- [Landing page pull request #3](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/3)
+Workstream: Quora (`quora`)
 
-### 2026-12-12 — First three Quora answers posted
+Shannon posted 3 answers as cofounder, with disclosure. Wording revisions are queued. New answers about every 3 days.
 
-Workstream: Quora answers (`quora`)
+- [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
+- [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
+- [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 
-Shannon posted the first 3 answers as cofounder, with disclosure: how to turn off Instagram Reels; how to turn off YouTube Shorts; and staying in touch after deleting Instagram.
-
-Revised wording for those 3, per Shannon's notes, is queued to apply: open with the frustration that the platforms profit from short-form, and mention that ads and other distractions are filtered too. New answers go up about every 3 days on a recurring schedule.
-
-### 2026-12-12 — Founder-voice Reddit posts drafted
-
-Workstream: Reddit (`reddit`)
-
-Drafted founder-voice posts for r/ProductivityApps, r/SideProject, and the r/iosapps December App Shelf thread.
-
-Three angles: simple setup; flexible pricing at $1.99/month or $19.99/year with a free trial; and keeping friends and DMs instead of deleting the app.
-
-Eligibility: r/ProductivityApps needs 10 karma earned in that sub. The r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is used instead. r/IPhoneApps doesn't allow promo posts.
-
-### 2026-12-12 — Competitor pricing check
+### 2026-12-12: Founder-voice Reddit posts drafted
 
 Workstream: Reddit (`reddit`)
 
-US App Store, Dec 12, 2026: SocialLite, ScrollGuard, UNDOOMED and LoomWeb all also offer monthly plans, so we don't claim competitors lock users into a year.
+Drafted posts for r/ProductivityApps, r/SideProject, and the r/iosapps App Shelf. Angles: simple setup, pricing, and keeping friends and DMs. r/ProductivityApps needs 10 karma in that sub. The main feed needs 300+ karma and 20+ ratings for screen-time apps. r/IPhoneApps doesn't allow promo posts.
+
+### 2026-12-12: Competitor pricing check
+
+Workstream: Reddit (`reddit`)
+
+US App Store, Dec 12, 2026: SocialLite, ScrollGuard, UNDOOMED and LoomWeb also offer monthly plans, so we don't claim competitors lock users into a year.
 
 ### Quora questions researched
 
 Date: none
 
-Workstream: Quora answers (`quora`)
+Workstream: Quora (`quora`)
 
 Researched Quora questions about hiding Reels and Shorts.
 
@@ -224,15 +224,15 @@ Date: none
 
 Workstream: Reddit (`reddit`)
 
-A Reddit comment plan was delivered: helpful comments on older threads that rank for "hide reels".
+Helpful comments on older threads that rank for "hide reels".
 
 ### Homepage redesign and headline preview
 
 Date: none
 
-Workstream: Website and design (`website-design`)
+Workstream: Website design (`website-design`)
 
-A homepage redesign was done in Figma. A headline preview demo was built on a Vercel preview and is waiting on a pick.
+Homepage redesign done in Figma. Headline preview is waiting on a pick.
 
 ### Meeting notes filed
 
@@ -240,7 +240,7 @@ Date: none
 
 Workstream: Meeting notes (`meeting-notes`)
 
-Granola meeting notes were filed to the shared ScrollFix Drive folder.
+Granola meeting notes filed to the shared ScrollFix Drive folder.
 
 ### Open items from the Oct 25 planning notes
 
@@ -248,4 +248,4 @@ Date: none
 
 Workstream: none
 
-Still planned, and tracked as their own workstreams: an onboarding UX pass (CTA clarity, trial clarity, plain-language and loading-state copy, a trial countdown); a loose GTM strategy (brand story, positioning vs Socialite, ScrollGuard and Undo, which all message around blocking, versus a warm, lightly sarcastic "time reclaimed" angle, and 2 to 3 channels to test first); App Store Optimization (evaluating the Astro tool, which needs approval since it's paid); micro-influencers in digital wellness; simple screen-capture reels; an alpha cohort of 5 to 10 neutral users, run Superhuman-style; an onboarding analytics event plan (RevenueCat is in place, but onboarding events aren't tagged yet); exploring a UT intern program.
+Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, screen-capture reels, an alpha cohort, onboarding analytics, and a UT intern program.

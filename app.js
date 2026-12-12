@@ -1,10 +1,33 @@
 "use strict";
 
-const STATUSES = ["done", "in progress", "waiting", "planned"];
+const TABS = [
+  { id: "accomplished", label: "Accomplished" },
+  { id: "in-progress", label: "In progress" },
+  { id: "needs-a-decision", label: "Needs a decision" },
+  { id: "up-next", label: "Up next" },
+  { id: "log", label: "Log" }
+];
+
+const CHIPS = [
+  { id: "done", label: "Done", tab: "accomplished" },
+  { id: "in-progress", label: "In progress", tab: "in-progress" },
+  { id: "needs-a-decision", label: "Needs a decision", tab: "needs-a-decision" },
+  { id: "planned", label: "Planned", tab: "up-next" }
+];
+
+const TAB_IDS = new Set(TABS.map((tab) => tab.id));
+const CHIP_IDS = new Set(CHIPS.map((chip) => chip.id));
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-const state = { status: "all", workstream: "all" };
+const STATUS_BY_CHIP = {
+  done: "done",
+  "in-progress": "in progress",
+  "needs-a-decision": "needs a decision",
+  planned: "planned"
+};
+
 let progress = null;
+let focusOnApply = false;
 
 function esc(value) {
   return String(value ?? "").replace(/[&<>"']/g, (char) => ({
@@ -34,26 +57,28 @@ function safeUrl(url) {
   return null;
 }
 
-function summaryHtml(text) {
-  return String(text ?? "")
-    .trim()
-    .split(/\n{2,}/)
-    .filter(Boolean)
-    .map((paragraph) => `<p>${esc(paragraph)}</p>`)
-    .join("");
+function linkHtml(href, label) {
+  const safe = safeUrl(href);
+  const text = esc(label || href || "Link");
+  if (!safe) return text;
+  const external = new URL(safe).origin !== location.origin;
+  const attrs = external ? ' target="_blank" rel="noopener noreferrer"' : "";
+  return `<a href="${esc(safe)}"${attrs}>${text}</a>`;
 }
 
-function linksHtml(links) {
-  if (!links || !links.length) return "";
-  const items = links.map((link) => {
-    const href = safeUrl(link.url);
-    const label = esc(link.label || link.url || "Link");
-    if (!href) return `<li>${label}</li>`;
-    const external = new URL(href).origin !== location.origin;
-    const attrs = external ? ' target="_blank" rel="noopener noreferrer"' : "";
-    return `<li><a href="${esc(href)}"${attrs}>${label}</a></li>`;
+function bulletsHtml(bullets) {
+  if (!bullets || !bullets.length) return "";
+  const items = bullets.map((bullet) => {
+    const inner = bullet.url ? linkHtml(bullet.url, bullet.text) : esc(bullet.text);
+    return `<li>${inner}</li>`;
   });
-  return `<ul class="links">${items.join("")}</ul>`;
+  return `<ul class="bullets">${items.join("")}</ul>`;
+}
+
+function linksHtml(links, className) {
+  if (!links || !links.length) return "";
+  const items = links.map((link) => `<li>${linkHtml(link.url, link.label)}</li>`);
+  return `<ul class="${className}">${items.join("")}</ul>`;
 }
 
 function workstreamById(id) {
@@ -61,234 +86,195 @@ function workstreamById(id) {
   return (progress.workstreams || []).find((item) => item.id === id) || null;
 }
 
-function statusFor(workstreamId) {
-  return workstreamById(workstreamId)?.status || "";
+function routeFromHash() {
+  const raw = (location.hash || "").replace(/^#/, "");
+  const [tab, filter] = raw.split("/");
+  return {
+    tab: TAB_IDS.has(tab) ? tab : "accomplished",
+    filter: tab === "log" && CHIP_IDS.has(filter) ? filter : ""
+  };
 }
 
-function pill(status) {
-  if (!status) return "";
-  const slug = status.replace(/\s+/g, "-");
-  return `<span class="pill pill-${slug}">${esc(status)}</span>`;
+function chipForTab(tabId) {
+  return CHIPS.find((chip) => chip.tab === tabId)?.id || "";
 }
 
-function attr(name, value) {
-  return ` ${name}="${esc(value || "")}"`;
+function cardHtml(title, extra, body, href) {
+  const heading = href ? linkHtml(href, title) : esc(title);
+  return `<article class="card"><div class="card-top"><h3>${heading}</h3>${extra || ""}</div>${body}</article>`;
 }
 
-function filterAttrs(workstreamId) {
-  return ` data-filter-item${attr("data-workstream", workstreamId || "")}${attr("data-status", statusFor(workstreamId))}`;
+function renderAccomplishments() {
+  const items = progress.accomplishments || [];
+  if (!items.length) return '<p class="empty">Nothing accomplished yet.</p>';
+  return `<div class="stack">${items.map((item) => {
+    const note = item.note ? `<p class="note">${esc(item.note)}</p>` : "";
+    return cardHtml(item.title, note, bulletsHtml(item.bullets), item.href);
+  }).join("")}</div>`;
 }
 
-function readInitialState() {
-  const params = new URLSearchParams(location.search);
-  const status = params.get("status");
-  const workstream = params.get("workstream");
-  if (status && (status === "all" || STATUSES.includes(status))) state.status = status;
-  if (workstream) state.workstream = workstream;
+function renderWorkstreamCards(status) {
+  const items = (progress.workstreams || []).filter((item) => item.status === status);
+  if (!items.length) return '<p class="empty">Nothing here.</p>';
+  return `<div class="stack">${items.map((item) => {
+    const pill = `<span class="pill">${esc(item.status)}</span>`;
+    return cardHtml(item.name, pill, bulletsHtml(item.bullets));
+  }).join("")}</div>`;
 }
 
-function syncUrl() {
-  const params = new URLSearchParams();
-  if (state.status !== "all") params.set("status", state.status);
-  if (state.workstream !== "all") params.set("workstream", state.workstream);
-  const query = params.toString();
-  history.replaceState(null, "", query ? `${location.pathname}?${query}` : location.pathname);
+function renderDecisions() {
+  const items = progress.decisions || [];
+  if (!items.length) return '<p class="empty">Nothing needs a decision.</p>';
+  return `<div class="stack">${items.map((item) => {
+    const body = item.bullets && item.bullets.length
+      ? bulletsHtml(item.bullets)
+      : `<p class="summary">${esc(item.summary || "")}</p>`;
+    return cardHtml(item.title, '<span class="pill">Needs a decision</span>', body);
+  }).join("")}</div>`;
+}
+
+function renderLog(filter) {
+  const status = STATUS_BY_CHIP[filter] || "";
+  const entries = (progress.log || []).filter((entry) => {
+    if (!status) return true;
+    return workstreamById(entry.workstream)?.status === status;
+  });
+  if (!entries.length) return '<p class="empty">Nothing in this filter.</p>';
+  return `<div class="stack">${entries.map((entry) => {
+    const dateLabel = entry.date ? formatDate(entry.date) : "";
+    const time = entry.date && dateLabel
+      ? `<time datetime="${esc(entry.date)}">${esc(dateLabel)}</time>`
+      : "";
+    const name = workstreamById(entry.workstream)?.name;
+    const tag = name ? `<span class="pill">${esc(name)}</span>` : "";
+    const meta = (time || tag) ? `<p class="meta-line">${time}${tag ? ` ${tag}` : ""}</p>` : "";
+    return `<article class="card log-entry">${meta}<h3>${esc(entry.title)}</h3><p class="summary">${esc(entry.summary || "")}</p>${linksHtml(entry.links, "log-links")}</article>`;
+  }).join("")}</div>`;
 }
 
 function render() {
   const meta = progress.meta || {};
-  const title = meta.title || "ScrollFix: progress";
+  const title = meta.title || "ScrollFix progress";
   document.title = title;
+  if (!location.hash) history.replaceState(null, "", "#accomplished");
   const updated = meta.last_updated || "";
   const friendly = formatDate(updated) || updated;
+  const aboutLinks = (progress.about && progress.about.links) || [];
+  const headerLinks = aboutLinks.map((link) => linkHtml(link.url, link.label)).join("");
 
-  const about = progress.about || {};
-  const aboutLinks = linksHtml(about.links || []);
-  const workstreams = progress.workstreams || [];
-  const counts = Object.fromEntries(STATUSES.map((status) => [status, 0]));
-  for (const item of workstreams) {
-    if (counts[item.status] != null) counts[item.status] += 1;
-  }
-  const countLine = STATUSES.map((status) => `${counts[status]} ${status}`).join(" · ");
+  const chips = CHIPS.map((chip) => `<button type="button" data-chip="${esc(chip.id)}">${esc(chip.label)}</button>`).join("");
+  const tabs = TABS.map((tab) => `<button type="button" role="tab" id="tab-${esc(tab.id)}" data-tab="${esc(tab.id)}" aria-controls="panel-${esc(tab.id)}" aria-selected="false">${esc(tab.label)}</button>`).join("");
 
-  const options = ['<option value="all">All workstreams</option>']
-    .concat(workstreams.map((item) => {
-      const selected = item.id === state.workstream ? " selected" : "";
-      return `<option value="${esc(item.id)}"${selected}>${esc(item.name)}</option>`;
-    }))
-    .join("");
-
-  const statusButtons = ['<button type="button" data-status-filter="all">All</button>']
-    .concat(STATUSES.map((status) => `<button type="button" data-status-filter="${esc(status)}">${esc(status)}</button>`))
-    .join("");
-
-  const nowItems = (progress.now || []).map((item) => `
-    <article class="card now-item"${filterAttrs(item.workstream)}>
-      <h3>${esc(item.title)}</h3>
-      <div class="summary">${summaryHtml(item.summary)}</div>
-    </article>`).join("");
-
-  const decisionItems = (progress.decisions || []).map((item) => {
-    const optionsList = (item.options || []).length
-      ? `<p class="label">Options</p><ol class="options">${item.options.map((option) => `<li>${esc(option)}</li>`).join("")}</ol>`
-      : "";
-    return `
-      <article class="card decision" id="${esc(item.id || "")}"${filterAttrs(item.workstream)}>
-        <h3>${esc(item.title)}</h3>
-        <div class="summary">${summaryHtml(item.summary)}</div>
-        ${optionsList}
-      </article>`;
-  }).join("");
-
-  const workstreamItems = workstreams.map((item) => `
-    <article class="card" id="workstream-${esc(item.id)}" data-filter-item data-workstream="${esc(item.id)}" data-status="${esc(item.status)}">
-      <div class="card-head">
-        <h3>${esc(item.name)}</h3>
-        ${pill(item.status)}
-      </div>
-      <div class="summary">${summaryHtml(item.summary)}</div>
-      ${linksHtml(item.links || [])}
-    </article>`).join("");
-
-  const logItems = (progress.log || []).map((item) => {
-    const dateLabel = item.date ? formatDate(item.date) : "";
-    const time = item.date && dateLabel
-      ? `<time datetime="${esc(item.date)}">${esc(dateLabel)}</time>`
-      : "";
-    const name = workstreamById(item.workstream)?.name;
-    const tag = item.workstream
-      ? `<button type="button" class="tag" data-set-workstream="${esc(item.workstream)}">${esc(name || item.workstream)}</button>`
-      : "";
-    const meta = (time || tag) ? `<p class="meta-line">${time}${tag}</p>` : "";
-    return `
-      <article class="card"${filterAttrs(item.workstream)}${attr("data-date", item.date || "")}>
-        ${meta}
-        <h3>${esc(item.title)}</h3>
-        <div class="summary">${summaryHtml(item.summary)}</div>
-        ${linksHtml(item.links || [])}
-      </article>`;
-  }).join("");
+  const panels = [
+    ["accomplished", "Accomplished", renderAccomplishments()],
+    ["in-progress", "In progress", renderWorkstreamCards("in progress")],
+    ["needs-a-decision", "Needs a decision", renderDecisions()],
+    ["up-next", "Up next", renderWorkstreamCards("planned")],
+    ["log", "Log", ""]
+  ].map(([id, label, body]) => `
+    <section class="panel" id="panel-${id}" role="tabpanel" aria-labelledby="tab-${id}" tabindex="-1" hidden>
+      <h2 class="sr-only">${label}</h2>
+      <div data-panel-body="${id}">${body}</div>
+    </section>`).join("");
 
   document.getElementById("app").innerHTML = `
     <header>
-      <h1>${esc(title)}</h1>
-      <p class="subtitle">${esc(meta.subtitle || "")}</p>
-      <p class="updated">Last updated <time datetime="${esc(updated)}">${esc(friendly)}</time></p>
-      <nav class="toc" aria-label="On this page">
-        <a href="#now">Now</a>
-        <a href="#decisions">Needs a decision</a>
-        <a href="#workstreams">Workstreams</a>
-        <a href="#log">Activity log</a>
-      </nav>
-    </header>
-    <aside class="about" id="about">
-      <h2>About</h2>
-      <div class="summary">${summaryHtml(about.summary || "")}</div>
-      ${about.pricing ? `<p><span class="label">Pricing</span>${esc(about.pricing)}</p>` : ""}
-      ${about.cofounders ? `<p><span class="label">Cofounders</span>${esc(about.cofounders)}</p>` : ""}
-      ${aboutLinks}
-    </aside>
-    <div class="filters">
-      <div>
-        <span class="filter-label" id="status-filter-label">Status</span>
-        <div class="status-filters" role="group" aria-labelledby="status-filter-label">${statusButtons}</div>
+      <div class="header-row">
+        <h1>${esc(title)}</h1>
+        <p class="updated">Last updated <time datetime="${esc(updated)}">${esc(friendly)}</time></p>
       </div>
-      <label class="workstream-field">
-        <span>Workstream</span>
-        <select id="workstream-filter">${options}</select>
-      </label>
-    </div>
-    <section class="section" id="now" data-section-items>
-      <h2>Now</h2>
-      <p class="empty" data-empty hidden>Nothing in this filter.</p>
-      ${nowItems || '<p data-inherent-empty>Nothing in flight.</p>'}
-    </section>
-    <section class="section" id="decisions" data-section-items>
-      <h2>Needs a decision</h2>
-      <p class="empty" data-empty hidden>Nothing in this filter.</p>
-      ${decisionItems || '<p data-inherent-empty>Nothing waiting on a decision.</p>'}
-    </section>
-    <section class="section" id="workstreams" data-section-items>
-      <h2>Workstreams</h2>
-      <p class="counts">${esc(countLine)}</p>
-      <p class="empty" data-empty hidden>Nothing in this filter.</p>
-      ${workstreamItems}
-    </section>
-    <section class="section" id="log" data-section-items>
-      <h2>Activity log</h2>
-      <p class="empty" data-empty hidden>Nothing in this filter.</p>
-      ${logItems || '<p data-inherent-empty>No activity yet.</p>'}
-    </section>
+      <p class="header-links">${headerLinks}</p>
+      <div class="chips" role="group" aria-label="Filter by status">${chips}</div>
+      <div class="tabs" role="tablist" aria-label="Sections">${tabs}</div>
+    </header>
+    ${panels}
   `;
+  applyRoute(routeFromHash(), false);
 }
 
-function applyFilter() {
-  const filtering = state.status !== "all" || state.workstream !== "all";
-  document.querySelectorAll("[data-status-filter]").forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.getAttribute("data-status-filter") === state.status));
+function applyRoute(route, focusPanel) {
+  const logBody = document.querySelector('[data-panel-body="log"]');
+  if (logBody) logBody.innerHTML = renderLog(route.filter);
+
+  document.querySelectorAll("[data-tab]").forEach((button) => {
+    const selected = button.getAttribute("data-tab") === route.tab;
+    button.setAttribute("aria-selected", String(selected));
+    button.tabIndex = selected ? 0 : -1;
   });
-  const select = document.getElementById("workstream-filter");
-  if (select && select.value !== state.workstream) {
-    const known = [...select.options].some((option) => option.value === state.workstream);
-    select.value = known ? state.workstream : "all";
-    if (!known) state.workstream = "all";
+
+  const activeChip = route.tab === "log" ? route.filter : chipForTab(route.tab);
+  document.querySelectorAll("[data-chip]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.getAttribute("data-chip") === activeChip));
+  });
+
+  document.querySelectorAll(".panel").forEach((panel) => {
+    panel.hidden = panel.id !== `panel-${route.tab}`;
+  });
+
+  if (focusPanel) {
+    const panel = document.getElementById(`panel-${route.tab}`);
+    if (panel) panel.focus();
   }
+}
 
-  document.querySelectorAll("[data-filter-item]").forEach((item) => {
-    const workstream = item.getAttribute("data-workstream") || "";
-    const status = item.getAttribute("data-status") || "";
-    const workstreamOk = state.workstream === "all" || workstream === state.workstream;
-    const statusOk = state.status === "all" || status === state.status;
-    item.hidden = !(workstreamOk && statusOk);
-  });
-
-  document.querySelectorAll("[data-section-items]").forEach((section) => {
-    const items = [...section.querySelectorAll("[data-filter-item]")];
-    const anyVisible = items.some((item) => !item.hidden);
-    const empty = section.querySelector("[data-empty]");
-    const inherent = section.querySelector("[data-inherent-empty]");
-    if (empty) empty.hidden = !(filtering && items.length > 0 && !anyVisible);
-    if (inherent) inherent.hidden = filtering;
-  });
+function go(hash, focusPanel) {
+  const next = hash.startsWith("#") ? hash : `#${hash}`;
+  focusOnApply = focusPanel;
+  if (location.hash === next) applyRoute(routeFromHash(), focusPanel);
+  else location.hash = next;
 }
 
 function bind() {
   const app = document.getElementById("app");
   app.addEventListener("click", (event) => {
-    const statusButton = event.target.closest("[data-status-filter]");
-    if (statusButton) {
-      state.status = statusButton.getAttribute("data-status-filter");
-      syncUrl();
-      applyFilter();
+    const chip = event.target.closest("[data-chip]");
+    if (chip) {
+      const status = chip.getAttribute("data-chip");
+      const route = routeFromHash();
+      if (route.tab === "log") {
+        go(route.filter === status ? "log" : `log/${status}`, false);
+        return;
+      }
+      const target = CHIPS.find((item) => item.id === status);
+      if (target) go(target.tab, true);
       return;
     }
-    const workstreamButton = event.target.closest("[data-set-workstream]");
-    if (workstreamButton) {
-      state.workstream = workstreamButton.getAttribute("data-set-workstream");
-      state.status = "all";
-      syncUrl();
-      applyFilter();
-    }
+    const tab = event.target.closest("[data-tab]");
+    if (tab) go(tab.getAttribute("data-tab"), true);
   });
-  app.addEventListener("change", (event) => {
-    if (event.target.id !== "workstream-filter") return;
-    state.workstream = event.target.value;
-    syncUrl();
-    applyFilter();
+
+  const tablist = () => app.querySelector('[role="tablist"]');
+  app.addEventListener("keydown", (event) => {
+    if (!event.target.closest("[data-tab]")) return;
+    const buttons = [...app.querySelectorAll("[data-tab]")];
+    const index = buttons.indexOf(event.target);
+    if (index < 0) return;
+    let next = null;
+    if (event.key === "ArrowRight") next = buttons[(index + 1) % buttons.length];
+    if (event.key === "ArrowLeft") next = buttons[(index - 1 + buttons.length) % buttons.length];
+    if (event.key === "Home") next = buttons[0];
+    if (event.key === "End") next = buttons[buttons.length - 1];
+    if (!next) return;
+    event.preventDefault();
+    next.focus();
+    go(next.getAttribute("data-tab"), false);
   });
+  tablist();
 }
 
 async function main() {
   bind();
-  readInitialState();
+  window.addEventListener("hashchange", () => {
+    const focus = focusOnApply;
+    focusOnApply = false;
+    applyRoute(routeFromHash(), focus);
+  });
   const app = document.getElementById("app");
   try {
     const response = await fetch("data/progress.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     progress = await response.json();
-    if (state.workstream !== "all" && !workstreamById(state.workstream)) state.workstream = "all";
     render();
-    applyFilter();
   } catch (error) {
     console.error(error);
     app.innerHTML = `<p class="empty">Could not load progress data.</p><p>Read <a href="progress.md">progress.md</a> or <a href="data/progress.json">data/progress.json</a>.</p>`;

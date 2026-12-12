@@ -8,7 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataPath = join(root, "data", "progress.json");
 const outPath = join(root, "progress.md");
 
-const STATUSES = new Set(["done", "in progress", "waiting", "planned"]);
+const STATUSES = new Set(["done", "in progress", "needs a decision", "planned"]);
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 const errors = [];
@@ -34,6 +34,27 @@ function checkLinks(links, where) {
       errors.push(`${at}.url must start with http:// or https://`);
     }
     return link;
+  }).filter(Boolean);
+}
+
+function checkBullets(bullets, where) {
+  if (bullets == null) return [];
+  if (!Array.isArray(bullets)) {
+    errors.push(`${where}.bullets must be an array`);
+    return [];
+  }
+  return bullets.map((bullet, index) => {
+    const at = `${where}.bullets[${index}]`;
+    if (!isObject(bullet) || typeof bullet.text !== "string" || !bullet.text.trim()) {
+      errors.push(`${at} needs text`);
+      return null;
+    }
+    if (bullet.url != null && bullet.url !== "") {
+      if (typeof bullet.url !== "string" || !/^https?:\/\//.test(bullet.url)) {
+        errors.push(`${at}.url must start with http:// or https://`);
+      }
+    }
+    return bullet;
   }).filter(Boolean);
 }
 
@@ -77,10 +98,11 @@ for (const [index, item] of workstreams.entries()) {
   }
   if (typeof item.name !== "string" || !item.name.trim()) errors.push(`${at}.name is required`);
   if (!STATUSES.has(item.status)) {
-    errors.push(`${at}.status must be one of: done, in progress, waiting, planned`);
+    errors.push(`${at}.status must be one of: done, in progress, needs a decision, planned`);
   }
   if (typeof item.summary !== "string" || !item.summary.trim()) errors.push(`${at}.summary is required`);
   checkLinks(item.links, at);
+  checkBullets(item.bullets, at);
 }
 
 function checkWorkstreamRef(value, where) {
@@ -88,6 +110,20 @@ function checkWorkstreamRef(value, where) {
   if (typeof value !== "string" || !ids.has(value)) {
     errors.push(`${where} workstream "${value}" does not match a workstream id`);
   }
+}
+
+const accomplishments = Array.isArray(data.accomplishments) ? data.accomplishments : [];
+for (const [index, item] of accomplishments.entries()) {
+  const at = `accomplishments[${index}]`;
+  if (!isObject(item) || typeof item.title !== "string") {
+    errors.push(`${at} needs a title`);
+    continue;
+  }
+  if (item.href != null && item.href !== "" && (typeof item.href !== "string" || !/^https?:\/\//.test(item.href))) {
+    errors.push(`${at}.href must start with http:// or https://`);
+  }
+  checkWorkstreamRef(item.workstream, at);
+  checkBullets(item.bullets, at);
 }
 
 const now = Array.isArray(data.now) ? data.now : [];
@@ -98,6 +134,7 @@ for (const [index, item] of now.entries()) {
     continue;
   }
   checkWorkstreamRef(item.workstream, at);
+  checkBullets(item.bullets, at);
   const ws = workstreams.find((entry) => entry.id === item.workstream);
   if (ws && (ws.status === "done" || ws.status === "planned")) {
     warnings.push(`${at} "${item.title}" points at ${ws.id}, which is ${ws.status}`);
@@ -120,6 +157,7 @@ for (const [index, item] of decisions.entries()) {
     errors.push(`${at}.options must be an array of strings`);
   }
   checkWorkstreamRef(item.workstream, at);
+  checkBullets(item.bullets, at);
 }
 
 if (isObject(data.about)) checkLinks(data.about.links, "about");
@@ -141,6 +179,7 @@ for (const [index, item] of log.entries()) {
   if (item.date) previousDate = item.date;
   checkWorkstreamRef(item.workstream, at);
   checkLinks(item.links, at);
+  checkBullets(item.bullets, at);
 }
 
 if (errors.length) {
@@ -153,9 +192,14 @@ function mdText(value) {
   return String(value ?? "").trim();
 }
 
+function bulletLines(bullets) {
+  if (!bullets || !bullets.length) return [];
+  return bullets.map((bullet) => (bullet.url ? `- [${bullet.text}](${bullet.url})` : `- ${bullet.text}`));
+}
+
 function linkLines(links) {
   if (!links || !links.length) return [];
-  return ["", ...links.map((link) => `- [${link.label}](${link.url})`)];
+  return links.map((link) => `- [${link.label}](${link.url})`);
 }
 
 function workstreamLine(id) {
@@ -183,51 +227,61 @@ if (isObject(data.about)) {
   }
 }
 
-lines.push("## Now", "");
-if (!now.length) lines.push("Nothing in flight.", "");
-for (const item of now) {
+lines.push("## Accomplished", "");
+if (!accomplishments.length) lines.push("Nothing accomplished yet.", "");
+for (const item of accomplishments) {
   lines.push(`### ${item.title}`, "");
-  lines.push(workstreamLine(item.workstream), "");
+  if (item.note) lines.push(mdText(item.note), "");
+  if (item.href) lines.push(`[${item.title}](${item.href})`, "");
+  lines.push(...bulletLines(item.bullets), "");
+}
+
+lines.push("## In progress", "");
+const inProgress = workstreams.filter((item) => item.status === "in progress");
+if (!inProgress.length) lines.push("Nothing in progress.", "");
+for (const item of inProgress) {
+  lines.push(`### ${item.name}`, "");
+  lines.push(`Status: ${item.status}`, "");
   lines.push(mdText(item.summary), "");
+  lines.push(...bulletLines(item.bullets), "");
 }
 
 lines.push("## Needs a decision", "");
-if (!decisions.length) lines.push("Nothing waiting on a decision.", "");
+if (!decisions.length) lines.push("Nothing needs a decision.", "");
 for (const item of decisions) {
   lines.push(`### ${item.title}`, "");
   if (item.id) lines.push(`Id: \`${item.id}\``, "");
   lines.push(workstreamLine(item.workstream), "");
   lines.push(mdText(item.summary), "");
+  lines.push(...bulletLines(item.bullets));
   const options = Array.isArray(item.options) ? item.options : [];
   if (options.length) {
-    lines.push("Options:", "");
+    lines.push("", "Options:", "");
     options.forEach((option, index) => lines.push(`${index + 1}. ${option}`));
-    lines.push("");
   }
+  lines.push("");
 }
 
-lines.push("## Workstreams", "");
-lines.push("Order is the order in data/progress.json. Status is one of: done, in progress, waiting, planned.", "");
-for (const item of workstreams) {
+lines.push("## Up next", "");
+const planned = workstreams.filter((item) => item.status === "planned");
+if (!planned.length) lines.push("Nothing planned.", "");
+for (const item of planned) {
   lines.push(`### ${item.name}`, "");
-  lines.push(`- Id: \`${item.id}\``);
-  lines.push(`- Status: ${item.status}`);
-  lines.push("");
-  lines.push(mdText(item.summary));
-  lines.push(...linkLines(item.links));
-  lines.push("");
+  lines.push(`Status: ${item.status}`, "");
+  lines.push(...bulletLines(item.bullets), "");
 }
 
 lines.push("## Activity log", "");
 lines.push("Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.", "");
 if (!log.length) lines.push("No activity yet.", "");
 for (const item of log) {
-  const heading = item.date ? `### ${item.date} — ${item.title}` : `### ${item.title}`;
+  const heading = item.date ? `### ${item.date}: ${item.title}` : `### ${item.title}`;
   lines.push(heading, "");
   if (!item.date) lines.push("Date: none", "");
   lines.push(workstreamLine(item.workstream), "");
   lines.push(mdText(item.summary));
-  lines.push(...linkLines(item.links));
+  const linked = linkLines(item.links);
+  if (linked.length) lines.push("", ...linked);
   lines.push("");
 }
 

@@ -43,15 +43,17 @@ Insert a new object at the **start** of the `log` array (newest first):
 
 ## Schema
 
-`schema_version` is `1`.
+`schema_version` is `2`.
 
 | Field | Shape |
 | --- | --- |
 | `meta` | `title`, `subtitle`, `last_updated` (`YYYY-MM-DD`), `schema_version` |
 | `about` | `summary`, `pricing`, `cofounders`, `links[]` of `{label, url}` |
-| `now[]` | In-flight work: `{title, summary, workstream}` |
-| `decisions[]` | `{id, title, summary, options[] of strings, workstream}` |
-| `workstreams[]` | `{id, name, status, summary, links[]}`. `status` is `done`, `in progress`, `waiting`, or `planned` |
+| `accomplishments[]` | Channel cards: `{id, title, href?, note?, workstream?, bullets[]}` |
+| `bullets[]` | `{text, url?}`. Add `url` whenever a link exists. Keep each card to a short list. |
+| `now[]` | In-flight work: `{title, summary, workstream, bullets?}` |
+| `decisions[]` | `{id, title, summary, options[] of strings, workstream, bullets?}` |
+| `workstreams[]` | `{id, name, status, summary, bullets?, links[]}`. `status` is `done`, `in progress`, `needs a decision`, or `planned` |
 | `log[]` | Newest first: `{date` or `null`, `title`, `summary`, `links[]`, `workstream` or `null}` |
 
-`workstream` values have to match a workstream `id`. The page can filter by status and by workstream. Filtering does not change the file.
+`workstream` values have to match a workstream `id`. The page opens on `#accomplished`. Other tabs: `#in-progress`, `#needs-a-decision`, `#up-next`, `#log`.

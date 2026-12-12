@@ -1,4 +1,4 @@
-# ScrollFix: progress
+# ScrollFix progress
 
 > What's been done, what's in flight, and what needs a call.
 
@@ -12,14 +12,18 @@ The HTML page renders `data/progress.json` in the browser. These files are the s
 
 ## Schema
 
-`data/progress.json` (schema_version 1):
+`data/progress.json` (schema_version 2):
 
 - `meta.last_updated` (`YYYY-MM-DD`), `meta.title`, `meta.subtitle`, `meta.schema_version`
 - `about`: `summary`, `pricing`, `cofounders`, `links[]` of `{label, url}`
-- `now[]`: in-flight work. `{title, summary, workstream}` where `workstream` is a workstream id or null
-- `decisions[]`: `{id, title, summary, options[] of strings, workstream}`
-- `workstreams[]`: `{id, name, status, summary, links[]}`. `status` is one of `done`, `in progress`, `waiting`, `planned`
+- `accomplishments[]`: channel cards. `{id, title, href?, note?, workstream?, bullets[]}`
+- `bullets[]`: `{text, url?}`. `url` is optional. Use a link whenever one exists.
+- `now[]`: in-flight work. `{title, summary, workstream, bullets?}`
+- `decisions[]`: `{id, title, summary, options[] of strings, workstream, bullets?}`
+- `workstreams[]`: `{id, name, status, summary, bullets?, links[]}`. `status` is one of `done`, `in progress`, `needs a decision`, `planned`
 - `log[]`: newest first. `{date (YYYY-MM-DD or null), title, summary, links[], workstream}`. Leave `date` null when it is unknown. Null dates stay after dated entries.
+
+The page is tabbed. Hash: `#accomplished` (default), `#in-progress`, `#needs-a-decision`, `#up-next`, `#log`, and `#log/done`, `#log/in-progress`, `#log/needs-a-decision`, `#log/planned` to filter the log.
 
 ## Updating
 
