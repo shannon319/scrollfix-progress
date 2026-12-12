@@ -28,26 +28,21 @@
     },
     {
       "title": "Reddit posts",
-      "summary": "Founder-voice drafts are ready for r/ProductivityApps, r/SideProject, and the r/iosapps December App Shelf thread. Posting is waiting on the Reddit sign-in decision.",
+      "summary": "The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.",
       "workstream": "reddit"
     },
     {
       "title": "Homepage headline",
       "summary": "Options for a new homepage headline were previewed on a Vercel demo of the Figma homepage redesign and are waiting on a pick.",
       "workstream": "website-design"
+    },
+    {
+      "title": "Content and channel plan",
+      "summary": "Next up: plan answer-engine articles at 2 to 3 a week, look at affiliate sites, and explore an X strategy.",
+      "workstream": "gtm"
     }
   ],
   "decisions": [
-    {
-      "id": "reddit-signin",
-      "title": "Reddit sign-in",
-      "summary": "Reddit's email sign-in links won't work on the assistant's browser.",
-      "options": [
-        "Shannon posts the drafted posts from her phone",
-        "Shannon sets a Reddit password so the assistant can post"
-      ],
-      "workstream": "reddit"
-    },
     {
       "id": "site-headline",
       "title": "Site headline",
@@ -79,9 +74,14 @@
     {
       "id": "reddit",
       "name": "Reddit",
-      "status": "waiting",
-      "summary": "A Reddit comment plan was delivered: helpful comments on older threads that rank for \"hide reels\". Founder-voice posts were drafted on 2026-12-12 for r/ProductivityApps, r/SideProject, and the r/iosapps December App Shelf thread.\n\nThree angles: simple setup; flexible pricing at $1.99/month or $19.99/year with a free trial; and keeping friends and DMs instead of deleting the app.\n\nEligibility: r/ProductivityApps needs 10 karma earned in that sub. The r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is used instead. r/IPhoneApps doesn't allow promo posts.\n\nCompetitor pricing check (US App Store, Dec 12, 2026): SocialLite, ScrollGuard, UNDOOMED and LoomWeb all also offer monthly plans, so we don't claim competitors lock users into a year.\n\nWaiting on the Reddit sign-in decision.",
-      "links": []
+      "status": "in progress",
+      "summary": "On 2026-12-12 Shannon posted as co-founder. The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.\n\nThe pricing angle is accessible pricing: $1.99/month or $19.99/year with a free trial, while some competitor apps charge up to $9.99 a month. SocialLite, ScrollGuard, UNDOOMED and LoomWeb also offer monthly plans, so we don't claim competitors lock users into a year.\n\nThe r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is the path. r/IPhoneApps doesn't allow promo posts.",
+      "links": [
+        {
+          "label": "r/iosapps App Shelf comment",
+          "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
+        }
+      ]
     },
     {
       "id": "website-design",
@@ -157,6 +157,18 @@
   "log": [
     {
       "date": "2026-12-12",
+      "title": "Founder posts went up on Reddit",
+      "summary": "On 2026-12-12 Shannon posted as co-founder. The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.\n\nThe pricing angle is accessible pricing: $1.99/month or $19.99/year with a free trial, while some competitor apps charge up to $9.99 a month.",
+      "workstream": "reddit",
+      "links": [
+        {
+          "label": "r/iosapps App Shelf comment",
+          "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
       "title": "Seven how-to guides published",
       "summary": "Published seven rewritten how-to guides to scrollfixapp.com on the same URLs: block Instagram Reels on iPhone; filtered browsers vs app blockers; YouTube without recommendations; seven-day intentional social media; hide Instagram Explore and suggested posts; disable YouTube Shorts on iPhone; Screen Time for Reels and Shorts.\n\nFacts were checked against Apple and YouTube help pages. The yearly price is $19.99. A YouTube \"text posts\" filter claim that isn't in the app was removed. A note was added that Screen Time Time Allowances were formerly App Limits. FAQ schema and \"Updated Dec 12, 2026\" dates were added.",
       "workstream": "website-guides",
@@ -177,7 +189,7 @@
     {
       "date": "2026-12-12",
       "title": "Founder-voice Reddit posts drafted",
-      "summary": "Drafted founder-voice posts for r/ProductivityApps, r/SideProject, and the r/iosapps December App Shelf thread.\n\nThree angles: simple setup; flexible pricing at $1.99/month or $19.99/year with a free trial; and keeping friends and DMs instead of deleting the app.\n\nEligibility: r/ProductivityApps needs 10 karma earned in that sub. The r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is used instead. r/IPhoneApps doesn't allow promo posts.\n\nWaiting on the Reddit sign-in decision.",
+      "summary": "Drafted founder-voice posts for r/ProductivityApps, r/SideProject, and the r/iosapps December App Shelf thread.\n\nThree angles: simple setup; flexible pricing at $1.99/month or $19.99/year with a free trial; and keeping friends and DMs instead of deleting the app.\n\nEligibility: r/ProductivityApps needs 10 karma earned in that sub. The r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is used instead. r/IPhoneApps doesn't allow promo posts.",
       "workstream": "reddit",
       "links": []
     },

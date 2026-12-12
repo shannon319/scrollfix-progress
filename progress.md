@@ -29,7 +29,7 @@ Shannon posted the first 3 cofounder answers on 2026-12-12. Revised wording for 
 
 Workstream: Reddit (`reddit`)
 
-Founder-voice drafts are ready for r/ProductivityApps, r/SideProject, and the r/iosapps December App Shelf thread. Posting is waiting on the Reddit sign-in decision.
+The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.
 
 ### Homepage headline
 
@@ -37,20 +37,13 @@ Workstream: Website and design (`website-design`)
 
 Options for a new homepage headline were previewed on a Vercel demo of the Figma homepage redesign and are waiting on a pick.
 
+### Content and channel plan
+
+Workstream: GTM strategy (`gtm`)
+
+Next up: plan answer-engine articles at 2 to 3 a week, look at affiliate sites, and explore an X strategy.
+
 ## Needs a decision
-
-### Reddit sign-in
-
-Id: `reddit-signin`
-
-Workstream: Reddit (`reddit`)
-
-Reddit's email sign-in links won't work on the assistant's browser.
-
-Options:
-
-1. Shannon posts the drafted posts from her phone
-2. Shannon sets a Reddit password so the assistant can post
 
 ### Site headline
 
@@ -89,17 +82,15 @@ New answers go up about every 3 days on a recurring schedule.
 ### Reddit
 
 - Id: `reddit`
-- Status: waiting
+- Status: in progress
 
-A Reddit comment plan was delivered: helpful comments on older threads that rank for "hide reels". Founder-voice posts were drafted on 2026-12-12 for r/ProductivityApps, r/SideProject, and the r/iosapps December App Shelf thread.
+On 2026-12-12 Shannon posted as co-founder. The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.
 
-Three angles: simple setup; flexible pricing at $1.99/month or $19.99/year with a free trial; and keeping friends and DMs instead of deleting the app.
+The pricing angle is accessible pricing: $1.99/month or $19.99/year with a free trial, while some competitor apps charge up to $9.99 a month. SocialLite, ScrollGuard, UNDOOMED and LoomWeb also offer monthly plans, so we don't claim competitors lock users into a year.
 
-Eligibility: r/ProductivityApps needs 10 karma earned in that sub. The r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is used instead. r/IPhoneApps doesn't allow promo posts.
+The r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is the path. r/IPhoneApps doesn't allow promo posts.
 
-Competitor pricing check (US App Store, Dec 12, 2026): SocialLite, ScrollGuard, UNDOOMED and LoomWeb all also offer monthly plans, so we don't claim competitors lock users into a year.
-
-Waiting on the Reddit sign-in decision.
+- [r/iosapps App Shelf comment](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
 
 ### Website and design
 
@@ -175,6 +166,16 @@ From the Oct 25 planning notes: exploring a UT intern program.
 
 Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.
 
+### 2026-12-12 — Founder posts went up on Reddit
+
+Workstream: Reddit (`reddit`)
+
+On 2026-12-12 Shannon posted as co-founder. The r/iosapps December App Shelf comment is live. The r/SideProject post was removed, likely by Reddit's spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator because it needs 10 karma earned in that sub. Next: build karma with helpful, link-free comments, then repost.
+
+The pricing angle is accessible pricing: $1.99/month or $19.99/year with a free trial, while some competitor apps charge up to $9.99 a month.
+
+- [r/iosapps App Shelf comment](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+
 ### 2026-12-12 — Seven how-to guides published
 
 Workstream: Website guides (SEO) (`website-guides`)
@@ -202,8 +203,6 @@ Drafted founder-voice posts for r/ProductivityApps, r/SideProject, and the r/ios
 Three angles: simple setup; flexible pricing at $1.99/month or $19.99/year with a free trial; and keeping friends and DMs instead of deleting the app.
 
 Eligibility: r/ProductivityApps needs 10 karma earned in that sub. The r/iosapps main feed needs 300+ karma and, for screen-time apps, 20+ ratings, so the monthly App Shelf thread is used instead. r/IPhoneApps doesn't allow promo posts.
-
-Waiting on the Reddit sign-in decision.
 
 ### 2026-12-12 — Competitor pricing check
 
