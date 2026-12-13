@@ -67,6 +67,10 @@ function itemHtml(item) {
   if (links.length === 1 && item.text === links[0].label) {
     return `<li>${tag}${linkHtml(links[0].url, links[0].label)}</li>`;
   }
+  if (links.length === 1 && item.text && item.text.includes(links[0].label)) {
+    const [before, after] = item.text.split(links[0].label);
+    return `<li>${tag}${esc(before)}${linkHtml(links[0].url, links[0].label)}${esc(after || "")}</li>`;
+  }
   const nested = links.length
     ? `<ul class="bullets">${links.map((link) => `<li>${linkHtml(link.url, link.label)}</li>`).join("")}</ul>`
     : "";

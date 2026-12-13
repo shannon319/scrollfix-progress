@@ -64,6 +64,22 @@ Last updated: 2026-12-13
 
 - [Ran the first weekly competitor sweep](#competitors)
 
+### Homepage
+
+- New: New homepage design is live at [scrollfixapp.com](https://www.scrollfixapp.com/) (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).
+
+### Creators
+
+- New: Found 28 digital wellness creators; 10 personal outreach emails drafted with a free year (code FRIENDS4FREE), waiting for Shannon to send.
+
+### Listings
+
+- New: Listings sweep: 73 places found. Submitted to 5: live on Get Indie Apps and Indie Apps; in review at Plinth, Hand Daily and the Digital Minimalist tools library.
+
+### Pitches
+
+- New: Pitch emails drafted for 9to5Mac Indie App Spotlight, 148Apps, Indie Dev Monday and No Distractions.
+
 ## Next week
 
 - New Quora answers every 3 days, starting Dec 13.
@@ -74,6 +90,11 @@ Last updated: 2026-12-13
 - Weekly check of where ScrollFix shows up in Google and AI answers
 - Update the App Store listing and screenshots to match the new brand, following App Store optimization best practices.
 - Make an App Store test plan.
+- Send creator and pitch emails (Shannon).
+- Set up AlternativeTo and SaaSHub listings (need accounts).
+- Swipe showcase form: answer its AI-use question, then submit.
+- Retry App Comrade (their submit form is broken).
+- Plan a Product Hunt launch.
 
 ## Needs your decision
 
@@ -140,6 +161,22 @@ Last updated: 2026-12-13
 #### Market and competitor analysis
 
 - [Ran the first weekly competitor sweep](#competitors)
+
+#### Homepage
+
+- New: New homepage design is live at [scrollfixapp.com](https://www.scrollfixapp.com/) (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).
+
+#### Creators
+
+- New: Found 28 digital wellness creators; 10 personal outreach emails drafted with a free year (code FRIENDS4FREE), waiting for Shannon to send.
+
+#### Listings
+
+- New: Listings sweep: 73 places found. Submitted to 5: live on Get Indie Apps and Indie Apps; in review at Plinth, Hand Daily and the Digital Minimalist tools library.
+
+#### Pitches
+
+- New: Pitch emails drafted for 9to5Mac Indie App Spotlight, 148Apps, Indie Dev Monday and No Distractions.
 
 ### No date
 

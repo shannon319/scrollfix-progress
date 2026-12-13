@@ -1128,6 +1128,51 @@
             ]
           }
         ]
+      },
+      {
+        "channel": "Homepage",
+        "items": [
+          {
+            "text": "New homepage design is live at scrollfixapp.com (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).",
+            "tag": "new",
+            "links": [
+              {
+                "label": "scrollfixapp.com",
+                "url": "https://www.scrollfixapp.com/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "channel": "Creators",
+        "items": [
+          {
+            "text": "Found 28 digital wellness creators; 10 personal outreach emails drafted with a free year (code FRIENDS4FREE), waiting for Shannon to send.",
+            "tag": "new",
+            "links": []
+          }
+        ]
+      },
+      {
+        "channel": "Listings",
+        "items": [
+          {
+            "text": "Listings sweep: 73 places found. Submitted to 5: live on Get Indie Apps and Indie Apps; in review at Plinth, Hand Daily and the Digital Minimalist tools library.",
+            "tag": "new",
+            "links": []
+          }
+        ]
+      },
+      {
+        "channel": "Pitches",
+        "items": [
+          {
+            "text": "Pitch emails drafted for 9to5Mac Indie App Spotlight, 148Apps, Indie Dev Monday and No Distractions.",
+            "tag": "new",
+            "links": []
+          }
+        ]
       }
     ],
     "next_week": [
@@ -1138,7 +1183,12 @@
       "Weekly competitor and market sweep (Mondays)",
       "Weekly check of where ScrollFix shows up in Google and AI answers",
       "Update the App Store listing and screenshots to match the new brand, following App Store optimization best practices.",
-      "Make an App Store test plan."
+      "Make an App Store test plan.",
+      "Send creator and pitch emails (Shannon).",
+      "Set up AlternativeTo and SaaSHub listings (need accounts).",
+      "Swipe showcase form: answer its AI-use question, then submit.",
+      "Retry App Comrade (their submit form is broken).",
+      "Plan a Product Hunt launch."
     ],
     "decisions": [
       {
@@ -1431,6 +1481,51 @@
                     "url": "#competitors"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "channel": "Homepage",
+            "items": [
+              {
+                "text": "New homepage design is live at scrollfixapp.com (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "scrollfixapp.com",
+                    "url": "https://www.scrollfixapp.com/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "channel": "Creators",
+            "items": [
+              {
+                "text": "Found 28 digital wellness creators; 10 personal outreach emails drafted with a free year (code FRIENDS4FREE), waiting for Shannon to send.",
+                "tag": "new",
+                "links": []
+              }
+            ]
+          },
+          {
+            "channel": "Listings",
+            "items": [
+              {
+                "text": "Listings sweep: 73 places found. Submitted to 5: live on Get Indie Apps and Indie Apps; in review at Plinth, Hand Daily and the Digital Minimalist tools library.",
+                "tag": "new",
+                "links": []
+              }
+            ]
+          },
+          {
+            "channel": "Pitches",
+            "items": [
+              {
+                "text": "Pitch emails drafted for 9to5Mac Indie App Spotlight, 148Apps, Indie Dev Monday and No Distractions.",
+                "tag": "new",
+                "links": []
               }
             ]
           }

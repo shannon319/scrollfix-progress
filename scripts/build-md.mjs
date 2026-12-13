@@ -255,6 +255,10 @@ function viewItemLines(item) {
   if (links.length === 1 && item.text === item.links[0].label) {
     return [`- ${prefix}[${item.links[0].label}](${item.links[0].url})`];
   }
+  if (links.length === 1 && item.text && item.text.includes(item.links[0].label)) {
+    const [before, after] = item.text.split(item.links[0].label);
+    return [`- ${prefix}${before}[${item.links[0].label}](${item.links[0].url})${after || ""}`];
+  }
   const lines = [`- ${prefix}${mdText(item.text)}`];
   for (const link of links) lines.push(`  ${link}`);
   return lines;
