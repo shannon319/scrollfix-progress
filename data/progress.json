@@ -897,7 +897,7 @@
             "links": []
           },
           {
-            "text": "Reddit: Shannon's comment in the r/iosapps December App Shelf thread is live. The r/SideProject post and the r/ProductivityApps post were both removed. r/ProductivityApps needs 10 karma in that sub before posting.",
+            "text": "Reddit: 2 comments are live, one in the r/iosapps December App Shelf thread and one on an r/ProductivityApps doomscrolling thread. The r/SideProject and r/ProductivityApps posts were both removed. Posting in r/ProductivityApps needs 10 karma in that sub.",
             "links": [],
             "tail": {
               "label": "See Reddit.",
@@ -1214,6 +1214,15 @@
               {
                 "label": "r/iosapps App Shelf comment (live)",
                 "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
+              }
+            ]
+          },
+          {
+            "text": "r/ProductivityApps doomscrolling thread comment (live)",
+            "links": [
+              {
+                "label": "r/ProductivityApps doomscrolling thread comment (live)",
+                "url": "https://www.reddit.com/r/ProductivityApps/s/w7pheVf5Qg"
               }
             ]
           },
@@ -1706,6 +1715,15 @@
                   {
                     "label": "r/iosapps App Shelf comment (live)",
                     "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
+                  }
+                ]
+              },
+              {
+                "text": "r/ProductivityApps doomscrolling thread comment (live)",
+                "links": [
+                  {
+                    "label": "r/ProductivityApps doomscrolling thread comment (live)",
+                    "url": "https://www.reddit.com/r/ProductivityApps/s/w7pheVf5Qg"
                   }
                 ]
               },

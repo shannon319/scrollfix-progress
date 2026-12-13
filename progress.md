@@ -16,7 +16,7 @@ Last updated: 2026-12-13
 - 10 creator emails are drafted and waiting for Shannon to send. [See Creators.](#channel-creators)
 - 3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.
 - 54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.
-- Reddit: Shannon's comment in the r/iosapps December App Shelf thread is live. The r/SideProject post and the r/ProductivityApps post were both removed. r/ProductivityApps needs 10 karma in that sub before posting. [See Reddit.](#channel-reddit)
+- Reddit: 2 comments are live, one in the r/iosapps December App Shelf thread and one on an r/ProductivityApps doomscrolling thread. The r/SideProject and r/ProductivityApps posts were both removed. Posting in r/ProductivityApps needs 10 karma in that sub. [See Reddit.](#channel-reddit)
 - Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.
 - Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.
 
@@ -79,6 +79,7 @@ Last updated: 2026-12-13
 ### Reddit
 
 - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/ProductivityApps doomscrolling thread comment (live)](https://www.reddit.com/r/ProductivityApps/s/w7pheVf5Qg)
 - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
 - [r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 - Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.
@@ -201,6 +202,7 @@ Last updated: 2026-12-13
 #### Reddit
 
 - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/ProductivityApps doomscrolling thread comment (live)](https://www.reddit.com/r/ProductivityApps/s/w7pheVf5Qg)
 - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
 - [r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 - Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.
