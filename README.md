@@ -49,11 +49,12 @@ Insert a new object at the **start** of the `log` array (newest first):
 | --- | --- |
 | `meta` | `title`, `subtitle`, `last_updated` (`YYYY-MM-DD`), `schema_version` |
 | `about` | `summary`, `pricing`, `cofounders`, `links[]` of `{label, url}` |
+| `weeks[]` | `{label, start, items[]}`. Item: `{title, kind` (`new` or `updated`), `status, links[]}` |
 | `accomplishments[]` | Channel cards: `{id, title, href?, note?, workstream?, bullets[]}` |
-| `bullets[]` | `{text, url?}`. Add `url` whenever a link exists. Keep each card to a short list. |
+| `bullets[]` | `{text, url?, pill?}`. Add `url` whenever a link exists. |
 | `now[]` | In-flight work: `{title, summary, workstream, bullets?}` |
 | `decisions[]` | `{id, title, summary, options[] of strings, workstream, bullets?}` |
-| `workstreams[]` | `{id, name, status, summary, bullets?, links[]}`. `status` is `done`, `in progress`, `needs a decision`, or `planned` |
+| `workstreams[]` | `{id, name, status, summary, bullets?, links[]}`. `status` is `done`, `in progress`, `on hold`, `needs a decision`, or `planned` |
 | `log[]` | Newest first: `{date` or `null`, `title`, `summary`, `links[]`, `workstream` or `null}` |
 
-`workstream` values have to match a workstream `id`. The page opens on `#accomplished`. Other tabs: `#in-progress`, `#needs-a-decision`, `#up-next`, `#log`.
+`workstream` values have to match a workstream `id`. The page opens on `#this-week`. Other tabs: `#accomplished`, `#in-progress`, `#on-hold`, `#needs-a-decision`, `#up-next`, `#log`. Add a week by inserting an object at the start or end of `weeks`.

@@ -16,17 +16,18 @@ The HTML page renders `data/progress.json` in the browser. These files are the s
 
 - `meta.last_updated` (`YYYY-MM-DD`), `meta.title`, `meta.subtitle`, `meta.schema_version`
 - `about`: `summary`, `pricing`, `cofounders`, `links[]` of `{label, url}`
+- `weeks[]`: `{label, start (YYYY-MM-DD), items[]}`. Each item is `{title, kind: new|updated, status, links[]}`.
 - `accomplishments[]`: channel cards. `{id, title, href?, note?, workstream?, bullets[]}`
-- `bullets[]`: `{text, url?}`. `url` is optional. Use a link whenever one exists.
+- `bullets[]`: `{text, url?, pill?}`. `url` and `pill` are optional. Use a link whenever one exists.
 - `now[]`: in-flight work. `{title, summary, workstream, bullets?}`
 - `decisions[]`: `{id, title, summary, options[] of strings, workstream, bullets?}`
-- `workstreams[]`: `{id, name, status, summary, bullets?, links[]}`. `status` is one of `done`, `in progress`, `needs a decision`, `planned`
+- `workstreams[]`: `{id, name, status, summary, bullets?, links[]}`. `status` is one of `done`, `in progress`, `on hold`, `needs a decision`, `planned`
 - `log[]`: newest first. `{date (YYYY-MM-DD or null), title, summary, links[], workstream}`. Leave `date` null when it is unknown. Null dates stay after dated entries.
 
-The page is tabbed. Hash: `#accomplished` (default), `#in-progress`, `#needs-a-decision`, `#up-next`, `#log`, and `#log/done`, `#log/in-progress`, `#log/needs-a-decision`, `#log/planned` to filter the log.
+The page is tabbed. Hash: `#this-week` (default), `#accomplished`, `#in-progress`, `#on-hold`, `#needs-a-decision`, `#up-next`, `#log`. Log filters: `#log/done`, `#log/in-progress`, `#log/on-hold`, `#log/needs-a-decision`, `#log/planned`.
 
 ## Updating
 
 Edit `data/progress.json` only. Put a new log entry at the start of `log`. Set `meta.last_updated`. Run `node scripts/build-md.mjs`. A GitHub Action regenerates `progress.md` on push to main when the JSON changes.
 
-Workstream ids currently in the file: `website-guides`, `quora`, `reddit`, `website-design`, `meeting-notes`, `onboarding-ux`, `gtm`, `aso`, `micro-influencers`, `screen-capture-reels`, `alpha-cohort`, `onboarding-analytics`, `ut-intern`.
+Workstream ids currently in the file: `website-guides`, `aeo`, `quora`, `content-plan`, `aso`, `directory-listings`, `x-test`, `reddit`, `website-design`, `onboarding-ux`, `gtm`, `micro-influencers`, `screen-capture-reels`, `alpha-cohort`, `onboarding-analytics`, `ut-intern`.

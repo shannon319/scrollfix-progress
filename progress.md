@@ -4,7 +4,7 @@
 
 What's been done, what's in flight, and what needs a call.
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 ## About
 
@@ -17,14 +17,43 @@ Cofounders: Shannon Kearns and Shayaan Jagtap. Shayaan built the iPhone app.
 - [App Store](https://apps.apple.com/us/app/scrollfix-hide-shorts-reels/id6812030577)
 - [Website](https://www.scrollfixapp.com/)
 
-## Accomplished
+## This week
 
-### Website guides
+### Week of Dec 7 to 13 (this week)
 
-Dec 12, 2026
+Start: 2026-12-07
 
-[Website guides](https://www.scrollfixapp.com/guides)
+#### New: 3 Quora answers
 
+Status: done
+
+- [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
+- [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
+- [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
+
+#### New: Reddit founder posts (App Shelf comment live, 2 removed)
+
+Status: done
+
+- [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
+- [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+
+#### New: Progress page
+
+Status: done
+
+- [ScrollFix progress](https://shannon319.github.io/scrollfix-progress/)
+
+#### New: Content and channel plan
+
+Status: done
+
+#### Updated: 7 website guides
+
+Status: done
+
+- [Guides hub](https://www.scrollfixapp.com/guides)
 - [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
 - [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
 - [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
@@ -32,7 +61,53 @@ Dec 12, 2026
 - [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
 - [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
 - [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
+
+### Week of Dec 14 to 20 (planned)
+
+Start: 2026-12-14
+
+#### New: Articles 1 to 3, Mon/Wed/Fri: Best apps to block Instagram Reels, Free ways to hide Instagram Reels, Why you can't turn off YouTube Shorts
+
+Status: planned
+
+#### New: Free directory listings submitted
+
+Status: planned
+
+#### New: App Store optimization plan
+
+Status: planned
+
+#### New: X 4-week test starts
+
+Status: planned
+
+## Accomplished
+
+### Website guides (updated, not new)
+
+Rewrites of 7 existing articles, republished Dec 12 on the same URLs.
+
+[Website guides (updated, not new)](https://www.scrollfixapp.com/guides)
+
+- Updated: [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
+- Updated: [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
+- Updated: [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
+- Updated: [Seven-day intentional social media](https://www.scrollfixapp.com/guides/seven-day-intentional-social-media)
+- Updated: [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
+- Updated: [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
+- Updated: [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
 - [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/3)
+
+### AEO content engine
+
+- Rulebook every new article follows
+- Customer jobs and personas
+- Voice and tone
+- Confirmed product facts
+- Research and claims ledger
+- Three article formats
+- AEO playbook
 
 ### Quora
 
@@ -54,10 +129,6 @@ Dec 12, 2026
 
 - Homepage redesign done in Figma
 
-### Meeting notes
-
-- Granola notes filed to the shared Drive folder
-
 ## In progress
 
 ### Quora
@@ -72,18 +143,42 @@ Three cofounder answers posted Dec 12, with disclosure. Wording revisions are qu
 - Queued wording: open with platforms profiting from short-form, and mention that ads and other distractions are filtered too
 - New answers about every 3 days
 
-### Reddit
+### Content plan: 12 new articles, 3 a week (Mon/Wed/Fri), Dec 14 to Jan 8
 
 Status: in progress
 
-Shannon posted as co-founder on Dec 12. The App Shelf comment is live. Two posts were removed. Next is karma, then a repost. Sign-in is in progress.
+12 new articles, 3 a week (Mon/Wed/Fri), from Dec 14 to Jan 8.
 
-- [r/iosapps App Shelf comment is live](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
-- [r/SideProject post was removed](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
-- [r/ProductivityApps post was removed (needs 10 karma in that sub)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
-- Next: helpful, link-free comments, then repost
-- Sign-in is in progress
-- Accessible pricing: $1.99/month or $19.99/year with a free trial. Some competitor apps charge up to $9.99 a month
+- 12 new articles, 3 a week (Mon/Wed/Fri), Dec 14 to Jan 8
+- Best apps to block Instagram Reels
+- Free ways to hide Instagram Reels
+- Why you can't turn off YouTube Shorts
+
+### App Store optimization
+
+Status: in progress
+
+Evaluating the Astro tool. It needs approval because it is paid.
+
+- Evaluating the Astro tool
+- Needs approval because it is paid
+
+### Free directory listings
+
+Status: in progress
+
+Free directory listings to submit.
+
+- Submit free directory listings
+
+### X 4-week test
+
+Status: in progress
+
+A 4-week test on X starts the week of Dec 14.
+
+- 4-week test
+- Starts the week of Dec 14
 
 ## Needs a decision
 
@@ -98,7 +193,27 @@ Headline options were previewed. A pick is still open.
 - Headline options were previewed
 - A pick is still open
 
+## On hold
+
+### Reddit
+
+Status: on hold
+
+Paused: Reddit blocks our posting browser.
+
+- Paused: Reddit blocks our posting browser.
+- [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
+- [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+
 ## Up next
+
+### App Store optimization
+
+Status: in progress
+
+- Evaluating the Astro tool
+- Needs approval because it is paid
 
 ### Onboarding UX
 
@@ -115,16 +230,6 @@ Status: planned
 - Brand story
 - Positioning vs Socialite, ScrollGuard, and Undo (they message around blocking; our angle is a warm, lightly sarcastic "time reclaimed")
 - 2 to 3 channels to test first
-- Plan answer-engine articles at 2 to 3 a week
-- Look at affiliate sites
-- Explore an X strategy
-
-### App Store Optimization
-
-Status: planned
-
-- Evaluating the Astro tool
-- Needs approval because it is paid
 
 ### Micro-influencers
 
@@ -176,7 +281,7 @@ Shannon posted as co-founder. The App Shelf comment is live. The r/SideProject p
 
 Workstream: Website guides (`website-guides`)
 
-Seven guides published on the same URLs. Facts checked against Apple and YouTube help: yearly price $19.99, a YouTube text-posts filter claim was removed, Time Allowances were formerly App Limits, and FAQ schema plus Updated Dec 12, 2026 dates were added.
+Rewrites of 7 existing articles, republished Dec 12 on the same URLs. Facts checked against Apple and YouTube help: yearly price $19.99, a YouTube text-posts filter claim was removed, Time Allowances were formerly App Limits, and FAQ schema plus Updated Dec 12, 2026 dates were added.
 
 - [Guides hub](https://www.scrollfixapp.com/guides)
 - [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
@@ -233,14 +338,6 @@ Date: none
 Workstream: Website design (`website-design`)
 
 Homepage redesign done in Figma. Headline preview is waiting on a pick.
-
-### Meeting notes filed
-
-Date: none
-
-Workstream: Meeting notes (`meeting-notes`)
-
-Granola meeting notes filed to the shared ScrollFix Drive folder.
 
 ### Open items from the Oct 25 planning notes
 

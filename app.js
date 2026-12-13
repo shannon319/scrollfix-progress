@@ -1,6 +1,7 @@
 "use strict";
 
 const TABS = [
+  { id: "this-week", label: "This week" },
   { id: "accomplished", label: "Accomplished" },
   { id: "in-progress", label: "In progress" },
   { id: "needs-a-decision", label: "Needs a decision" },
@@ -11,20 +12,24 @@ const TABS = [
 const CHIPS = [
   { id: "done", label: "Done", tab: "accomplished" },
   { id: "in-progress", label: "In progress", tab: "in-progress" },
+  { id: "on-hold", label: "On hold", tab: "on-hold" },
   { id: "needs-a-decision", label: "Needs a decision", tab: "needs-a-decision" },
   { id: "planned", label: "Planned", tab: "up-next" }
 ];
 
-const TAB_IDS = new Set(TABS.map((tab) => tab.id));
+const TAB_IDS = new Set([...TABS.map((tab) => tab.id), "on-hold"]);
 const CHIP_IDS = new Set(CHIPS.map((chip) => chip.id));
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 const STATUS_BY_CHIP = {
   done: "done",
   "in-progress": "in progress",
+  "on-hold": "on hold",
   "needs-a-decision": "needs a decision",
   planned: "planned"
 };
+
+const IN_PROGRESS_ORDER = ["quora", "content-plan", "aso", "directory-listings", "x-test"];
 
 let progress = null;
 let focusOnApply = false;
@@ -70,7 +75,8 @@ function bulletsHtml(bullets) {
   if (!bullets || !bullets.length) return "";
   const items = bullets.map((bullet) => {
     const inner = bullet.url ? linkHtml(bullet.url, bullet.text) : esc(bullet.text);
-    return `<li>${inner}</li>`;
+    const pill = bullet.pill ? `<span class="pill">${esc(bullet.pill)}</span> ` : "";
+    return `<li>${pill}${inner}</li>`;
   });
   return `<ul class="bullets">${items.join("")}</ul>`;
 }
@@ -108,17 +114,56 @@ function renderAccomplishments() {
   const items = progress.accomplishments || [];
   if (!items.length) return '<p class="empty">Nothing accomplished yet.</p>';
   return `<div class="stack">${items.map((item) => {
-    const note = item.note ? `<p class="note">${esc(item.note)}</p>` : "";
-    return cardHtml(item.title, note, bulletsHtml(item.bullets), item.href);
+    const longNote = item.note && item.note.length > 28;
+    const extra = item.note && !longNote ? `<p class="note">${esc(item.note)}</p>` : "";
+    const lead = longNote ? `<p class="note note-block">${esc(item.note)}</p>` : "";
+    return cardHtml(item.title, extra, lead + bulletsHtml(item.bullets), item.href);
   }).join("")}</div>`;
 }
 
-function renderWorkstreamCards(status) {
+function orderedWorkstreams(status, order) {
   const items = (progress.workstreams || []).filter((item) => item.status === status);
+  if (!order) return items;
+  return [...items].sort((a, b) => {
+    const ai = order.indexOf(a.id);
+    const bi = order.indexOf(b.id);
+    return (ai < 0 ? 99 : ai) - (bi < 0 ? 99 : bi);
+  });
+}
+
+function workstreamStack(items) {
   if (!items.length) return '<p class="empty">Nothing here.</p>';
   return `<div class="stack">${items.map((item) => {
     const pill = `<span class="pill">${esc(item.status)}</span>`;
     return cardHtml(item.name, pill, bulletsHtml(item.bullets));
+  }).join("")}</div>`;
+}
+
+function renderInProgress() {
+  const active = workstreamStack(orderedWorkstreams("in progress", IN_PROGRESS_ORDER));
+  const held = (progress.workstreams || []).filter((item) => item.status === "on hold");
+  if (!held.length) return active;
+  return `${active}<h3 class="group-label">On hold</h3>${workstreamStack(held)}`;
+}
+
+function renderUpNext() {
+  const all = progress.workstreams || [];
+  const aso = all.find((item) => item.id === "aso");
+  const planned = all.filter((item) => item.status === "planned" && item.id !== "aso");
+  return workstreamStack(aso ? [aso, ...planned] : planned);
+}
+
+function renderWeeks() {
+  const weeks = progress.weeks || [];
+  if (!weeks.length) return '<p class="empty">No weeks yet.</p>';
+  return `<div class="stack">${weeks.map((week) => {
+    const items = (week.items || []).map((item) => {
+      const kind = item.kind === "updated" ? "Updated" : "New";
+      const links = (item.links || []).map((link) => `<li>${linkHtml(link.url, link.label)}</li>`).join("");
+      const list = links ? `<ul class="bullets">${links}</ul>` : "";
+      return `<li class="week-item"><p class="week-line"><span class="pill">${kind}</span> ${esc(item.title)}</p>${list}</li>`;
+    }).join("");
+    return `<article class="card"><h3>${esc(week.label)}</h3><ul class="week-list">${items}</ul></article>`;
   }).join("")}</div>`;
 }
 
@@ -156,7 +201,7 @@ function render() {
   const meta = progress.meta || {};
   const title = meta.title || "ScrollFix progress";
   document.title = title;
-  if (!location.hash) history.replaceState(null, "", "#accomplished");
+  if (!location.hash) history.replaceState(null, "", "#this-week");
   const updated = meta.last_updated || "";
   const friendly = formatDate(updated) || updated;
   const aboutLinks = (progress.about && progress.about.links) || [];
@@ -166,13 +211,15 @@ function render() {
   const tabs = TABS.map((tab) => `<button type="button" role="tab" id="tab-${esc(tab.id)}" data-tab="${esc(tab.id)}" aria-controls="panel-${esc(tab.id)}" aria-selected="false">${esc(tab.label)}</button>`).join("");
 
   const panels = [
-    ["accomplished", "Accomplished", renderAccomplishments()],
-    ["in-progress", "In progress", renderWorkstreamCards("in progress")],
-    ["needs-a-decision", "Needs a decision", renderDecisions()],
-    ["up-next", "Up next", renderWorkstreamCards("planned")],
-    ["log", "Log", ""]
-  ].map(([id, label, body]) => `
-    <section class="panel" id="panel-${id}" role="tabpanel" aria-labelledby="tab-${id}" tabindex="-1" hidden>
+    ["this-week", "This week", renderWeeks(), true],
+    ["accomplished", "Accomplished", renderAccomplishments(), true],
+    ["in-progress", "In progress", renderInProgress(), true],
+    ["on-hold", "On hold", workstreamStack(orderedWorkstreams("on hold")), false],
+    ["needs-a-decision", "Needs a decision", renderDecisions(), true],
+    ["up-next", "Up next", renderUpNext(), true],
+    ["log", "Log", "", true]
+  ].map(([id, label, body, tabbed]) => `
+    <section class="panel" id="panel-${id}" role="tabpanel" ${tabbed ? `aria-labelledby="tab-${id}"` : `aria-label="${label}"`} tabindex="-1" hidden>
       <h2 class="sr-only">${label}</h2>
       <div data-panel-body="${id}">${body}</div>
     </section>`).join("");

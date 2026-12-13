@@ -177,6 +177,27 @@ h3 { margin: 0; font-size: 1rem; }
   font-size: 0.9rem;
 }
 
+.note-block { margin-top: 0.55rem; }
+
+.group-label {
+  margin: 1.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.week-list {
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+}
+
+.week-item + .week-item { margin-top: 0.9rem; }
+
+.week-line { margin: 0; }
+
+.bullets .pill { margin-right: 0.35rem; }
+
 .pill {
   display: inline-block;
   margin: 0;
