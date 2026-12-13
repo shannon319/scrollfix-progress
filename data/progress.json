@@ -552,6 +552,26 @@
   "log": [
     {
       "date": "2026-12-12",
+      "title": "Three more website guides published",
+      "summary": "Published Dec 12, 2026: Why are Instagram Reels so addictive? What's going on and what helps. How to stop scrolling in bed: a plan for your iPhone. What to do instead of scrolling: ideas for the gaps in your day.",
+      "workstream": "website-guides",
+      "links": [
+        {
+          "label": "Why are Instagram Reels so addictive? What's going on and what helps",
+          "url": "https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive"
+        },
+        {
+          "label": "How to stop scrolling in bed: a plan for your iPhone",
+          "url": "https://www.scrollfixapp.com/guides/stop-scrolling-in-bed"
+        },
+        {
+          "label": "What to do instead of scrolling: ideas for the gaps in your day",
+          "url": "https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
       "title": "Founder posts went up on Reddit",
       "summary": "Shannon posted as co-founder. The App Shelf comment is live. The r/SideProject post was removed, likely by a spam filter on a low-karma account. The r/ProductivityApps post was removed by AutoModerator (needs 10 karma in that sub). Next: helpful, link-free comments, then repost. Pricing angle: $1.99/month or $19.99/year with a free trial, while some competitor apps charge up to $9.99 a month.",
       "workstream": "reddit",
@@ -931,6 +951,41 @@
                 "url": "https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it"
               }
             ]
+          },
+          {
+            "text": "Why are Instagram Reels so addictive? What's going on and what helps",
+            "tag": "new",
+            "links": [
+              {
+                "label": "Why are Instagram Reels so addictive? What's going on and what helps",
+                "url": "https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive"
+              }
+            ]
+          },
+          {
+            "text": "How to stop scrolling in bed: a plan for your iPhone",
+            "tag": "new",
+            "links": [
+              {
+                "label": "How to stop scrolling in bed: a plan for your iPhone",
+                "url": "https://www.scrollfixapp.com/guides/stop-scrolling-in-bed"
+              }
+            ]
+          },
+          {
+            "text": "What to do instead of scrolling: ideas for the gaps in your day",
+            "tag": "new",
+            "links": [
+              {
+                "label": "What to do instead of scrolling: ideas for the gaps in your day",
+                "url": "https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling"
+              }
+            ]
+          },
+          {
+            "text": "Added scrollfixapp.com to Google Search Console and asked Google to index the homepage, the guides page and 9 guides. The rest go to Google on Dec 13.",
+            "tag": "new",
+            "links": []
           }
         ]
       },
@@ -1114,6 +1169,41 @@
                     "url": "https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it"
                   }
                 ]
+              },
+              {
+                "text": "Why are Instagram Reels so addictive? What's going on and what helps",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "Why are Instagram Reels so addictive? What's going on and what helps",
+                    "url": "https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive"
+                  }
+                ]
+              },
+              {
+                "text": "How to stop scrolling in bed: a plan for your iPhone",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How to stop scrolling in bed: a plan for your iPhone",
+                    "url": "https://www.scrollfixapp.com/guides/stop-scrolling-in-bed"
+                  }
+                ]
+              },
+              {
+                "text": "What to do instead of scrolling: ideas for the gaps in your day",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "What to do instead of scrolling: ideas for the gaps in your day",
+                    "url": "https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling"
+                  }
+                ]
+              },
+              {
+                "text": "Added scrollfixapp.com to Google Search Console and asked Google to index the homepage, the guides page and 9 guides. The rest go to Google on Dec 13.",
+                "tag": "new",
+                "links": []
               }
             ]
           },

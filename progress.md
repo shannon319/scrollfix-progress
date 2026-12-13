@@ -27,6 +27,10 @@ Last updated: 2026-12-13
 - New: [Free ways to hide Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone)
 - New: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts)
 - New: [Should you delete Instagram or filter it?](https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it)
+- New: [Why are Instagram Reels so addictive? What's going on and what helps](https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive)
+- New: [How to stop scrolling in bed: a plan for your iPhone](https://www.scrollfixapp.com/guides/stop-scrolling-in-bed)
+- New: [What to do instead of scrolling: ideas for the gaps in your day](https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling)
+- New: Added scrollfixapp.com to Google Search Console and asked Google to index the homepage, the guides page and 9 guides. The rest go to Google on Dec 13.
 
 ### Content engine
 
@@ -85,6 +89,10 @@ Last updated: 2026-12-13
 - New: [Free ways to hide Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone)
 - New: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts)
 - New: [Should you delete Instagram or filter it?](https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it)
+- New: [Why are Instagram Reels so addictive? What's going on and what helps](https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive)
+- New: [How to stop scrolling in bed: a plan for your iPhone](https://www.scrollfixapp.com/guides/stop-scrolling-in-bed)
+- New: [What to do instead of scrolling: ideas for the gaps in your day](https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling)
+- New: Added scrollfixapp.com to Google Search Console and asked Google to index the homepage, the guides page and 9 guides. The rest go to Google on Dec 13.
 
 #### Content engine
 
@@ -126,6 +134,16 @@ Cofounders: Shannon Kearns and Shayaan Jagtap. Shayaan built the iPhone app.
 ## Log
 
 Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.
+
+### 2026-12-12: Three more website guides published
+
+Workstream: Website guides (`website-guides`)
+
+Published Dec 12, 2026: Why are Instagram Reels so addictive? What's going on and what helps. How to stop scrolling in bed: a plan for your iPhone. What to do instead of scrolling: ideas for the gaps in your day.
+
+- [Why are Instagram Reels so addictive? What's going on and what helps](https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive)
+- [How to stop scrolling in bed: a plan for your iPhone](https://www.scrollfixapp.com/guides/stop-scrolling-in-bed)
+- [What to do instead of scrolling: ideas for the gaps in your day](https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling)
 
 ### 2026-12-12: Founder posts went up on Reddit
 
