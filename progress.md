@@ -28,6 +28,7 @@ Last updated: 2026-12-13
 - **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
 - **Shannon:** Approve the App Store listing copy before and after.
 - **Shannon:** Send the 10 drafted creator emails.
+- **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
 
 ### Quora
 
@@ -148,6 +149,7 @@ Last updated: 2026-12-13
 - **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
 - **Shannon:** Approve the App Store listing copy before and after.
 - **Shannon:** Send the 10 drafted creator emails.
+- **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
 
 ## All done so far
 

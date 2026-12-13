@@ -946,6 +946,11 @@
             "owner": "Shannon",
             "text": "Send the 10 drafted creator emails.",
             "links": []
+          },
+          {
+            "owner": "Shayaan",
+            "text": "Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.",
+            "links": []
           }
         ]
       },
@@ -1453,6 +1458,10 @@
       {
         "owner": "Shannon",
         "text": "Send the 10 drafted creator emails."
+      },
+      {
+        "owner": "Shayaan",
+        "text": "Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers."
       }
     ],
     "all_done": [
