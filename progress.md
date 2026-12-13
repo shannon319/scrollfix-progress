@@ -13,10 +13,6 @@ Last updated: 2026-12-13
 - New: [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
 - New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
-- Updated: Rewrote the 3 Quora answers already posted on Shannon's profile so they sound like her and link to the App Store
-  - [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
-  - [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
-  - [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 
 ### Website
 
@@ -70,10 +66,6 @@ Last updated: 2026-12-13
 - New: [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
 - New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
-- Updated: Rewrote the 3 Quora answers already posted on Shannon's profile so they sound like her and link to the App Store
-  - [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
-  - [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
-  - [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 
 #### Website
 
