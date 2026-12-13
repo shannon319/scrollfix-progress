@@ -33,9 +33,7 @@ Last updated: 2026-12-13
 
 ### Website UX updates
 
-- Added App Store buttons, a free trial card and a QR code to every guide
-- Added Apple's App Store download banner
-- New page titles for the Reels guide, the YouTube guide and the homepage
+- Added a call to action to every guide.
 
 ### Backend
 
@@ -112,9 +110,7 @@ Last updated: 2026-12-13
 
 #### Website UX updates
 
-- Added App Store buttons, a free trial card and a QR code to every guide
-- Added Apple's App Store download banner
-- New page titles for the Reels guide, the YouTube guide and the homepage
+- Added a call to action to every guide.
 
 #### Backend
 

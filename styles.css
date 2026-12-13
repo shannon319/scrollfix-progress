@@ -179,7 +179,7 @@ h3 { margin: 0; font-size: 1rem; }
 }
 
 .ux-shot { margin: 0.75rem 0 0; }
-.ux-shot img { display: block; max-width: 16rem; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.ux-shot img { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 
 .channel { margin-top: 1.35rem; }
 .channel h3 { margin-bottom: 0.35rem; }
