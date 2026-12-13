@@ -851,6 +851,63 @@
   "views": {
     "done_this_week": [
       {
+        "channel": "Update for Shayaan: since the last update (Dec 13, 2026)",
+        "items": [
+          {
+            "text": "Homepage is live at scrollfixapp.com. The other pages haven't changed yet.",
+            "links": [
+              {
+                "label": "scrollfixapp.com",
+                "url": "https://www.scrollfixapp.com/"
+              }
+            ]
+          },
+          {
+            "text": "Directory listings are in Listings. SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.",
+            "links": [
+              {
+                "label": "Listings",
+                "url": "#channel-listings"
+              }
+            ]
+          },
+          {
+            "text": "2 new answers were posted Dec 13. See Quora. A weekly routine keeps adding answers.",
+            "links": [
+              {
+                "label": "Quora",
+                "url": "#channel-quora"
+              }
+            ]
+          },
+          {
+            "text": "3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.",
+            "links": []
+          },
+          {
+            "text": "54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.",
+            "links": []
+          },
+          {
+            "text": "The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval. See Reddit.",
+            "links": [
+              {
+                "label": "Reddit",
+                "url": "#channel-reddit"
+              }
+            ]
+          },
+          {
+            "text": "Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.",
+            "links": []
+          },
+          {
+            "text": "Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.",
+            "links": []
+          }
+        ]
+      },
+      {
         "channel": "Quora",
         "items": [
           {
@@ -882,6 +939,30 @@
                 "url": "https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32"
               }
             ]
+          },
+          {
+            "text": "How do I turn off YouTube shorts?",
+            "tag": "new",
+            "links": [
+              {
+                "label": "How do I turn off YouTube shorts?",
+                "url": "https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32"
+              }
+            ]
+          },
+          {
+            "text": "How do I get an Instagram version without suggested reels?",
+            "tag": "new",
+            "links": [
+              {
+                "label": "How do I get an Instagram version without suggested reels?",
+                "url": "https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32"
+              }
+            ]
+          },
+          {
+            "text": "Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A weekly routine keeps adding answers.",
+            "links": []
           }
         ]
       },
@@ -1096,22 +1177,22 @@
         "channel": "Reddit",
         "items": [
           {
-            "text": "Reddit founder posts. The App Shelf comment is live. Two posts were removed.",
+            "text": "The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.",
             "tag": "new",
             "links": [
-              {
-                "label": "r/iosapps App Shelf comment (live)",
-                "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
-              },
               {
                 "label": "r/SideProject post (removed)",
                 "url": "https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/"
               },
               {
-                "label": "r/ProductivityApps post (removed, needs 10 sub karma)",
+                "label": "r/ProductivityApps post (waiting on mod approval)",
                 "url": "https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65"
               }
             ]
+          },
+          {
+            "text": "Approach: a co-founder angle, approved doomscrolling lines, and no \"Honestly\" openers.",
+            "links": []
           }
         ]
       },
@@ -1175,7 +1256,7 @@
             ]
           },
           {
-            "text": "Plinth: accepted into the collection, Dec 12. Website fix to https://www.scrollfixapp.com/ requested Dec 13, no reply yet.",
+            "text": "Plinth: accepted into the collection, Dec 12. Pam emailed them to fix the link to https://www.scrollfixapp.com/, and we're waiting on a reply.",
             "links": [
               {
                 "label": "Plinth",
@@ -1184,11 +1265,11 @@
             ]
           },
           {
-            "text": "Hand Daily: in review, submitted Dec 12.",
+            "text": "Hand Daily: pending, submitted Dec 12.",
             "links": []
           },
           {
-            "text": "Digital Minimalist tools library: in review, submitted Dec 12.",
+            "text": "Digital Minimalist tools library: pending, submitted Dec 12.",
             "links": []
           },
           {
@@ -1200,11 +1281,11 @@
             "links": []
           },
           {
-            "text": "AlternativeTo: submitted Dec 13, in the free review queue.",
+            "text": "AlternativeTo: submitted Dec 13 with the icon and screenshots, listed against Socialite, in the free review queue.",
             "links": []
           },
           {
-            "text": "SaaSHub: submitted Dec 13, pending approval.",
+            "text": "SaaSHub: submitted Dec 13 on the free option. The website was verified correct on the listing. Pending approval, which takes one week to a few months.",
             "links": []
           }
         ]
@@ -1230,8 +1311,6 @@
       "Update the App Store listing and screenshots to match the new brand, following App Store optimization best practices.",
       "Make an App Store test plan.",
       "Send creator and pitch emails (Shannon).",
-      "Set up AlternativeTo and SaaSHub listings (need accounts).",
-      "Swipe showcase form: answer its AI-use question, then submit.",
       "Retry App Comrade (their submit form is broken).",
       "Plan a Product Hunt launch."
     ],
@@ -1282,6 +1361,30 @@
                     "url": "https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32"
                   }
                 ]
+              },
+              {
+                "text": "How do I turn off YouTube shorts?",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How do I turn off YouTube shorts?",
+                    "url": "https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32"
+                  }
+                ]
+              },
+              {
+                "text": "How do I get an Instagram version without suggested reels?",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How do I get an Instagram version without suggested reels?",
+                    "url": "https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32"
+                  }
+                ]
+              },
+              {
+                "text": "Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A weekly routine keeps adding answers.",
+                "links": []
               }
             ]
           },
@@ -1496,22 +1599,22 @@
             "channel": "Reddit",
             "items": [
               {
-                "text": "Reddit founder posts. The App Shelf comment is live. Two posts were removed.",
+                "text": "The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.",
                 "tag": "new",
                 "links": [
-                  {
-                    "label": "r/iosapps App Shelf comment (live)",
-                    "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
-                  },
                   {
                     "label": "r/SideProject post (removed)",
                     "url": "https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/"
                   },
                   {
-                    "label": "r/ProductivityApps post (removed, needs 10 sub karma)",
+                    "label": "r/ProductivityApps post (waiting on mod approval)",
                     "url": "https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65"
                   }
                 ]
+              },
+              {
+                "text": "Approach: a co-founder angle, approved doomscrolling lines, and no \"Honestly\" openers.",
+                "links": []
               }
             ]
           },
@@ -1575,7 +1678,7 @@
                 ]
               },
               {
-                "text": "Plinth: accepted into the collection, Dec 12. Website fix to https://www.scrollfixapp.com/ requested Dec 13, no reply yet.",
+                "text": "Plinth: accepted into the collection, Dec 12. Pam emailed them to fix the link to https://www.scrollfixapp.com/, and we're waiting on a reply.",
                 "links": [
                   {
                     "label": "Plinth",
@@ -1584,11 +1687,11 @@
                 ]
               },
               {
-                "text": "Hand Daily: in review, submitted Dec 12.",
+                "text": "Hand Daily: pending, submitted Dec 12.",
                 "links": []
               },
               {
-                "text": "Digital Minimalist tools library: in review, submitted Dec 12.",
+                "text": "Digital Minimalist tools library: pending, submitted Dec 12.",
                 "links": []
               },
               {
@@ -1600,11 +1703,11 @@
                 "links": []
               },
               {
-                "text": "AlternativeTo: submitted Dec 13, in the free review queue.",
+                "text": "AlternativeTo: submitted Dec 13 with the icon and screenshots, listed against Socialite, in the free review queue.",
                 "links": []
               },
               {
-                "text": "SaaSHub: submitted Dec 13, pending approval.",
+                "text": "SaaSHub: submitted Dec 13 on the free option. The website was verified correct on the listing. Pending approval, which takes one week to a few months.",
                 "links": []
               }
             ]

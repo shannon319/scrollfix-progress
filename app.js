@@ -77,13 +77,17 @@ function itemHtml(item) {
   return `<li>${tag}${esc(item.text || "")}${nested}</li>`;
 }
 
+function channelAnchor(name) {
+  return "channel-" + String(name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
 function channelsHtml(channels) {
   return (channels || []).map((group) => {
     const image = group.image
       ? `<figure class="ux-shot"><img src="${esc(group.image)}" alt="${esc(group.imageAlt || group.channel)}"></figure>`
       : "";
     return `
-    <section class="channel">
+    <section class="channel" id="${esc(channelAnchor(group.channel))}">
       <h3>${esc(group.channel)}</h3>
       <ul class="plain">${(group.items || []).map(itemHtml).join("")}</ul>
       ${image}

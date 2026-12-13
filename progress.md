@@ -8,11 +8,25 @@ Last updated: 2026-12-13
 
 ## Done this week
 
+### Update for Shayaan: since the last update (Dec 13, 2026)
+
+- Homepage is live at [scrollfixapp.com](https://www.scrollfixapp.com/). The other pages haven't changed yet.
+- Directory listings are in [Listings](#channel-listings). SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.
+- 2 new answers were posted Dec 13. See [Quora](#channel-quora). A weekly routine keeps adding answers.
+- 3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.
+- 54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.
+- The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval. See [Reddit](#channel-reddit).
+- Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.
+- Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.
+
 ### Quora
 
 - New: [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
 - New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
+- New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
+- New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
+- Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A weekly routine keeps adding answers.
 
 ### Articles
 
@@ -55,10 +69,10 @@ Last updated: 2026-12-13
 
 ### Reddit
 
-- New: Reddit founder posts. The App Shelf comment is live. Two posts were removed.
-  - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- New: The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.
   - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
-  - [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+  - [r/ProductivityApps post (waiting on mod approval)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+- Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.
 
 ### Market and competitor analysis
 
@@ -76,13 +90,13 @@ Last updated: 2026-12-13
 
 - [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live, Dec 12.
 - [Indie Apps](https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577): live, Dec 12.
-- [Plinth](https://www.ontheplinth.com/): accepted into the collection, Dec 12. Website fix to https://www.scrollfixapp.com/ requested Dec 13, no reply yet.
-- Hand Daily: in review, submitted Dec 12.
-- Digital Minimalist tools library: in review, submitted Dec 12.
+- [Plinth](https://www.ontheplinth.com/): accepted into the collection, Dec 12. Pam emailed them to fix the link to https://www.scrollfixapp.com/, and we're waiting on a reply.
+- Hand Daily: pending, submitted Dec 12.
+- Digital Minimalist tools library: pending, submitted Dec 12.
 - Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.
 - App Comrade: not submitted, their submit form is broken.
-- AlternativeTo: submitted Dec 13, in the free review queue.
-- SaaSHub: submitted Dec 13, pending approval.
+- AlternativeTo: submitted Dec 13 with the icon and screenshots, listed against Socialite, in the free review queue.
+- SaaSHub: submitted Dec 13 on the free option. The website was verified correct on the listing. Pending approval, which takes one week to a few months.
 
 ### Pitches
 
@@ -99,8 +113,6 @@ Last updated: 2026-12-13
 - Update the App Store listing and screenshots to match the new brand, following App Store optimization best practices.
 - Make an App Store test plan.
 - Send creator and pitch emails (Shannon).
-- Set up AlternativeTo and SaaSHub listings (need accounts).
-- Swipe showcase form: answer its AI-use question, then submit.
 - Retry App Comrade (their submit form is broken).
 - Plan a Product Hunt launch.
 
@@ -119,6 +131,9 @@ Last updated: 2026-12-13
 - New: [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
 - New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
+- New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
+- New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
+- Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A weekly routine keeps adding answers.
 
 #### Articles
 
@@ -161,10 +176,10 @@ Last updated: 2026-12-13
 
 #### Reddit
 
-- New: Reddit founder posts. The App Shelf comment is live. Two posts were removed.
-  - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- New: The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.
   - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
-  - [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+  - [r/ProductivityApps post (waiting on mod approval)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+- Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.
 
 #### Market and competitor analysis
 
@@ -182,13 +197,13 @@ Last updated: 2026-12-13
 
 - [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live, Dec 12.
 - [Indie Apps](https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577): live, Dec 12.
-- [Plinth](https://www.ontheplinth.com/): accepted into the collection, Dec 12. Website fix to https://www.scrollfixapp.com/ requested Dec 13, no reply yet.
-- Hand Daily: in review, submitted Dec 12.
-- Digital Minimalist tools library: in review, submitted Dec 12.
+- [Plinth](https://www.ontheplinth.com/): accepted into the collection, Dec 12. Pam emailed them to fix the link to https://www.scrollfixapp.com/, and we're waiting on a reply.
+- Hand Daily: pending, submitted Dec 12.
+- Digital Minimalist tools library: pending, submitted Dec 12.
 - Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.
 - App Comrade: not submitted, their submit form is broken.
-- AlternativeTo: submitted Dec 13, in the free review queue.
-- SaaSHub: submitted Dec 13, pending approval.
+- AlternativeTo: submitted Dec 13 with the icon and screenshots, listed against Socialite, in the free review queue.
+- SaaSHub: submitted Dec 13 on the free option. The website was verified correct on the listing. Pending approval, which takes one week to a few months.
 
 #### Pitches
 
