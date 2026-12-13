@@ -1157,8 +1157,54 @@
         "channel": "Listings",
         "items": [
           {
-            "text": "Listings sweep: 73 places found. Submitted to 5: live on Get Indie Apps and Indie Apps; in review at Plinth, Hand Daily and the Digital Minimalist tools library.",
-            "tag": "new",
+            "text": "Get Indie Apps: live, Dec 12.",
+            "links": [
+              {
+                "label": "Get Indie Apps",
+                "url": "https://getindieapps.com/app/scrollfix-hide-shorts-and-reels"
+              }
+            ]
+          },
+          {
+            "text": "Indie Apps: live, Dec 12.",
+            "links": [
+              {
+                "label": "Indie Apps",
+                "url": "https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577"
+              }
+            ]
+          },
+          {
+            "text": "Plinth: accepted into the collection, Dec 12. Website fix to https://www.scrollfixapp.com/ requested Dec 13, no reply yet.",
+            "links": [
+              {
+                "label": "Plinth",
+                "url": "https://www.ontheplinth.com/"
+              }
+            ]
+          },
+          {
+            "text": "Hand Daily: in review, submitted Dec 12.",
+            "links": []
+          },
+          {
+            "text": "Digital Minimalist tools library: in review, submitted Dec 12.",
+            "links": []
+          },
+          {
+            "text": "Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.",
+            "links": []
+          },
+          {
+            "text": "App Comrade: not submitted, their submit form is broken.",
+            "links": []
+          },
+          {
+            "text": "AlternativeTo: submitted Dec 13, in the free review queue.",
+            "links": []
+          },
+          {
+            "text": "SaaSHub: submitted Dec 13, pending approval.",
             "links": []
           }
         ]
@@ -1511,8 +1557,54 @@
             "channel": "Listings",
             "items": [
               {
-                "text": "Listings sweep: 73 places found. Submitted to 5: live on Get Indie Apps and Indie Apps; in review at Plinth, Hand Daily and the Digital Minimalist tools library.",
-                "tag": "new",
+                "text": "Get Indie Apps: live, Dec 12.",
+                "links": [
+                  {
+                    "label": "Get Indie Apps",
+                    "url": "https://getindieapps.com/app/scrollfix-hide-shorts-and-reels"
+                  }
+                ]
+              },
+              {
+                "text": "Indie Apps: live, Dec 12.",
+                "links": [
+                  {
+                    "label": "Indie Apps",
+                    "url": "https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577"
+                  }
+                ]
+              },
+              {
+                "text": "Plinth: accepted into the collection, Dec 12. Website fix to https://www.scrollfixapp.com/ requested Dec 13, no reply yet.",
+                "links": [
+                  {
+                    "label": "Plinth",
+                    "url": "https://www.ontheplinth.com/"
+                  }
+                ]
+              },
+              {
+                "text": "Hand Daily: in review, submitted Dec 12.",
+                "links": []
+              },
+              {
+                "text": "Digital Minimalist tools library: in review, submitted Dec 12.",
+                "links": []
+              },
+              {
+                "text": "Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.",
+                "links": []
+              },
+              {
+                "text": "App Comrade: not submitted, their submit form is broken.",
+                "links": []
+              },
+              {
+                "text": "AlternativeTo: submitted Dec 13, in the free review queue.",
+                "links": []
+              },
+              {
+                "text": "SaaSHub: submitted Dec 13, pending approval.",
                 "links": []
               }
             ]

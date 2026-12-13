@@ -74,7 +74,15 @@ Last updated: 2026-12-13
 
 ### Listings
 
-- New: Listings sweep: 73 places found. Submitted to 5: live on Get Indie Apps and Indie Apps; in review at Plinth, Hand Daily and the Digital Minimalist tools library.
+- [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live, Dec 12.
+- [Indie Apps](https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577): live, Dec 12.
+- [Plinth](https://www.ontheplinth.com/): accepted into the collection, Dec 12. Website fix to https://www.scrollfixapp.com/ requested Dec 13, no reply yet.
+- Hand Daily: in review, submitted Dec 12.
+- Digital Minimalist tools library: in review, submitted Dec 12.
+- Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.
+- App Comrade: not submitted, their submit form is broken.
+- AlternativeTo: submitted Dec 13, in the free review queue.
+- SaaSHub: submitted Dec 13, pending approval.
 
 ### Pitches
 
@@ -172,7 +180,15 @@ Last updated: 2026-12-13
 
 #### Listings
 
-- New: Listings sweep: 73 places found. Submitted to 5: live on Get Indie Apps and Indie Apps; in review at Plinth, Hand Daily and the Digital Minimalist tools library.
+- [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live, Dec 12.
+- [Indie Apps](https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577): live, Dec 12.
+- [Plinth](https://www.ontheplinth.com/): accepted into the collection, Dec 12. Website fix to https://www.scrollfixapp.com/ requested Dec 13, no reply yet.
+- Hand Daily: in review, submitted Dec 12.
+- Digital Minimalist tools library: in review, submitted Dec 12.
+- Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.
+- App Comrade: not submitted, their submit form is broken.
+- AlternativeTo: submitted Dec 13, in the free review queue.
+- SaaSHub: submitted Dec 13, pending approval.
 
 #### Pitches
 
