@@ -1134,7 +1134,6 @@
         "items": [
           {
             "text": "New homepage design is live at scrollfixapp.com (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).",
-            "tag": "new",
             "links": [
               {
                 "label": "scrollfixapp.com",
@@ -1489,7 +1488,6 @@
             "items": [
               {
                 "text": "New homepage design is live at scrollfixapp.com (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).",
-                "tag": "new",
                 "links": [
                   {
                     "label": "scrollfixapp.com",

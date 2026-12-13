@@ -66,7 +66,7 @@ Last updated: 2026-12-13
 
 ### Homepage
 
-- New: New homepage design is live at [scrollfixapp.com](https://www.scrollfixapp.com/) (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).
+- New homepage design is live at [scrollfixapp.com](https://www.scrollfixapp.com/) (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).
 
 ### Creators
 
@@ -164,7 +164,7 @@ Last updated: 2026-12-13
 
 #### Homepage
 
-- New: New homepage design is live at [scrollfixapp.com](https://www.scrollfixapp.com/) (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).
+- New homepage design is live at [scrollfixapp.com](https://www.scrollfixapp.com/) (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).
 
 #### Creators
 
