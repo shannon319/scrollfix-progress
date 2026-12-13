@@ -8,7 +8,7 @@ Last updated: 2026-12-13
 
 ## Done this week
 
-### Update for Shayaan: since the last update (Dec 13, 2026)
+### Since the last update (Dec 13, 2026)
 
 - Homepage is live at [scrollfixapp.com](https://www.scrollfixapp.com/). The other pages haven't changed yet.
 - Directory listings are in [Listings](#channel-listings). SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.
@@ -18,6 +18,14 @@ Last updated: 2026-12-13
 - The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval. See [Reddit](#channel-reddit).
 - Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.
 - Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.
+
+### Open questions and issues
+
+- Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Shayaan to confirm in App Store Connect before we update the listing copy.
+- 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Shayaan to confirm and fix the description.
+- Pick an App Store title (A, B or C).
+- Get App Store Connect access from Shayaan (Marketing role) for App Store search data and listing edits.
+- App Store listing copy before and after is drafted and waiting on Shannon's go and App Store Connect access.
 
 ### Quora
 
@@ -119,9 +127,11 @@ Last updated: 2026-12-13
 
 ## Needs your decision
 
+- Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Shayaan to confirm in App Store Connect before we update the listing copy.
+- 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Shayaan to confirm and fix the description.
 - Pick an App Store title (A, B or C).
 - Get App Store Connect access from Shayaan (Marketing role) for App Store search data and listing edits.
-- Check the "60+ hours a month" homepage claim with Shayaan.
+- App Store listing copy before and after is drafted and waiting on Shannon's go and App Store Connect access.
 
 ## All done so far
 
