@@ -68,6 +68,45 @@ h3 { margin: 0; font-size: 1rem; }
   border: 0;
 }
 
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 0 0 1.15rem;
+}
+
+.site-nav a {
+  color: #6e6e6e;
+  text-decoration: none;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--ink);
+}
+
+.sweep {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.2rem 1.1rem 0.9rem;
+  margin-top: 1rem;
+}
+
+.sweep summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.85rem 0;
+}
+
+.sweep h3 { margin: 1.15rem 0 0.3rem; font-size: 1.05rem; }
+.sweep h4 { margin: 0.75rem 0 0.2rem; color: var(--muted); font-size: 0.95rem; font-weight: 600; }
+.sweep p { margin: 0.75rem 0 0; }
+
 .header-row {
   display: flex;
   flex-wrap: wrap;

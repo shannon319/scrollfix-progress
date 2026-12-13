@@ -12,6 +12,7 @@ const TAB_IDS = new Set(TABS.map((tab) => tab.id));
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 let progress = null;
+let competitors = { weeks: [] };
 let focusOnApply = false;
 
 function esc(value) {
@@ -131,7 +132,73 @@ function renderLog() {
 
 function routeFromHash() {
   const raw = (location.hash || "").replace(/^#/, "");
-  return { tab: TAB_IDS.has(raw) ? raw : "done-this-week" };
+  if (raw === "competitors" || raw.startsWith("competitors/")) {
+    return { section: "competitors", tab: "done-this-week" };
+  }
+  return { section: "progress", tab: TAB_IDS.has(raw) ? raw : "done-this-week" };
+}
+
+function inlineHtml(text) {
+  const parts = [];
+  const pattern = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+  let last = 0;
+  let match;
+  while ((match = pattern.exec(text))) {
+    parts.push(esc(text.slice(last, match.index)));
+    parts.push(linkHtml(match[2], match[1]));
+    last = match.index + match[0].length;
+  }
+  parts.push(esc(text.slice(last)));
+  return parts.join("");
+}
+
+function renderSweepBody(markdown) {
+  const lines = String(markdown || "").replace(/\r\n/g, "\n").split("\n");
+  let html = "";
+  let inList = false;
+  const closeList = () => {
+    if (!inList) return;
+    html += "</ul>";
+    inList = false;
+  };
+  for (const line of lines) {
+    if (!line.trim()) {
+      closeList();
+      continue;
+    }
+    if (line.startsWith("### ")) {
+      closeList();
+      html += `<h3>${inlineHtml(line.slice(4))}</h3>`;
+      continue;
+    }
+    if (line.trim() === "What's new") {
+      closeList();
+      html += "<h4>What's new</h4>";
+      continue;
+    }
+    if (line.startsWith("- ")) {
+      if (!inList) {
+        html += '<ul class="plain">';
+        inList = true;
+      }
+      html += `<li>${inlineHtml(line.slice(2))}</li>`;
+      continue;
+    }
+    closeList();
+    html += `<p>${inlineHtml(line)}</p>`;
+  }
+  closeList();
+  return html;
+}
+
+function renderCompetitors() {
+  const weeks = [...((competitors && competitors.weeks) || [])].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+  if (!weeks.length) return '<p class="empty">No competitor sweeps yet.</p>';
+  return weeks.map((week, index) => `
+    <details class="sweep" ${index === 0 ? "open" : ""}>
+      <summary>${esc(week.title || week.date || "Weekly sweep")}</summary>
+      ${renderSweepBody(week.body)}
+    </details>`).join("");
 }
 
 function render() {
@@ -160,30 +227,49 @@ function render() {
     </section>`).join("");
 
   document.getElementById("app").innerHTML = `
+    <nav class="site-nav" aria-label="Site">
+      <a href="#done-this-week" data-section="progress">Progress</a>
+      <a href="#competitors" data-section="competitors">Competitor analysis</a>
+    </nav>
     <header>
       <div class="header-row">
         <h1>${esc(title)}</h1>
         <p class="updated">Last updated <time datetime="${esc(updated)}">${esc(friendly)}</time></p>
       </div>
       <p class="header-links">${headerLinks}</p>
-      <div class="tabs" role="tablist" aria-label="Sections">${tabs}</div>
+      <div class="tabs" id="progress-tabs" role="tablist" aria-label="Sections">${tabs}</div>
     </header>
-    ${panels}
+    <div id="progress-view">${panels}</div>
+    <div id="competitor-view" hidden>${renderCompetitors()}</div>
   `;
   applyRoute(routeFromHash(), false);
 }
 
 function applyRoute(route, focusPanel) {
+  const onCompetitors = route.section === "competitors";
+  const progressView = document.getElementById("progress-view");
+  const competitorView = document.getElementById("competitor-view");
+  const tabs = document.getElementById("progress-tabs");
+  if (progressView) progressView.hidden = onCompetitors;
+  if (competitorView) competitorView.hidden = !onCompetitors;
+  if (tabs) tabs.hidden = onCompetitors;
+  document.querySelectorAll("[data-section]").forEach((link) => {
+    if (link.getAttribute("data-section") === (onCompetitors ? "competitors" : "progress")) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
   document.querySelectorAll("[data-tab]").forEach((button) => {
-    const selected = button.getAttribute("data-tab") === route.tab;
+    const selected = !onCompetitors && button.getAttribute("data-tab") === route.tab;
     button.setAttribute("aria-selected", String(selected));
     button.tabIndex = selected ? 0 : -1;
   });
   document.querySelectorAll(".panel").forEach((panel) => {
-    panel.hidden = panel.id !== `panel-${route.tab}`;
+    panel.hidden = onCompetitors || panel.id !== `panel-${route.tab}`;
   });
   if (focusPanel) {
-    const panel = document.getElementById(`panel-${route.tab}`);
+    const panel = onCompetitors ? competitorView : document.getElementById(`panel-${route.tab}`);
     if (panel) panel.focus();
   }
 }
@@ -198,6 +284,13 @@ function go(hash, focusPanel) {
 function bind() {
   const app = document.getElementById("app");
   app.addEventListener("click", (event) => {
+    const sectionLink = event.target.closest("[data-section]");
+    if (sectionLink) {
+      event.preventDefault();
+      if (sectionLink.getAttribute("data-section") === "competitors") go("competitors", true);
+      else if (routeFromHash().section !== "progress") go("done-this-week", true);
+      return;
+    }
     const tab = event.target.closest("[data-tab]");
     if (tab) go(tab.getAttribute("data-tab"), true);
   });
@@ -230,6 +323,12 @@ async function main() {
     const response = await fetch("data/progress.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     progress = await response.json();
+    try {
+      const competitorResponse = await fetch("data/competitors.json", { cache: "no-cache" });
+      if (competitorResponse.ok) competitors = await competitorResponse.json();
+    } catch (competitorError) {
+      console.error(competitorError);
+    }
     render();
   } catch (error) {
     console.error(error);

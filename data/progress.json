@@ -1046,6 +1046,21 @@
             ]
           }
         ]
+      },
+      {
+        "channel": "Competitor analysis",
+        "items": [
+          {
+            "text": "Ran the first weekly competitor sweep and added a Competitor analysis page.",
+            "tag": "new",
+            "links": [
+              {
+                "label": "Competitor analysis",
+                "url": "#competitors"
+              }
+            ]
+          }
+        ]
       }
     ],
     "next_week": [
@@ -1260,6 +1275,21 @@
                   {
                     "label": "r/ProductivityApps post (removed, needs 10 sub karma)",
                     "url": "https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "channel": "Competitor analysis",
+            "items": [
+              {
+                "text": "Ran the first weekly competitor sweep and added a Competitor analysis page.",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "Competitor analysis",
+                    "url": "#competitors"
                   }
                 ]
               }

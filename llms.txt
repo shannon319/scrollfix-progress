@@ -6,7 +6,8 @@ Private status page for ScrollFix cofounders Shannon Kearns and Shayaan Jagtap, 
 
 The HTML page renders `data/progress.json` in the browser. These files are the same content without JavaScript:
 
-- [Progress JSON](https://shannon319.github.io/scrollfix-progress/data/progress.json): source of truth. Edit this file to update the site.
+- [Progress JSON](https://shannon319.github.io/scrollfix-progress/data/progress.json): source of truth for the Progress tabs. Edit this file to update the site.
+- [Competitor sweeps](https://shannon319.github.io/scrollfix-progress/data/competitors.json): weekly competitor notes. Add a week to the `weeks` array. The page is `#competitors`.
 - [Progress Markdown](https://shannon319.github.io/scrollfix-progress/progress.md): Markdown mirror generated from the JSON.
 - [Page](https://shannon319.github.io/scrollfix-progress/): human view. Requires JavaScript.
 

@@ -52,6 +52,11 @@ Last updated: 2026-12-13
   - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
   - [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 
+### Competitor analysis
+
+- New: Ran the first weekly competitor sweep and added a Competitor analysis page.
+  - [Competitor analysis](#competitors)
+
 ## Next week
 
 - New Quora answers every 3 days, starting Dec 13.
@@ -113,6 +118,11 @@ Last updated: 2026-12-13
   - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
   - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
   - [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+
+#### Competitor analysis
+
+- New: Ran the first weekly competitor sweep and added a Competitor analysis page.
+  - [Competitor analysis](#competitors)
 
 ### No date
 
