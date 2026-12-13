@@ -783,7 +783,7 @@
       "start": "2026-12-14",
       "items": [
         {
-          "title": "Articles 1 to 3, Mon/Wed/Fri: Best apps to block Instagram Reels, Free ways to hide Instagram Reels, Why you can't turn off YouTube Shorts",
+          "title": "Publish 5 new website guides, one each weekday",
           "kind": "new",
           "status": "planned",
           "links": []
@@ -812,6 +812,18 @@
               "url": "https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32"
             }
           ]
+        },
+        {
+          "title": "Weekly competitor and market sweep (Mondays)",
+          "kind": "new",
+          "status": "planned",
+          "links": []
+        },
+        {
+          "title": "Weekly check of where ScrollFix shows up in Google and AI answers",
+          "kind": "new",
+          "status": "planned",
+          "links": []
         }
       ]
     }
@@ -889,6 +901,36 @@
                 "url": "https://www.scrollfixapp.com/guides/screen-time-reels-shorts"
               }
             ]
+          },
+          {
+            "text": "Free ways to hide Instagram Reels on iPhone",
+            "tag": "new",
+            "links": [
+              {
+                "label": "Free ways to hide Instagram Reels on iPhone",
+                "url": "https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone"
+              }
+            ]
+          },
+          {
+            "text": "Why you can't fully turn off YouTube Shorts",
+            "tag": "new",
+            "links": [
+              {
+                "label": "Why you can't fully turn off YouTube Shorts",
+                "url": "https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts"
+              }
+            ]
+          },
+          {
+            "text": "Should you delete Instagram or filter it?",
+            "tag": "new",
+            "links": [
+              {
+                "label": "Should you delete Instagram or filter it?",
+                "url": "https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it"
+              }
+            ]
           }
         ]
       },
@@ -953,9 +995,11 @@
     ],
     "next_week": [
       "New Quora answers every 3 days, starting Dec 13.",
-      "Publish 3 new website guides (articles 1 to 3 of the 12-article plan): Best apps to block Instagram Reels, Free ways to hide Instagram Reels, and Why you can't turn off YouTube Shorts.",
+      "Publish 5 new website guides, one each weekday",
       "Submit all ScrollFix site pages to Google Search Console.",
-      "Finish the App Store optimization plan."
+      "Finish the App Store optimization plan.",
+      "Weekly competitor and market sweep (Mondays)",
+      "Weekly check of where ScrollFix shows up in Google and AI answers"
     ],
     "decisions": [
       {
@@ -1038,6 +1082,36 @@
                   {
                     "label": "Screen Time for Reels and Shorts",
                     "url": "https://www.scrollfixapp.com/guides/screen-time-reels-shorts"
+                  }
+                ]
+              },
+              {
+                "text": "Free ways to hide Instagram Reels on iPhone",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "Free ways to hide Instagram Reels on iPhone",
+                    "url": "https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone"
+                  }
+                ]
+              },
+              {
+                "text": "Why you can't fully turn off YouTube Shorts",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "Why you can't fully turn off YouTube Shorts",
+                    "url": "https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts"
+                  }
+                ]
+              },
+              {
+                "text": "Should you delete Instagram or filter it?",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "Should you delete Instagram or filter it?",
+                    "url": "https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it"
                   }
                 ]
               }

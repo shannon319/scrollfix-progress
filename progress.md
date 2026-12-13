@@ -24,6 +24,9 @@ Last updated: 2026-12-13
   - [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
   - [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
   - [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
+- New: [Free ways to hide Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone)
+- New: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts)
+- New: [Should you delete Instagram or filter it?](https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it)
 
 ### Content engine
 
@@ -48,9 +51,11 @@ Last updated: 2026-12-13
 ## Next week
 
 - New Quora answers every 3 days, starting Dec 13.
-- Publish 3 new website guides (articles 1 to 3 of the 12-article plan): Best apps to block Instagram Reels, Free ways to hide Instagram Reels, and Why you can't turn off YouTube Shorts.
+- Publish 5 new website guides, one each weekday
 - Submit all ScrollFix site pages to Google Search Console.
 - Finish the App Store optimization plan.
+- Weekly competitor and market sweep (Mondays)
+- Weekly check of where ScrollFix shows up in Google and AI answers
 
 ## Needs your decision
 
@@ -77,6 +82,9 @@ Last updated: 2026-12-13
   - [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
   - [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
   - [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
+- New: [Free ways to hide Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone)
+- New: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts)
+- New: [Should you delete Instagram or filter it?](https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it)
 
 #### Content engine
 
