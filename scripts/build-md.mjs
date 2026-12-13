@@ -247,7 +247,8 @@ function tagLabel(tag) {
 
 function viewItemLines(item) {
   const tag = tagLabel(item.tag);
-  const prefix = tag ? `${tag}: ` : "";
+  const owner = item.owner ? `**${item.owner}:** ` : "";
+  const prefix = `${owner}${tag ? `${tag}: ` : ""}`;
   if (item.tail && item.tail.url && item.tail.label) {
     return [`- ${prefix}${mdText(item.text)} [${item.tail.label}](${item.tail.url})`];
   }
@@ -293,7 +294,8 @@ if (!views) {
 
   lines.push("## Needs your decision", "");
   for (const item of views.decisions || []) {
-    lines.push(`- ${item.text}`);
+    const owner = item.owner ? `**${item.owner}:** ` : "";
+    lines.push(`- ${owner}${item.text}`);
     for (const link of linkLines(item.links)) lines.push(`  ${link}`);
   }
   lines.push("");

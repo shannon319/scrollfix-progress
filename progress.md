@@ -22,11 +22,12 @@ Last updated: 2026-12-13
 
 ### Open questions and issues
 
-- Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Shayaan to confirm in App Store Connect before we update the listing copy.
-- 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Shayaan to confirm and fix the description.
-- Pick an App Store title (A, B or C).
-- Get App Store Connect access from Shayaan (Marketing role) for App Store search data and listing edits.
-- App Store listing copy before and after is drafted and waiting on Shannon's go and App Store Connect access.
+- **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
+- **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
+- **Shannon:** Pick an App Store title (A, B or C).
+- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
+- **Shannon:** Approve the App Store listing copy before and after.
+- **Shannon:** Send the 10 drafted creator emails.
 
 ### Quora
 
@@ -141,11 +142,12 @@ Last updated: 2026-12-13
 
 ## Needs your decision
 
-- Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Shayaan to confirm in App Store Connect before we update the listing copy.
-- 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Shayaan to confirm and fix the description.
-- Pick an App Store title (A, B or C).
-- Get App Store Connect access from Shayaan (Marketing role) for App Store search data and listing edits.
-- App Store listing copy before and after is drafted and waiting on Shannon's go and App Store Connect access.
+- **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
+- **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
+- **Shannon:** Pick an App Store title (A, B or C).
+- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
+- **Shannon:** Approve the App Store listing copy before and after.
+- **Shannon:** Send the 10 drafted creator emails.
 
 ## All done so far
 

@@ -918,23 +918,33 @@
         "channel": "Open questions and issues",
         "items": [
           {
-            "text": "Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Shayaan to confirm in App Store Connect before we update the listing copy.",
+            "owner": "Shayaan",
+            "text": "Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.",
             "links": []
           },
           {
-            "text": "60+ hours claim: the App Store description says \"Take back 60+ hours a week\", but screenshot 6 and the homepage say \"60+ hours a month\". Shannon thinks month is right. Shayaan to confirm and fix the description.",
+            "owner": "Shayaan",
+            "text": "60+ hours claim: the App Store description says \"Take back 60+ hours a week\", but screenshot 6 and the homepage say \"60+ hours a month\". Shannon thinks month is right. Confirm and fix the description.",
             "links": []
           },
           {
+            "owner": "Shannon",
             "text": "Pick an App Store title (A, B or C).",
             "links": []
           },
           {
-            "text": "Get App Store Connect access from Shayaan (Marketing role) for App Store search data and listing edits.",
+            "owner": "Shayaan",
+            "text": "App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.",
             "links": []
           },
           {
-            "text": "App Store listing copy before and after is drafted and waiting on Shannon's go and App Store Connect access.",
+            "owner": "Shannon",
+            "text": "Approve the App Store listing copy before and after.",
+            "links": []
+          },
+          {
+            "owner": "Shannon",
+            "text": "Send the 10 drafted creator emails.",
             "links": []
           }
         ]
@@ -1421,19 +1431,28 @@
     ],
     "decisions": [
       {
-        "text": "Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Shayaan to confirm in App Store Connect before we update the listing copy."
+        "owner": "Shayaan",
+        "text": "Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy."
       },
       {
-        "text": "60+ hours claim: the App Store description says \"Take back 60+ hours a week\", but screenshot 6 and the homepage say \"60+ hours a month\". Shannon thinks month is right. Shayaan to confirm and fix the description."
+        "owner": "Shayaan",
+        "text": "60+ hours claim: the App Store description says \"Take back 60+ hours a week\", but screenshot 6 and the homepage say \"60+ hours a month\". Shannon thinks month is right. Confirm and fix the description."
       },
       {
+        "owner": "Shannon",
         "text": "Pick an App Store title (A, B or C)."
       },
       {
-        "text": "Get App Store Connect access from Shayaan (Marketing role) for App Store search data and listing edits."
+        "owner": "Shayaan",
+        "text": "App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits."
       },
       {
-        "text": "App Store listing copy before and after is drafted and waiting on Shannon's go and App Store Connect access."
+        "owner": "Shannon",
+        "text": "Approve the App Store listing copy before and after."
+      },
+      {
+        "owner": "Shannon",
+        "text": "Send the 10 drafted creator emails."
       }
     ],
     "all_done": [

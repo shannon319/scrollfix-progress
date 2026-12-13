@@ -58,23 +58,29 @@ function tagHtml(tag) {
   return "";
 }
 
+function ownerHtml(owner) {
+  if (!owner) return "";
+  return `<strong>${esc(owner)}:</strong> `;
+}
+
 function itemHtml(item) {
   const links = item.links || [];
   const tag = tagHtml(item.tag);
+  const owner = ownerHtml(item.owner);
   if (item.tail && item.tail.url) {
-    return `<li>${tag}${esc(item.text || "")} ${linkHtml(item.tail.url, item.tail.label)}</li>`;
+    return `<li>${owner}${tag}${esc(item.text || "")} ${linkHtml(item.tail.url, item.tail.label)}</li>`;
   }
   if (links.length === 1 && item.text === links[0].label) {
-    return `<li>${tag}${linkHtml(links[0].url, links[0].label)}</li>`;
+    return `<li>${owner}${tag}${linkHtml(links[0].url, links[0].label)}</li>`;
   }
   if (links.length === 1 && item.text && item.text.includes(links[0].label)) {
     const [before, after] = item.text.split(links[0].label);
-    return `<li>${tag}${esc(before)}${linkHtml(links[0].url, links[0].label)}${esc(after || "")}</li>`;
+    return `<li>${owner}${tag}${esc(before)}${linkHtml(links[0].url, links[0].label)}${esc(after || "")}</li>`;
   }
   const nested = links.length
     ? `<ul class="bullets">${links.map((link) => `<li>${linkHtml(link.url, link.label)}</li>`).join("")}</ul>`
     : "";
-  return `<li>${tag}${esc(item.text || "")}${nested}</li>`;
+  return `<li>${owner}${tag}${esc(item.text || "")}${nested}</li>`;
 }
 
 function channelAnchor(name) {
@@ -112,7 +118,8 @@ function renderDecisions() {
   if (!items.length) return '<p class="empty">Nothing waiting on you.</p>';
   return `<ul class="plain next-list">${items.map((item) => {
     const links = (item.links || []).map((link) => ` ${linkHtml(link.url, link.label)}`).join("");
-    return `<li>${esc(item.text || "")}${links}</li>`;
+    const owner = item.owner ? `<strong>${esc(item.owner)}:</strong> ` : "";
+    return `<li>${owner}${esc(item.text || "")}${links}</li>`;
   }).join("")}</ul>`;
 }
 
