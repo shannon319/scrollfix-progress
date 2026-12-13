@@ -8,6 +8,7 @@ The HTML page renders `data/progress.json` in the browser. These files are the s
 
 - [Progress JSON](https://shannon319.github.io/scrollfix-progress/data/progress.json): source of truth for the Progress tabs. Edit this file to update the site.
 - [Competitor sweeps](https://shannon319.github.io/scrollfix-progress/data/competitors.json): weekly competitor notes. Add a week to the `weeks` array. The page is `#competitors`.
+- [Weekly report](https://shannon319.github.io/scrollfix-progress/data/weekly.json): week-by-week report. Add a week to the `weeks` array (newest can be listed in any order; the page sorts by `start`). The page is `#weekly`.
 - [Progress Markdown](https://shannon319.github.io/scrollfix-progress/progress.md): Markdown mirror generated from the JSON.
 - [Page](https://shannon319.github.io/scrollfix-progress/): human view. Requires JavaScript.
 
