@@ -881,6 +881,14 @@
             ]
           },
           {
+            "text": "10 creator emails are drafted and waiting for Shannon to send.",
+            "tail": {
+              "label": "See Creators.",
+              "url": "#channel-creators"
+            },
+            "links": []
+          },
+          {
             "text": "3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.",
             "links": []
           },
@@ -889,13 +897,12 @@
             "links": []
           },
           {
-            "text": "The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval. See Reddit.",
-            "links": [
-              {
-                "label": "Reddit",
-                "url": "#channel-reddit"
-              }
-            ]
+            "text": "Reddit: Shannon's comment in the r/iosapps December App Shelf thread is live. The r/SideProject post and the r/ProductivityApps post were both removed. r/ProductivityApps needs 10 karma in that sub before posting.",
+            "links": [],
+            "tail": {
+              "label": "See Reddit.",
+              "url": "#channel-reddit"
+            }
           },
           {
             "text": "Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.",
@@ -1202,19 +1209,28 @@
         "channel": "Reddit",
         "items": [
           {
-            "text": "The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.",
-            "tag": "new",
+            "text": "r/iosapps App Shelf comment (live)",
             "links": [
               {
                 "label": "r/iosapps App Shelf comment (live)",
                 "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
-              },
+              }
+            ]
+          },
+          {
+            "text": "r/SideProject post (removed)",
+            "links": [
               {
                 "label": "r/SideProject post (removed)",
                 "url": "https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/"
-              },
+              }
+            ]
+          },
+          {
+            "text": "r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)",
+            "links": [
               {
-                "label": "r/ProductivityApps post (waiting on mod approval)",
+                "label": "r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)",
                 "url": "https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65"
               }
             ]
@@ -1257,8 +1273,59 @@
         "channel": "Creators",
         "items": [
           {
-            "text": "Found 28 digital wellness creators; 10 personal outreach emails drafted with a free year (code FRIENDS4FREE), waiting for Shannon to send.",
-            "tag": "new",
+            "text": "Digital wellness creators picked for a free-year offer. 10 emails are drafted in Shannon's Gmail and none have been sent yet.",
+            "links": []
+          },
+          {
+            "text": "Nik Sol, Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Jose Briones, Moving Offline, Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Charlie DT, Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Pia Ceres, Semi-Offline, Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Aditi Mandal, Take Back Your Time, Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Owen Hill, Phone Bad Life Good, Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Marisha Pink, The Digital Diet Coach, Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Julianne August, Overcome Digital Distraction, Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Phoneaholics Anonymous (Amy and Ramiro), Tier A, drafted",
+            "links": []
+          },
+          {
+            "text": "Colin Corby, The Digital Detox Coach, Tier B, drafted",
+            "links": []
+          },
+          {
+            "text": "Jason Chin, The Digital Minimalist, Tier A, not drafted (no public email)",
+            "links": []
+          },
+          {
+            "text": "Catherine Price, Tier B, not drafted (contact form only)",
+            "links": []
+          },
+          {
+            "text": "Skipped for now because they can only be reached by YouTube, Substack message or post: Notes From Slavy, unwiredo, Your Friend Owen, Matthew Cassinelli, C. A. McLaren, Charlie Rewilding, Andrew Loura.",
             "links": []
           }
         ]
@@ -1634,19 +1701,28 @@
             "channel": "Reddit",
             "items": [
               {
-                "text": "The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.",
-                "tag": "new",
+                "text": "r/iosapps App Shelf comment (live)",
                 "links": [
                   {
                     "label": "r/iosapps App Shelf comment (live)",
                     "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
-                  },
+                  }
+                ]
+              },
+              {
+                "text": "r/SideProject post (removed)",
+                "links": [
                   {
                     "label": "r/SideProject post (removed)",
                     "url": "https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/"
-                  },
+                  }
+                ]
+              },
+              {
+                "text": "r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)",
+                "links": [
                   {
-                    "label": "r/ProductivityApps post (waiting on mod approval)",
+                    "label": "r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)",
                     "url": "https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65"
                   }
                 ]
@@ -1689,8 +1765,59 @@
             "channel": "Creators",
             "items": [
               {
-                "text": "Found 28 digital wellness creators; 10 personal outreach emails drafted with a free year (code FRIENDS4FREE), waiting for Shannon to send.",
-                "tag": "new",
+                "text": "Digital wellness creators picked for a free-year offer. 10 emails are drafted in Shannon's Gmail and none have been sent yet.",
+                "links": []
+              },
+              {
+                "text": "Nik Sol, Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Jose Briones, Moving Offline, Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Charlie DT, Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Pia Ceres, Semi-Offline, Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Aditi Mandal, Take Back Your Time, Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Owen Hill, Phone Bad Life Good, Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Marisha Pink, The Digital Diet Coach, Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Julianne August, Overcome Digital Distraction, Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Phoneaholics Anonymous (Amy and Ramiro), Tier A, drafted",
+                "links": []
+              },
+              {
+                "text": "Colin Corby, The Digital Detox Coach, Tier B, drafted",
+                "links": []
+              },
+              {
+                "text": "Jason Chin, The Digital Minimalist, Tier A, not drafted (no public email)",
+                "links": []
+              },
+              {
+                "text": "Catherine Price, Tier B, not drafted (contact form only)",
+                "links": []
+              },
+              {
+                "text": "Skipped for now because they can only be reached by YouTube, Substack message or post: Notes From Slavy, unwiredo, Your Friend Owen, Matthew Cassinelli, C. A. McLaren, Charlie Rewilding, Andrew Loura.",
                 "links": []
               }
             ]

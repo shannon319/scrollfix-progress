@@ -13,9 +13,10 @@ Last updated: 2026-12-13
 - Homepage is live at [scrollfixapp.com](https://www.scrollfixapp.com/). The other pages haven't changed yet.
 - Directory listings are in [Listings](#channel-listings). SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.
 - 2 new answers were posted Dec 13. See [Quora](#channel-quora). A routine adds new answers every 3 days.
+- 10 creator emails are drafted and waiting for Shannon to send. [See Creators.](#channel-creators)
 - 3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.
 - 54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.
-- The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval. See [Reddit](#channel-reddit).
+- Reddit: Shannon's comment in the r/iosapps December App Shelf thread is live. The r/SideProject post and the r/ProductivityApps post were both removed. r/ProductivityApps needs 10 karma in that sub before posting. [See Reddit.](#channel-reddit)
 - Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.
 - Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.
 
@@ -77,10 +78,9 @@ Last updated: 2026-12-13
 
 ### Reddit
 
-- New: The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.
-  - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
-  - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
-  - [r/ProductivityApps post (waiting on mod approval)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+- [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
+- [r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 - Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.
 
 ### Market and competitor analysis
@@ -93,7 +93,20 @@ Last updated: 2026-12-13
 
 ### Creators
 
-- New: Found 28 digital wellness creators; 10 personal outreach emails drafted with a free year (code FRIENDS4FREE), waiting for Shannon to send.
+- Digital wellness creators picked for a free-year offer. 10 emails are drafted in Shannon's Gmail and none have been sent yet.
+- Nik Sol, Tier A, drafted
+- Jose Briones, Moving Offline, Tier A, drafted
+- Charlie DT, Tier A, drafted
+- Pia Ceres, Semi-Offline, Tier A, drafted
+- Aditi Mandal, Take Back Your Time, Tier A, drafted
+- Owen Hill, Phone Bad Life Good, Tier A, drafted
+- Marisha Pink, The Digital Diet Coach, Tier A, drafted
+- Julianne August, Overcome Digital Distraction, Tier A, drafted
+- Phoneaholics Anonymous (Amy and Ramiro), Tier A, drafted
+- Colin Corby, The Digital Detox Coach, Tier B, drafted
+- Jason Chin, The Digital Minimalist, Tier A, not drafted (no public email)
+- Catherine Price, Tier B, not drafted (contact form only)
+- Skipped for now because they can only be reached by YouTube, Substack message or post: Notes From Slavy, unwiredo, Your Friend Owen, Matthew Cassinelli, C. A. McLaren, Charlie Rewilding, Andrew Loura.
 
 ### Listings
 
@@ -187,10 +200,9 @@ Last updated: 2026-12-13
 
 #### Reddit
 
-- New: The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.
-  - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
-  - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
-  - [r/ProductivityApps post (waiting on mod approval)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
+- [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
+- [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
+- [r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 - Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.
 
 #### Market and competitor analysis
@@ -203,7 +215,20 @@ Last updated: 2026-12-13
 
 #### Creators
 
-- New: Found 28 digital wellness creators; 10 personal outreach emails drafted with a free year (code FRIENDS4FREE), waiting for Shannon to send.
+- Digital wellness creators picked for a free-year offer. 10 emails are drafted in Shannon's Gmail and none have been sent yet.
+- Nik Sol, Tier A, drafted
+- Jose Briones, Moving Offline, Tier A, drafted
+- Charlie DT, Tier A, drafted
+- Pia Ceres, Semi-Offline, Tier A, drafted
+- Aditi Mandal, Take Back Your Time, Tier A, drafted
+- Owen Hill, Phone Bad Life Good, Tier A, drafted
+- Marisha Pink, The Digital Diet Coach, Tier A, drafted
+- Julianne August, Overcome Digital Distraction, Tier A, drafted
+- Phoneaholics Anonymous (Amy and Ramiro), Tier A, drafted
+- Colin Corby, The Digital Detox Coach, Tier B, drafted
+- Jason Chin, The Digital Minimalist, Tier A, not drafted (no public email)
+- Catherine Price, Tier B, not drafted (contact form only)
+- Skipped for now because they can only be reached by YouTube, Substack message or post: Notes From Slavy, unwiredo, Your Friend Owen, Matthew Cassinelli, C. A. McLaren, Charlie Rewilding, Andrew Loura.
 
 #### Listings
 
