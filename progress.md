@@ -20,7 +20,9 @@ Last updated: 2026-12-13
 - Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.
 - Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.
 
-### Open questions and issues
+### Human tasks
+
+Things a person on the team needs to do or decide.
 
 - **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
 - **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.

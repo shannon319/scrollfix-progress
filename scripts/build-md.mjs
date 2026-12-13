@@ -269,6 +269,7 @@ function channelLines(channels) {
   const lines = [];
   for (const group of channels || []) {
     lines.push(`### ${group.channel}`, "");
+    if (group.note) lines.push(group.note, "");
     for (const item of group.items || []) lines.push(...viewItemLines(item));
     lines.push("");
   }
@@ -305,6 +306,7 @@ if (!views) {
     lines.push(`### ${week.label}`, "");
     for (const group of week.channels || []) {
       lines.push(`#### ${group.channel}`, "");
+      if (group.note) lines.push(group.note, "");
       for (const item of group.items || []) lines.push(...viewItemLines(item));
       lines.push("");
     }

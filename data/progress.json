@@ -915,7 +915,8 @@
         ]
       },
       {
-        "channel": "Open questions and issues",
+        "channel": "Human tasks",
+        "note": "Things a person on the team needs to do or decide.",
         "items": [
           {
             "owner": "Shayaan",

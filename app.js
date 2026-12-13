@@ -92,9 +92,11 @@ function channelsHtml(channels) {
     const image = group.image
       ? `<figure class="ux-shot"><img src="${esc(group.image)}" alt="${esc(group.imageAlt || group.channel)}"></figure>`
       : "";
+    const note = group.note ? `<p class="note">${esc(group.note)}</p>` : "";
     return `
     <section class="channel" id="${esc(channelAnchor(group.channel))}">
       <h3>${esc(group.channel)}</h3>
+      ${note}
       <ul class="plain">${(group.items || []).map(itemHtml).join("")}</ul>
       ${image}
     </section>`;
