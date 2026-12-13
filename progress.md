@@ -12,7 +12,7 @@ Last updated: 2026-12-13
 
 - Homepage is live at [scrollfixapp.com](https://www.scrollfixapp.com/). The other pages haven't changed yet.
 - Directory listings are in [Listings](#channel-listings). SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.
-- 2 new answers were posted Dec 13. See [Quora](#channel-quora). A weekly routine keeps adding answers.
+- 2 new answers were posted Dec 13. See [Quora](#channel-quora). A routine adds new answers every 3 days.
 - 3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.
 - 54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.
 - The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval. See [Reddit](#channel-reddit).
@@ -26,7 +26,7 @@ Last updated: 2026-12-13
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 - New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
 - New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
-- Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A weekly routine keeps adding answers.
+- Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.
 
 ### Articles
 
@@ -70,6 +70,7 @@ Last updated: 2026-12-13
 ### Reddit
 
 - New: The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.
+  - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
   - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
   - [r/ProductivityApps post (waiting on mod approval)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 - Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.
@@ -133,7 +134,7 @@ Last updated: 2026-12-13
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 - New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
 - New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
-- Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A weekly routine keeps adding answers.
+- Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.
 
 #### Articles
 
@@ -177,6 +178,7 @@ Last updated: 2026-12-13
 #### Reddit
 
 - New: The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.
+  - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
   - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
   - [r/ProductivityApps post (waiting on mod approval)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 - Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.

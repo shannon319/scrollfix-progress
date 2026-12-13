@@ -239,7 +239,7 @@ function render() {
     ["log", "Log", renderLog()]
   ].map(([id, label, body]) => `
     <section class="panel" id="panel-${id}" role="tabpanel" aria-labelledby="tab-${id}" tabindex="-1" hidden>
-      <h2 class="sr-only">${label}</h2>
+      <h2 class="panel-title">${label}</h2>
       ${body}
     </section>`).join("");
 

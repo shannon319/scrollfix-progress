@@ -872,7 +872,7 @@
             ]
           },
           {
-            "text": "2 new answers were posted Dec 13. See Quora. A weekly routine keeps adding answers.",
+            "text": "2 new answers were posted Dec 13. See Quora. A routine adds new answers every 3 days.",
             "links": [
               {
                 "label": "Quora",
@@ -961,7 +961,7 @@
             ]
           },
           {
-            "text": "Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A weekly routine keeps adding answers.",
+            "text": "Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.",
             "links": []
           }
         ]
@@ -1181,6 +1181,10 @@
             "tag": "new",
             "links": [
               {
+                "label": "r/iosapps App Shelf comment (live)",
+                "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
+              },
+              {
                 "label": "r/SideProject post (removed)",
                 "url": "https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/"
               },
@@ -1383,7 +1387,7 @@
                 ]
               },
               {
-                "text": "Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A weekly routine keeps adding answers.",
+                "text": "Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.",
                 "links": []
               }
             ]
@@ -1602,6 +1606,10 @@
                 "text": "The r/SideProject post was removed. The r/ProductivityApps post is waiting on mod approval.",
                 "tag": "new",
                 "links": [
+                  {
+                    "label": "r/iosapps App Shelf comment (live)",
+                    "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
+                  },
                   {
                     "label": "r/SideProject post (removed)",
                     "url": "https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/"

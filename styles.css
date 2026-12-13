@@ -190,6 +190,8 @@ h3 { margin: 0; font-size: 1rem; }
 
 .week-label { margin: 1.6rem 0 0; font-size: 1.15rem; }
 
+.panel-title { font-size: 1.35rem; margin: 1.15rem 0 0.35rem; }
+
 .week-report h2 { font-size: 1.35rem; margin: 0.2rem 0 0; }
 .report-section { margin-top: 1.7rem; }
 .report-section h3 { font-size: 1.12rem; margin: 0; }
