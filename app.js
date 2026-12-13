@@ -13,7 +13,6 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 
 let progress = null;
 let competitors = { weeks: [] };
-let weekly = { weeks: [] };
 let focusOnApply = false;
 
 function esc(value) {
@@ -136,9 +135,6 @@ function routeFromHash() {
   if (raw === "competitors" || raw.startsWith("competitors/")) {
     return { section: "competitors", tab: "done-this-week" };
   }
-  if (raw === "weekly" || raw.startsWith("weekly/")) {
-    return { section: "weekly", tab: "done-this-week" };
-  }
   return { section: "progress", tab: TAB_IDS.has(raw) ? raw : "done-this-week" };
 }
 
@@ -195,46 +191,6 @@ function renderSweepBody(markdown) {
   return html;
 }
 
-function renderTable(block) {
-  const caption = block.caption ? `<caption>${esc(block.caption)}</caption>` : "";
-  const head = (block.headers || []).map((cell) => `<th>${esc(cell)}</th>`).join("");
-  const body = (block.rows || []).map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join("")}</tr>`).join("");
-  return `<div class="table-wrap"><table>${caption}<thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
-}
-
-function renderReportBlock(block) {
-  if (!block) return "";
-  if (block.type === "heading") return `<h4>${esc(block.text)}</h4>`;
-  if (block.type === "text" || block.type === "note") return `<p>${esc(block.text)}</p>`;
-  if (block.type === "items") {
-    const items = (block.items || []).map((item) => {
-      const links = (item.links || []).map((link) => `<li>${linkHtml(link.url, link.label)}</li>`).join("");
-      const nested = links ? `<ul class="bullets">${links}</ul>` : "";
-      return `<li>${esc(item.text || "")}${nested}</li>`;
-    }).join("");
-    return `<ul class="plain">${items}</ul>`;
-  }
-  if (block.type === "ordered") {
-    return `<ol class="plain">${(block.items || []).map((text) => `<li>${esc(text)}</li>`).join("")}</ol>`;
-  }
-  if (block.type === "table") return renderTable(block);
-  return "";
-}
-
-function renderWeekly() {
-  const weeks = [...((weekly && weekly.weeks) || [])].sort((a, b) => String(b.start || b.date || "").localeCompare(String(a.start || a.date || "")));
-  if (!weeks.length) return '<p class="empty">No weekly reports yet.</p>';
-  return weeks.map((week) => `
-    <article class="week-report">
-      <h2>${esc(week.label || week.title || "Weekly report")}</h2>
-      ${(week.sections || []).map((section) => `
-        <section class="report-section">
-          <h3>${esc(section.title || "")}</h3>
-          ${(section.blocks || []).map(renderReportBlock).join("")}
-        </section>`).join("")}
-    </article>`).join("");
-}
-
 function renderCompetitors() {
   const weeks = [...((competitors && competitors.weeks) || [])].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
   if (!weeks.length) return '<p class="empty">No competitor sweeps yet.</p>';
@@ -274,7 +230,6 @@ function render() {
     <nav class="site-nav" aria-label="Site">
       <a href="#done-this-week" data-section="progress">Progress</a>
       <a href="#competitors" data-section="competitors">Competitor analysis</a>
-      <a href="#weekly" data-section="weekly">Weekly report</a>
     </nav>
     <header>
       <div class="header-row">
@@ -286,7 +241,6 @@ function render() {
     </header>
     <div id="progress-view">${panels}</div>
     <div id="competitor-view" hidden>${renderCompetitors()}</div>
-    <div id="weekly-view" hidden>${renderWeekly()}</div>
   `;
   applyRoute(routeFromHash(), false);
 }
@@ -295,11 +249,9 @@ function applyRoute(route, focusPanel) {
   const section = route.section || "progress";
   const progressView = document.getElementById("progress-view");
   const competitorView = document.getElementById("competitor-view");
-  const weeklyView = document.getElementById("weekly-view");
   const tabs = document.getElementById("progress-tabs");
   if (progressView) progressView.hidden = section !== "progress";
   if (competitorView) competitorView.hidden = section !== "competitors";
-  if (weeklyView) weeklyView.hidden = section !== "weekly";
   if (tabs) tabs.hidden = section !== "progress";
   document.querySelectorAll("[data-section]").forEach((link) => {
     if (link.getAttribute("data-section") === section) link.setAttribute("aria-current", "page");
@@ -315,11 +267,7 @@ function applyRoute(route, focusPanel) {
     panel.hidden = !onProgress || panel.id !== `panel-${route.tab}`;
   });
   if (focusPanel) {
-    const panel = section === "competitors"
-      ? competitorView
-      : section === "weekly"
-        ? weeklyView
-        : document.getElementById(`panel-${route.tab}`);
+    const panel = section === "competitors" ? competitorView : document.getElementById(`panel-${route.tab}`);
     if (panel) panel.focus();
   }
 }
@@ -339,7 +287,6 @@ function bind() {
       event.preventDefault();
       const section = sectionLink.getAttribute("data-section");
       if (section === "competitors") go("competitors", true);
-      else if (section === "weekly") go("weekly", true);
       else if (routeFromHash().section !== "progress") go("done-this-week", true);
       return;
     }
@@ -380,12 +327,6 @@ async function main() {
       if (competitorResponse.ok) competitors = await competitorResponse.json();
     } catch (competitorError) {
       console.error(competitorError);
-    }
-    try {
-      const weeklyResponse = await fetch("data/weekly.json", { cache: "no-cache" });
-      if (weeklyResponse.ok) weekly = await weeklyResponse.json();
-    } catch (weeklyError) {
-      console.error(weeklyError);
     }
     render();
   } catch (error) {

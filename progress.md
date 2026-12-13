@@ -14,23 +14,36 @@ Last updated: 2026-12-13
 - New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 
-### Website
+### Articles
 
-- Updated: Updated the 7 existing website guides
-  - [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
-  - [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
-  - [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
-  - [Seven-day intentional social media](https://www.scrollfixapp.com/guides/seven-day-intentional-social-media)
-  - [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
-  - [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
-  - [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
+- Updated: [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
+- Updated: [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
+- Updated: [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
+- Updated: [Seven-day intentional social media](https://www.scrollfixapp.com/guides/seven-day-intentional-social-media)
+- Updated: [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
+- Updated: [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
+- Updated: [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
 - New: [Free ways to hide Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone)
 - New: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts)
 - New: [Should you delete Instagram or filter it?](https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it)
 - New: [Why are Instagram Reels so addictive? What's going on and what helps](https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive)
 - New: [How to stop scrolling in bed: a plan for your iPhone](https://www.scrollfixapp.com/guides/stop-scrolling-in-bed)
 - New: [What to do instead of scrolling: ideas for the gaps in your day](https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling)
-- New: Added scrollfixapp.com to Google Search Console and asked Google to index the homepage, the guides page and 9 guides. The rest go to Google on Dec 13.
+- New: [How to block Instagram on iPhone](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone)
+- Added App Store buttons, a free trial card and a QR code to every guide.
+
+### Backend
+
+- Submitted the site to Google Search Console and resubmitted the sitemap.
+- Requested Google indexing for the guides.
+- Added Apple's App Store download banner to the site.
+- New page titles for the Reels guide, the YouTube guide and the homepage.
+- Connected RevenueCat.
+
+### Performance
+
+- Search: 312 impressions and 4 clicks in the last 28 days.
+- Revenue: 5 paying subscribers, $9.30 MRR.
 
 ### Content engine
 
@@ -68,8 +81,9 @@ Last updated: 2026-12-13
 
 ## Needs your decision
 
-- Pick a homepage headline from the preview demo.
-- Turn on the setting that routes Ryan's browser through your computer, so Reddit posting can start.
+- Pick an App Store title (A, B or C).
+- Get App Store Connect access from Shayaan (Marketing role) for App Store search data and listing edits.
+- Check the "60+ hours a month" homepage claim with Shayaan.
 
 ## All done so far
 
@@ -81,23 +95,36 @@ Last updated: 2026-12-13
 - New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 
-#### Website
+#### Articles
 
-- Updated: Updated the 7 existing website guides
-  - [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
-  - [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
-  - [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
-  - [Seven-day intentional social media](https://www.scrollfixapp.com/guides/seven-day-intentional-social-media)
-  - [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
-  - [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
-  - [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
+- Updated: [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
+- Updated: [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
+- Updated: [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
+- Updated: [Seven-day intentional social media](https://www.scrollfixapp.com/guides/seven-day-intentional-social-media)
+- Updated: [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
+- Updated: [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
+- Updated: [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
 - New: [Free ways to hide Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone)
 - New: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts)
 - New: [Should you delete Instagram or filter it?](https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it)
 - New: [Why are Instagram Reels so addictive? What's going on and what helps](https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive)
 - New: [How to stop scrolling in bed: a plan for your iPhone](https://www.scrollfixapp.com/guides/stop-scrolling-in-bed)
 - New: [What to do instead of scrolling: ideas for the gaps in your day](https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling)
-- New: Added scrollfixapp.com to Google Search Console and asked Google to index the homepage, the guides page and 9 guides. The rest go to Google on Dec 13.
+- New: [How to block Instagram on iPhone](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone)
+- Added App Store buttons, a free trial card and a QR code to every guide.
+
+#### Backend
+
+- Submitted the site to Google Search Console and resubmitted the sitemap.
+- Requested Google indexing for the guides.
+- Added Apple's App Store download banner to the site.
+- New page titles for the Reels guide, the YouTube guide and the homepage.
+- Connected RevenueCat.
+
+#### Performance
+
+- Search: 312 impressions and 4 clicks in the last 28 days.
+- Revenue: 5 paying subscribers, $9.30 MRR.
 
 #### Content engine
 
