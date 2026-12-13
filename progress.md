@@ -74,6 +74,8 @@ Last updated: 2026-12-13
 - Finish the App Store optimization plan.
 - Weekly competitor and market sweep (Mondays)
 - Weekly check of where ScrollFix shows up in Google and AI answers
+- Update the App Store listing and screenshots to match the new brand, following App Store optimization best practices.
+- Make an App Store test plan.
 
 ## Needs your decision
 
