@@ -70,17 +70,17 @@ Start: 2026-12-14
 
 Status: planned
 
-#### New: Free directory listings submitted
-
-Status: planned
-
 #### New: App Store optimization plan
 
 Status: planned
 
-#### New: X 4-week test starts
+#### Updated: Revised wording on the 3 Quora answers
 
 Status: planned
+
+- [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
+- [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
+- [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 
 ## Accomplished
 
@@ -163,23 +163,6 @@ Evaluating the Astro tool. It needs approval because it is paid.
 - Evaluating the Astro tool
 - Needs approval because it is paid
 
-### Free directory listings
-
-Status: in progress
-
-Free directory listings to submit.
-
-- Submit free directory listings
-
-### X 4-week test
-
-Status: in progress
-
-A 4-week test on X starts the week of Dec 14.
-
-- 4-week test
-- Starts the week of Dec 14
-
 ## Needs a decision
 
 ### Homepage headline
@@ -195,13 +178,21 @@ Headline options were previewed. A pick is still open.
 
 ## On hold
 
+### Free directory listings
+
+Status: on hold
+
+Paused to focus on Quora and articles.
+
+- Paused to focus on Quora and articles.
+
 ### Reddit
 
 Status: on hold
 
-Paused: Reddit blocks our posting browser.
+Paused: Reddit blocks our posting browser. Trying a fix that routes through Shannon's computer.
 
-- Paused: Reddit blocks our posting browser.
+- Paused: Reddit blocks our posting browser. Trying a fix that routes through Shannon's computer.
 - [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
 - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
 - [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
@@ -262,6 +253,10 @@ Status: planned
 Status: planned
 
 - Exploring a UT intern program
+
+### X test (on hold)
+
+Status: on hold
 
 ## Activity log
 

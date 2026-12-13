@@ -205,29 +205,6 @@
           "text": "Needs approval because it is paid"
         }
       ]
-    },
-    {
-      "title": "Free directory listings",
-      "summary": "Free directory listings to submit.",
-      "workstream": "directory-listings",
-      "bullets": [
-        {
-          "text": "Submit free directory listings"
-        }
-      ]
-    },
-    {
-      "title": "X 4-week test",
-      "summary": "A 4-week test on X starts the week of Dec 14.",
-      "workstream": "x-test",
-      "bullets": [
-        {
-          "text": "4-week test"
-        },
-        {
-          "text": "Starts the week of Dec 14"
-        }
-      ]
     }
   ],
   "decisions": [
@@ -360,38 +337,31 @@
     {
       "id": "directory-listings",
       "name": "Free directory listings",
-      "status": "in progress",
-      "summary": "Free directory listings to submit.",
+      "status": "on hold",
+      "summary": "Paused to focus on Quora and articles.",
       "bullets": [
         {
-          "text": "Submit free directory listings"
+          "text": "Paused to focus on Quora and articles."
         }
       ],
       "links": []
     },
     {
       "id": "x-test",
-      "name": "X 4-week test",
-      "status": "in progress",
-      "summary": "A 4-week test on X starts the week of Dec 14.",
-      "bullets": [
-        {
-          "text": "4-week test"
-        },
-        {
-          "text": "Starts the week of Dec 14"
-        }
-      ],
+      "name": "X test (on hold)",
+      "status": "on hold",
+      "summary": "On hold.",
+      "bullets": [],
       "links": []
     },
     {
       "id": "reddit",
       "name": "Reddit",
       "status": "on hold",
-      "summary": "Paused: Reddit blocks our posting browser.",
+      "summary": "Paused: Reddit blocks our posting browser. Trying a fix that routes through Shannon's computer.",
       "bullets": [
         {
-          "text": "Paused: Reddit blocks our posting browser."
+          "text": "Paused: Reddit blocks our posting browser. Trying a fix that routes through Shannon's computer."
         },
         {
           "text": "r/iosapps App Shelf comment (live)",
@@ -819,22 +789,29 @@
           "links": []
         },
         {
-          "title": "Free directory listings submitted",
-          "kind": "new",
-          "status": "planned",
-          "links": []
-        },
-        {
           "title": "App Store optimization plan",
           "kind": "new",
           "status": "planned",
           "links": []
         },
         {
-          "title": "X 4-week test starts",
-          "kind": "new",
+          "title": "Revised wording on the 3 Quora answers",
+          "kind": "updated",
           "status": "planned",
-          "links": []
+          "links": [
+            {
+              "label": "How to turn off Instagram Reels",
+              "url": "https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32"
+            },
+            {
+              "label": "How to turn off YouTube Shorts",
+              "url": "https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32"
+            },
+            {
+              "label": "Staying in touch after deleting Instagram",
+              "url": "https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32"
+            }
+          ]
         }
       ]
     }

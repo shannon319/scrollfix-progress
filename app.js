@@ -29,7 +29,7 @@ const STATUS_BY_CHIP = {
   planned: "planned"
 };
 
-const IN_PROGRESS_ORDER = ["quora", "content-plan", "aso", "directory-listings", "x-test"];
+const IN_PROGRESS_ORDER = ["quora", "content-plan", "aso"];
 
 let progress = null;
 let focusOnApply = false;
@@ -122,7 +122,7 @@ function renderAccomplishments() {
 }
 
 function orderedWorkstreams(status, order) {
-  const items = (progress.workstreams || []).filter((item) => item.status === status);
+  const items = (progress.workstreams || []).filter((item) => item.status === status && item.id !== "x-test");
   if (!order) return items;
   return [...items].sort((a, b) => {
     const ai = order.indexOf(a.id);
@@ -141,7 +141,7 @@ function workstreamStack(items) {
 
 function renderInProgress() {
   const active = workstreamStack(orderedWorkstreams("in progress", IN_PROGRESS_ORDER));
-  const held = (progress.workstreams || []).filter((item) => item.status === "on hold");
+  const held = (progress.workstreams || []).filter((item) => item.status === "on hold" && item.id !== "x-test");
   if (!held.length) return active;
   return `${active}<h3 class="group-label">On hold</h3>${workstreamStack(held)}`;
 }
@@ -149,8 +149,10 @@ function renderInProgress() {
 function renderUpNext() {
   const all = progress.workstreams || [];
   const aso = all.find((item) => item.id === "aso");
+  const xTest = all.find((item) => item.id === "x-test");
   const planned = all.filter((item) => item.status === "planned" && item.id !== "aso");
-  return workstreamStack(aso ? [aso, ...planned] : planned);
+  const items = [...(aso ? [aso] : []), ...planned, ...(xTest ? [xTest] : [])];
+  return workstreamStack(items);
 }
 
 function renderWeeks() {

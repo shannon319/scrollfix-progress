@@ -280,7 +280,7 @@ for (const item of accomplishments) {
 }
 
 lines.push("## In progress", "");
-const inProgressOrder = ["quora", "content-plan", "aso", "directory-listings", "x-test"];
+const inProgressOrder = ["quora", "content-plan", "aso"];
 const inProgress = workstreams
   .filter((item) => item.status === "in progress")
   .sort((a, b) => (inProgressOrder.indexOf(a.id) < 0 ? 99 : inProgressOrder.indexOf(a.id)) - (inProgressOrder.indexOf(b.id) < 0 ? 99 : inProgressOrder.indexOf(b.id)));
@@ -309,7 +309,7 @@ for (const item of decisions) {
 }
 
 lines.push("## On hold", "");
-const onHold = workstreams.filter((item) => item.status === "on hold");
+const onHold = workstreams.filter((item) => item.status === "on hold" && item.id !== "x-test");
 if (!onHold.length) lines.push("Nothing on hold.", "");
 for (const item of onHold) {
   lines.push(`### ${item.name}`, "");
@@ -320,8 +320,9 @@ for (const item of onHold) {
 
 lines.push("## Up next", "");
 const aso = workstreams.find((item) => item.id === "aso");
+const xTest = workstreams.find((item) => item.id === "x-test");
 const planned = workstreams.filter((item) => item.status === "planned" && item.id !== "aso");
-const upNext = aso ? [aso, ...planned] : planned;
+const upNext = [...(aso ? [aso] : []), ...planned, ...(xTest ? [xTest] : [])];
 if (!upNext.length) lines.push("Nothing planned.", "");
 for (const item of upNext) {
   lines.push(`### ${item.name}`, "");
