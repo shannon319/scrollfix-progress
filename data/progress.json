@@ -1027,9 +1027,24 @@
                 "url": "https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone"
               }
             ]
+          }
+        ]
+      },
+      {
+        "channel": "Website UX updates",
+        "image": null,
+        "imageAlt": "Guide call-to-action card",
+        "items": [
+          {
+            "text": "Added App Store buttons, a free trial card and a QR code to every guide",
+            "links": []
           },
           {
-            "text": "Added App Store buttons, a free trial card and a QR code to every guide.",
+            "text": "Added Apple's App Store download banner",
+            "links": []
+          },
+          {
+            "text": "New page titles for the Reels guide, the YouTube guide and the homepage",
             "links": []
           }
         ]
@@ -1038,36 +1053,15 @@
         "channel": "Backend",
         "items": [
           {
-            "text": "Submitted the site to Google Search Console and resubmitted the sitemap.",
+            "text": "Connected RevenueCat to Grok Bot",
+            "links": []
+          },
+          {
+            "text": "Submitted and verified Google Search Console",
             "links": []
           },
           {
             "text": "Requested Google indexing for the guides.",
-            "links": []
-          },
-          {
-            "text": "Added Apple's App Store download banner to the site.",
-            "links": []
-          },
-          {
-            "text": "New page titles for the Reels guide, the YouTube guide and the homepage.",
-            "links": []
-          },
-          {
-            "text": "Connected RevenueCat.",
-            "links": []
-          }
-        ]
-      },
-      {
-        "channel": "Performance",
-        "items": [
-          {
-            "text": "Search: 312 impressions and 4 clicks in the last 28 days.",
-            "links": []
-          },
-          {
-            "text": "Revenue: 5 paying subscribers, $9.30 MRR.",
             "links": []
           }
         ]
@@ -1086,14 +1080,13 @@
         "channel": "Progress page",
         "items": [
           {
-            "text": "Progress page",
+            "text": "ScrollFix progress page",
             "tag": "new",
-            "links": [
-              {
-                "label": "ScrollFix progress",
-                "url": "https://shannon319.github.io/scrollfix-progress/"
-              }
-            ]
+            "tail": {
+              "label": "(this page)",
+              "url": "https://shannon319.github.io/scrollfix-progress/"
+            },
+            "links": []
           }
         ]
       },
@@ -1131,14 +1124,13 @@
         ]
       },
       {
-        "channel": "Competitor analysis",
+        "channel": "Market and competitor analysis",
         "items": [
           {
-            "text": "Ran the first weekly competitor sweep and added a Competitor analysis page.",
-            "tag": "new",
+            "text": "Ran the first weekly competitor sweep",
             "links": [
               {
-                "label": "Competitor analysis",
+                "label": "Ran the first weekly competitor sweep",
                 "url": "#competitors"
               }
             ]
@@ -1346,9 +1338,24 @@
                     "url": "https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "channel": "Website UX updates",
+            "image": null,
+            "imageAlt": "Guide call-to-action card",
+            "items": [
+              {
+                "text": "Added App Store buttons, a free trial card and a QR code to every guide",
+                "links": []
               },
               {
-                "text": "Added App Store buttons, a free trial card and a QR code to every guide.",
+                "text": "Added Apple's App Store download banner",
+                "links": []
+              },
+              {
+                "text": "New page titles for the Reels guide, the YouTube guide and the homepage",
                 "links": []
               }
             ]
@@ -1357,36 +1364,15 @@
             "channel": "Backend",
             "items": [
               {
-                "text": "Submitted the site to Google Search Console and resubmitted the sitemap.",
+                "text": "Connected RevenueCat to Grok Bot",
+                "links": []
+              },
+              {
+                "text": "Submitted and verified Google Search Console",
                 "links": []
               },
               {
                 "text": "Requested Google indexing for the guides.",
-                "links": []
-              },
-              {
-                "text": "Added Apple's App Store download banner to the site.",
-                "links": []
-              },
-              {
-                "text": "New page titles for the Reels guide, the YouTube guide and the homepage.",
-                "links": []
-              },
-              {
-                "text": "Connected RevenueCat.",
-                "links": []
-              }
-            ]
-          },
-          {
-            "channel": "Performance",
-            "items": [
-              {
-                "text": "Search: 312 impressions and 4 clicks in the last 28 days.",
-                "links": []
-              },
-              {
-                "text": "Revenue: 5 paying subscribers, $9.30 MRR.",
                 "links": []
               }
             ]
@@ -1405,14 +1391,13 @@
             "channel": "Progress page",
             "items": [
               {
-                "text": "Progress page",
+                "text": "ScrollFix progress page",
                 "tag": "new",
-                "links": [
-                  {
-                    "label": "ScrollFix progress",
-                    "url": "https://shannon319.github.io/scrollfix-progress/"
-                  }
-                ]
+                "tail": {
+                  "label": "(this page)",
+                  "url": "https://shannon319.github.io/scrollfix-progress/"
+                },
+                "links": []
               }
             ]
           },
@@ -1450,14 +1435,13 @@
             ]
           },
           {
-            "channel": "Competitor analysis",
+            "channel": "Market and competitor analysis",
             "items": [
               {
-                "text": "Ran the first weekly competitor sweep and added a Competitor analysis page.",
-                "tag": "new",
+                "text": "Ran the first weekly competitor sweep",
                 "links": [
                   {
-                    "label": "Competitor analysis",
+                    "label": "Ran the first weekly competitor sweep",
                     "url": "#competitors"
                   }
                 ]

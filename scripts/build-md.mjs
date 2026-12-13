@@ -248,6 +248,9 @@ function tagLabel(tag) {
 function viewItemLines(item) {
   const tag = tagLabel(item.tag);
   const prefix = tag ? `${tag}: ` : "";
+  if (item.tail && item.tail.url && item.tail.label) {
+    return [`- ${prefix}${mdText(item.text)} [${item.tail.label}](${item.tail.url})`];
+  }
   const links = linkLines(item.links);
   if (links.length === 1 && item.text === item.links[0].label) {
     return [`- ${prefix}[${item.links[0].label}](${item.links[0].url})`];

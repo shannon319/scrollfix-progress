@@ -61,6 +61,9 @@ function tagHtml(tag) {
 function itemHtml(item) {
   const links = item.links || [];
   const tag = tagHtml(item.tag);
+  if (item.tail && item.tail.url) {
+    return `<li>${tag}${esc(item.text || "")} ${linkHtml(item.tail.url, item.tail.label)}</li>`;
+  }
   if (links.length === 1 && item.text === links[0].label) {
     return `<li>${tag}${linkHtml(links[0].url, links[0].label)}</li>`;
   }
@@ -71,11 +74,17 @@ function itemHtml(item) {
 }
 
 function channelsHtml(channels) {
-  return (channels || []).map((group) => `
+  return (channels || []).map((group) => {
+    const image = group.image
+      ? `<figure class="ux-shot"><img src="${esc(group.image)}" alt="${esc(group.imageAlt || group.channel)}"></figure>`
+      : "";
+    return `
     <section class="channel">
       <h3>${esc(group.channel)}</h3>
       <ul class="plain">${(group.items || []).map(itemHtml).join("")}</ul>
-    </section>`).join("");
+      ${image}
+    </section>`;
+  }).join("");
 }
 
 function renderDoneThisWeek() {

@@ -30,20 +30,18 @@ Last updated: 2026-12-13
 - New: [How to stop scrolling in bed: a plan for your iPhone](https://www.scrollfixapp.com/guides/stop-scrolling-in-bed)
 - New: [What to do instead of scrolling: ideas for the gaps in your day](https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling)
 - New: [How to block Instagram on iPhone](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone)
-- Added App Store buttons, a free trial card and a QR code to every guide.
+
+### Website UX updates
+
+- Added App Store buttons, a free trial card and a QR code to every guide
+- Added Apple's App Store download banner
+- New page titles for the Reels guide, the YouTube guide and the homepage
 
 ### Backend
 
-- Submitted the site to Google Search Console and resubmitted the sitemap.
+- Connected RevenueCat to Grok Bot
+- Submitted and verified Google Search Console
 - Requested Google indexing for the guides.
-- Added Apple's App Store download banner to the site.
-- New page titles for the Reels guide, the YouTube guide and the homepage.
-- Connected RevenueCat.
-
-### Performance
-
-- Search: 312 impressions and 4 clicks in the last 28 days.
-- Revenue: 5 paying subscribers, $9.30 MRR.
 
 ### Content engine
 
@@ -51,8 +49,7 @@ Last updated: 2026-12-13
 
 ### Progress page
 
-- New: Progress page
-  - [ScrollFix progress](https://shannon319.github.io/scrollfix-progress/)
+- New: ScrollFix progress page [(this page)](https://shannon319.github.io/scrollfix-progress/)
 
 ### Content plan
 
@@ -65,10 +62,9 @@ Last updated: 2026-12-13
   - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
   - [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 
-### Competitor analysis
+### Market and competitor analysis
 
-- New: Ran the first weekly competitor sweep and added a Competitor analysis page.
-  - [Competitor analysis](#competitors)
+- [Ran the first weekly competitor sweep](#competitors)
 
 ## Next week
 
@@ -111,20 +107,18 @@ Last updated: 2026-12-13
 - New: [How to stop scrolling in bed: a plan for your iPhone](https://www.scrollfixapp.com/guides/stop-scrolling-in-bed)
 - New: [What to do instead of scrolling: ideas for the gaps in your day](https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling)
 - New: [How to block Instagram on iPhone](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone)
-- Added App Store buttons, a free trial card and a QR code to every guide.
+
+#### Website UX updates
+
+- Added App Store buttons, a free trial card and a QR code to every guide
+- Added Apple's App Store download banner
+- New page titles for the Reels guide, the YouTube guide and the homepage
 
 #### Backend
 
-- Submitted the site to Google Search Console and resubmitted the sitemap.
+- Connected RevenueCat to Grok Bot
+- Submitted and verified Google Search Console
 - Requested Google indexing for the guides.
-- Added Apple's App Store download banner to the site.
-- New page titles for the Reels guide, the YouTube guide and the homepage.
-- Connected RevenueCat.
-
-#### Performance
-
-- Search: 312 impressions and 4 clicks in the last 28 days.
-- Revenue: 5 paying subscribers, $9.30 MRR.
 
 #### Content engine
 
@@ -132,8 +126,7 @@ Last updated: 2026-12-13
 
 #### Progress page
 
-- New: Progress page
-  - [ScrollFix progress](https://shannon319.github.io/scrollfix-progress/)
+- New: ScrollFix progress page [(this page)](https://shannon319.github.io/scrollfix-progress/)
 
 #### Content plan
 
@@ -146,10 +139,9 @@ Last updated: 2026-12-13
   - [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
   - [r/ProductivityApps post (removed, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
 
-#### Competitor analysis
+#### Market and competitor analysis
 
-- New: Ran the first weekly competitor sweep and added a Competitor analysis page.
-  - [Competitor analysis](#competitors)
+- [Ran the first weekly competitor sweep](#competitors)
 
 ### No date
 
