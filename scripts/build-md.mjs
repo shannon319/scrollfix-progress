@@ -239,11 +239,68 @@ function workstreamLine(id) {
   return `Workstream: ${name} (\`${id}\`)`;
 }
 
+function tagLabel(tag) {
+  if (tag === "updated") return "Updated";
+  if (tag === "new") return "New";
+  return "";
+}
+
+function viewItemLines(item) {
+  const tag = tagLabel(item.tag);
+  const prefix = tag ? `${tag}: ` : "";
+  const links = linkLines(item.links);
+  if (links.length === 1 && item.text === item.links[0].label) {
+    return [`- ${prefix}[${item.links[0].label}](${item.links[0].url})`];
+  }
+  const lines = [`- ${prefix}${mdText(item.text)}`];
+  for (const link of links) lines.push(`  ${link}`);
+  return lines;
+}
+
+function channelLines(channels) {
+  const lines = [];
+  for (const group of channels || []) {
+    lines.push(`### ${group.channel}`, "");
+    for (const item of group.items || []) lines.push(...viewItemLines(item));
+    lines.push("");
+  }
+  return lines;
+}
+
+const views = isObject(data.views) ? data.views : null;
 const lines = [];
 lines.push("<!-- Generated from data/progress.json by scripts/build-md.mjs. Do not edit by hand. -->", "");
 lines.push(`# ${data.meta.title}`, "");
 lines.push(data.meta.subtitle, "");
 lines.push(`Last updated: ${data.meta.last_updated}`, "");
+
+if (!views) {
+  lines.push("Views are missing from data/progress.json.", "");
+} else {
+  lines.push("## Done this week", "");
+  lines.push(...channelLines(views.done_this_week));
+
+  lines.push("## Next week", "");
+  for (const item of views.next_week || []) lines.push(`- ${item}`);
+  lines.push("");
+
+  lines.push("## Needs your decision", "");
+  for (const item of views.decisions || []) {
+    lines.push(`- ${item.text}`);
+    for (const link of linkLines(item.links)) lines.push(`  ${link}`);
+  }
+  lines.push("");
+
+  lines.push("## All done so far", "");
+  for (const week of views.all_done || []) {
+    lines.push(`### ${week.label}`, "");
+    for (const group of week.channels || []) {
+      lines.push(`#### ${group.channel}`, "");
+      for (const item of group.items || []) lines.push(...viewItemLines(item));
+      lines.push("");
+    }
+  }
+}
 
 if (isObject(data.about)) {
   lines.push("## About", "");
@@ -257,80 +314,7 @@ if (isObject(data.about)) {
   }
 }
 
-lines.push("## This week", "");
-if (!weeks.length) lines.push("No weeks yet.", "");
-for (const week of weeks) {
-  lines.push(`### ${week.label}`, "");
-  lines.push(`Start: ${week.start}`, "");
-  for (const item of week.items) {
-    const kind = item.kind === "updated" ? "Updated" : "New";
-    lines.push(`#### ${kind}: ${item.title}`, "");
-    lines.push(`Status: ${item.status}`, "");
-    lines.push(...linkLines(item.links), "");
-  }
-}
-
-lines.push("## Accomplished", "");
-if (!accomplishments.length) lines.push("Nothing accomplished yet.", "");
-for (const item of accomplishments) {
-  lines.push(`### ${item.title}`, "");
-  if (item.note) lines.push(mdText(item.note), "");
-  if (item.href) lines.push(`[${item.title}](${item.href})`, "");
-  lines.push(...bulletLines(item.bullets), "");
-}
-
-lines.push("## In progress", "");
-const inProgressOrder = ["quora", "content-plan", "aso"];
-const inProgress = workstreams
-  .filter((item) => item.status === "in progress")
-  .sort((a, b) => (inProgressOrder.indexOf(a.id) < 0 ? 99 : inProgressOrder.indexOf(a.id)) - (inProgressOrder.indexOf(b.id) < 0 ? 99 : inProgressOrder.indexOf(b.id)));
-if (!inProgress.length) lines.push("Nothing in progress.", "");
-for (const item of inProgress) {
-  lines.push(`### ${item.name}`, "");
-  lines.push(`Status: ${item.status}`, "");
-  lines.push(mdText(item.summary), "");
-  lines.push(...bulletLines(item.bullets), "");
-}
-
-lines.push("## Needs a decision", "");
-if (!decisions.length) lines.push("Nothing needs a decision.", "");
-for (const item of decisions) {
-  lines.push(`### ${item.title}`, "");
-  if (item.id) lines.push(`Id: \`${item.id}\``, "");
-  lines.push(workstreamLine(item.workstream), "");
-  lines.push(mdText(item.summary), "");
-  lines.push(...bulletLines(item.bullets));
-  const options = Array.isArray(item.options) ? item.options : [];
-  if (options.length) {
-    lines.push("", "Options:", "");
-    options.forEach((option, index) => lines.push(`${index + 1}. ${option}`));
-  }
-  lines.push("");
-}
-
-lines.push("## On hold", "");
-const onHold = workstreams.filter((item) => item.status === "on hold" && item.id !== "x-test");
-if (!onHold.length) lines.push("Nothing on hold.", "");
-for (const item of onHold) {
-  lines.push(`### ${item.name}`, "");
-  lines.push(`Status: ${item.status}`, "");
-  lines.push(mdText(item.summary), "");
-  lines.push(...bulletLines(item.bullets), "");
-}
-
-lines.push("## Up next", "");
-const aso = workstreams.find((item) => item.id === "aso");
-const xTest = workstreams.find((item) => item.id === "x-test");
-const planned = workstreams.filter((item) => item.status === "planned" && item.id !== "aso");
-const upNext = [...(aso ? [aso] : []), ...planned, ...(xTest ? [xTest] : [])];
-if (!upNext.length) lines.push("Nothing planned.", "");
-for (const item of upNext) {
-  lines.push(`### ${item.name}`, "");
-  lines.push(`Status: ${item.status}`, "");
-  lines.push(...bulletLines(item.bullets), "");
-}
-
-lines.push("## Activity log", "");
+lines.push("## Log", "");
 lines.push("Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.", "");
 if (!log.length) lines.push("No activity yet.", "");
 for (const item of log) {

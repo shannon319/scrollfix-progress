@@ -57,4 +57,4 @@ Insert a new object at the **start** of the `log` array (newest first):
 | `workstreams[]` | `{id, name, status, summary, bullets?, links[]}`. `status` is `done`, `in progress`, `on hold`, `needs a decision`, or `planned` |
 | `log[]` | Newest first: `{date` or `null`, `title`, `summary`, `links[]`, `workstream` or `null}` |
 
-`workstream` values have to match a workstream `id`. The page opens on `#this-week`. Other tabs: `#accomplished`, `#in-progress`, `#on-hold`, `#needs-a-decision`, `#up-next`, `#log`. Add a week by inserting an object at the start or end of `weeks`.
+The page opens on `#done-this-week`. Other tabs: `#next-week`, `#needs-your-decision`, `#all-done`, `#log`. Edit `views` in `data/progress.json` for those tabs. `views.done_this_week` and each week in `views.all_done` use `{channel, items[{text, tag: new|updated, links}]}`. `views.next_week` is a list of sentences. `views.decisions` is `{text, links?}`.
