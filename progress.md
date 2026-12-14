@@ -12,6 +12,13 @@ Last updated: 2026-12-14
 
 Things a person on the team needs to do or decide.
 
+- **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
+- **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
+- **Shannon:** Pick an App Store title (A, B or C).
+- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
+- **Shannon:** Approve the App Store listing copy before and after.
+- **Shannon:** Send the 10 drafted creator emails.
+- **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
 - **Shannon:** OK to add links to the "how to block Instagram on iPhone" guide from the homepage and two related guides?
 - **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.
 - **Shannon:** Confirm "Undo" in your notes means UNDOOMED.
@@ -116,6 +123,13 @@ Things a person on the team needs to do or decide.
 
 Things a person on the team needs to do or decide.
 
+- **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
+- **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
+- **Shannon:** Pick an App Store title (A, B or C).
+- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
+- **Shannon:** Approve the App Store listing copy before and after.
+- **Shannon:** Send the 10 drafted creator emails.
+- **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
 - **Shannon:** OK to add links to the "how to block Instagram on iPhone" guide from the homepage and two related guides?
 - **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.
 - **Shannon:** Confirm "Undo" in your notes means UNDOOMED.

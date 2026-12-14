@@ -855,6 +855,41 @@
         "note": "Things a person on the team needs to do or decide.",
         "items": [
           {
+            "owner": "Shayaan",
+            "text": "Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.",
+            "links": []
+          },
+          {
+            "owner": "Shayaan",
+            "text": "60+ hours claim: the App Store description says \"Take back 60+ hours a week\", but screenshot 6 and the homepage say \"60+ hours a month\". Shannon thinks month is right. Confirm and fix the description.",
+            "links": []
+          },
+          {
+            "owner": "Shannon",
+            "text": "Pick an App Store title (A, B or C).",
+            "links": []
+          },
+          {
+            "owner": "Shayaan",
+            "text": "App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.",
+            "links": []
+          },
+          {
+            "owner": "Shannon",
+            "text": "Approve the App Store listing copy before and after.",
+            "links": []
+          },
+          {
+            "owner": "Shannon",
+            "text": "Send the 10 drafted creator emails.",
+            "links": []
+          },
+          {
+            "owner": "Shayaan",
+            "text": "Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.",
+            "links": []
+          },
+          {
             "owner": "Shannon",
             "text": "OK to add links to the \"how to block Instagram on iPhone\" guide from the homepage and two related guides?",
             "links": []
@@ -1176,6 +1211,41 @@
             "channel": "Human tasks",
             "note": "Things a person on the team needs to do or decide.",
             "items": [
+              {
+                "owner": "Shayaan",
+                "text": "Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.",
+                "links": []
+              },
+              {
+                "owner": "Shayaan",
+                "text": "60+ hours claim: the App Store description says \"Take back 60+ hours a week\", but screenshot 6 and the homepage say \"60+ hours a month\". Shannon thinks month is right. Confirm and fix the description.",
+                "links": []
+              },
+              {
+                "owner": "Shannon",
+                "text": "Pick an App Store title (A, B or C).",
+                "links": []
+              },
+              {
+                "owner": "Shayaan",
+                "text": "App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.",
+                "links": []
+              },
+              {
+                "owner": "Shannon",
+                "text": "Approve the App Store listing copy before and after.",
+                "links": []
+              },
+              {
+                "owner": "Shannon",
+                "text": "Send the 10 drafted creator emails.",
+                "links": []
+              },
+              {
+                "owner": "Shayaan",
+                "text": "Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.",
+                "links": []
+              },
               {
                 "owner": "Shannon",
                 "text": "OK to add links to the \"how to block Instagram on iPhone\" guide from the homepage and two related guides?",
