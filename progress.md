@@ -33,9 +33,31 @@ Last updated: 2026-12-14
 - Recheck indexing for the 2 new guides
 - Closer look at FeedOff
 
+## Human tasks
+
+Things a person on the team needs to do or decide.
+
+Add items here when they open. Remove an item only once it is resolved.
+
+### Shayaan
+
+- **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
+- **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
+- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
+- **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
+
+### Shannon
+
+- **Shannon:** Pick an App Store title (A, B or C).
+- **Shannon:** Approve the App Store listing copy before and after.
+- **Shannon:** Send the 10 drafted creator emails.
+- **Shannon:** OK to add links to the "how to block Instagram on iPhone" guide from the homepage and two related guides?
+- **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.
+- **Shannon:** Confirm "Undo" in your notes means UNDOOMED.
+
 ## Log
 
-Activity log and everything recorded so far, newest first. Open tasks are listed under Human tasks.
+Activity log and everything recorded so far, newest first.
 
 Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.
 
@@ -283,29 +305,19 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 - Homepage redesign done in Figma.
 
-## Human tasks
+## GTM
 
-Things a person on the team needs to do or decide.
+### What's happening
 
-### Shayaan
+- Search for Dec 7 to 13 was 72 impressions and 2 clicks, up from 65 and 1. That included the first click on a guide from a non-brand search.
+- The week of Dec 14 records 5 paying subscribers and $9.30 MRR, flat, with no new trials since Nov 25. The Dec 13 RevenueCat snapshot was 2 paying users, 2 active trials, and 3 canceled.
+- Quora answers are on a 3-day rhythm. As of Dec 13, the Shorts question had about 13k views and the Reels question about 4.3k.
+- Ten creator emails are drafted in Shannon's Gmail and none have been sent.
+- Reddit posting is blocked until Shannon turns on routing the browser through her computer.
+- On the morning of Dec 14, ScrollFix was on Google page 1 for 1 of 10 target questions, and no checked AI answer cited it. Fourteen guides were on the sitemap then. The daily limit guide was published later that day.
+- App Store downloads are not tracked yet.
 
-- **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
-- **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
-- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
-- **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
-
-### Shannon
-
-- **Shannon:** Pick an App Store title (A, B or C).
-- **Shannon:** Approve the App Store listing copy before and after.
-- **Shannon:** Send the 10 drafted creator emails.
-- **Shannon:** OK to add links to the "how to block Instagram on iPhone" guide from the homepage and two related guides?
-- **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.
-- **Shannon:** Confirm "Undo" in your notes means UNDOOMED.
-
-## GTM work
-
-### Overview
+### Performance
 
 - **Search impressions and clicks:** 72 impressions, 2 clicks
   Up from 65 impressions and 1 click. First click on a guide from a non-brand search.
@@ -418,80 +430,6 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 ## Market analysis
 
-### Competitor sweep
-
-#### Weekly sweep: Dec 14, 2026
-
-Sources: App Store, Google Play, competitor sites and sitemaps, Reddit (partial subreddit listings). Meta Ad Library and Quora could not be read this week. TikTok Creative Center returned no data. ScrollFix baseline: v1.2.4 (Dec 12), 8 ratings, 5.0, unchanged.
-
-### SocialLite
-- No new version, site page, pricing or sitemap change. Ratings 20,232 to 20,287, chart #38 to #40 in Productivity. [App Store](https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674)
-- Two new Reddit threads on Dec 13 (login safety, and a SocialLite vs ScrollGuard vs Opal comparison) came from the same account, with the same second account praising SocialLite in both. Possibly promotional. [r/apps](https://www.reddit.com/r/apps/comments/1yjubk2/), [r/IPhoneApps](https://www.reddit.com/r/IPhoneApps/comments/1yjzo6b/)
-
-### ScrollGuard
-- Android app updated Dec 9 (Instagram crash fix, Lite apps fix). 4.7 stars, 4.6K reviews, 100K+ downloads. [Google Play](https://play.google.com/store/apps/details?id=com.luderapp.scrollguard)
-- Dec 7 Play review complains that watching Reels friends send is a paid feature. iOS ratings 189 to 194.
-- Dec 13 Reddit post blamed ScrollGuard for a blank Instagram; it turned out to be the Meta outage. [r/ProductivityApps](https://www.reddit.com/r/ProductivityApps/comments/1ykf08h/)
-
-### UNDOOMED
-- No iOS change beyond ratings 115 to 116. Android listing (first look): 3.3 stars, 128 reviews, 10K+ downloads, updated Dec 3. [Google Play](https://play.google.com/store/apps/details?id=app.sevag.undoomed)
-- Named in a rival's (minulo) "keep DMs" guide updated Dec 9, alongside SocialLite; ScrollFix not named. [minulo guide](https://minulo.app/en/turn-off-instagram-reels.html)
-
-### New to watch
-- FeedOff is new to our watch list. It was released Oct 1, 2026, and shipped v1.1.2 on Dec 14. Free iPhone app, Instagram without Reels, Explore, suggested posts and ads, DMs kept. 22 US ratings. [App Store](https://apps.apple.com/us/app/feedoff-block-reels-shorts/id6815511380)
-
-### What people are saying
-- "I tried all the app blocking apps but I just did everything to get through the blocks." (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yk1ei8/))
-- "Friends send reels instead of just talking, so deleting the app never stuck for me." (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yju3ze/))
-- "Sometimes I open Instagram to check what my friends posted, and end up scrolling through 20 random reels instead." (Dec 14, [r/Instagram](https://www.reddit.com/r/Instagram/comments/1ykjlnq/))
-- Possibly promotional thread: "Being on the App Store doesn't really settle it, since the risk is handing your Instagram login to a third party in the first place." (Dec 13, [r/apps](https://www.reddit.com/r/apps/comments/1yjubk2/))
-
-#### Weekly sweep: Dec 12, 2026
-
-Sources: public App Store pages, competitor sites, Reddit (sample of subreddit listings, not a full search). Meta Ad Library, TikTok Creative Center and Quora could not be read this week.
-
-### SocialLite
-What's new
-- Dec 2: app version 3.1.8, generic notes ("New features and app improvements"). [App Store](https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674)
-- Nov 23: version 3.1.7 changelog lists AI post filtering, repost filtering, focus mode and push notifications for Instagram and Snapchat. [App Store](https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674)
-- Dec 4: site refreshed its doomscrolling and YouTube Shorts guides and an alternatives page. [Blog](https://sociallite.app/blog) and [alternatives](https://sociallite.app/sociallite-alternatives/)
-- Nov 16: pricing page now says one plan, $9.99 a month or $29.99 a year, free trial "not guaranteed". [Pricing](https://sociallite.app/pricing/)
-- Dec 1: hiring a Creative & Growth Lead to manage creators and paid campaigns. [Careers](https://sociallite.app/careers/)
-- Ads: one creator style ad naming SocialLite started Nov 2 in the Meta Ad Library. Full ad set not confirmed.
-- 20,232 US ratings, 4.66 stars, #38 in Productivity.
-
-### ScrollGuard
-What's new
-- Dec 8: version 1.3.1 adds Instagram toggles to remove ads and suggested posts and to skip story ads. [App Store](https://apps.apple.com/us/app/scrollguard-block-reels/id6754183872)
-- No new blog posts, ads or Reddit threads seen in the last 30 days. Blog posts are all dated Sep 22. [Blog](https://scrollguard.app/blog)
-- 189 US ratings, 4.29 stars. Site leads with "689+ upvotes on Hacker News". [Site](https://scrollguard.app/)
-
-### UNDOOMED
-What's new
-- Dec 9: version 1.5.7, maintenance only. [App Store](https://apps.apple.com/us/app/undoomed-reels-feed-blocker/id6751837079)
-- Subtitle "Keep Messages, Block Scroll". Plus plan $1.99 a month or $11.99 a year. 115 US ratings, 4.38 stars.
-- No new blog posts, ads or Reddit threads seen in the last 30 days. [Site](https://undoomed.app/blog)
-
-### What people are saying
-- Trust: "Since you have to log in your instagram account inside the app I wonder how safe it is?" (Dec 2, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yb29mx/))
-- Trust again: "you’re essentially giving away your credentials and thats where it becomes a deal breaker for me" (Dec 9, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1ygewi0/))
-- Dismissable blockers: "ah yeah you can just take a 5 minute break!!!" (Dec 11, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yhycav/))
-- A week-one SocialLite user likes "hard mode, to make it a bigger task to change settings" (Dec 11, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yip7pf/))
-- Late nights: "Sometimes I start at 11 PM and suddenly it's 3 or 4 AM." (Dec 7, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yex51k/))
-- YouTube: "“Show less shorts” does nothing" (Dec 12, [r/youtube](https://www.reddit.com/r/youtube/comments/1yj4c29/))
-- Work: "part of my work is with SoMe (I work in events) and I do need to use meta." (Dec 3, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1ybqu3g/))
-
-### Article ideas from this
-- Is it safe to log into Instagram inside a Reels-blocker app?
-- Why you keep switching your app blocker off, and a limit you cannot dismiss
-- Does the YouTube Shorts timer or turning off watch history really remove Shorts?
-- How to stop watching Reels at 11 PM
-- How to use Instagram for work without the feed
-- How to notice you are doomscrolling before 40 minutes are gone
-- How to check Instagram messages without the feed
-
-### Market sentiment
-
 Checked Mon Dec 14, 2026, about 7:00 to 8:30 AM CT, from public pages. Reddit listings are a partial sample, strongest for Dec 12 to Dec 14. Quora was not reachable (429 and 403). Meta Ad Library was not reachable. TikTok Creative Center returned no data for a logged-out visit, so ads are inconclusive.
 
 ### No setting turns Reels off
@@ -554,6 +492,78 @@ Two Dec 13 threads came from the same account, with the same second account prai
 3. Login trust is still the live objection (the Dec 13 r/apps reply on handing an Instagram login to a third party, in a thread flagged possibly promotional; the Nov 30 ScrollGuard suspension review). The Meta outage on Dec 13 also showed users will blame their blocker when Instagram breaks.
 4. "Remove the endless part, keep the messages" showed up in user words again this week (Dec 13 r/digitalminimalism reply, Dec 12 chats post). That is ScrollFix's core message.
 5. Some SocialLite Reddit chatter this week may be seeded. Don't treat those two threads as independent demand signals.
+
+## Competitor analysis
+
+### Weekly sweep: Dec 14, 2026
+
+Sources: App Store, Google Play, competitor sites and sitemaps, Reddit (partial subreddit listings). Meta Ad Library and Quora could not be read this week. TikTok Creative Center returned no data. ScrollFix baseline: v1.2.4 (Dec 12), 8 ratings, 5.0, unchanged.
+
+### SocialLite
+- No new version, site page, pricing or sitemap change. Ratings 20,232 to 20,287, chart #38 to #40 in Productivity. [App Store](https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674)
+- Two new Reddit threads on Dec 13 (login safety, and a SocialLite vs ScrollGuard vs Opal comparison) came from the same account, with the same second account praising SocialLite in both. Possibly promotional. [r/apps](https://www.reddit.com/r/apps/comments/1yjubk2/), [r/IPhoneApps](https://www.reddit.com/r/IPhoneApps/comments/1yjzo6b/)
+
+### ScrollGuard
+- Android app updated Dec 9 (Instagram crash fix, Lite apps fix). 4.7 stars, 4.6K reviews, 100K+ downloads. [Google Play](https://play.google.com/store/apps/details?id=com.luderapp.scrollguard)
+- Dec 7 Play review complains that watching Reels friends send is a paid feature. iOS ratings 189 to 194.
+- Dec 13 Reddit post blamed ScrollGuard for a blank Instagram; it turned out to be the Meta outage. [r/ProductivityApps](https://www.reddit.com/r/ProductivityApps/comments/1ykf08h/)
+
+### UNDOOMED
+- No iOS change beyond ratings 115 to 116. Android listing (first look): 3.3 stars, 128 reviews, 10K+ downloads, updated Dec 3. [Google Play](https://play.google.com/store/apps/details?id=app.sevag.undoomed)
+- Named in a rival's (minulo) "keep DMs" guide updated Dec 9, alongside SocialLite; ScrollFix not named. [minulo guide](https://minulo.app/en/turn-off-instagram-reels.html)
+
+### New to watch
+- FeedOff is new to our watch list. It was released Oct 1, 2026, and shipped v1.1.2 on Dec 14. Free iPhone app, Instagram without Reels, Explore, suggested posts and ads, DMs kept. 22 US ratings. [App Store](https://apps.apple.com/us/app/feedoff-block-reels-shorts/id6815511380)
+
+### What people are saying
+- "I tried all the app blocking apps but I just did everything to get through the blocks." (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yk1ei8/))
+- "Friends send reels instead of just talking, so deleting the app never stuck for me." (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yju3ze/))
+- "Sometimes I open Instagram to check what my friends posted, and end up scrolling through 20 random reels instead." (Dec 14, [r/Instagram](https://www.reddit.com/r/Instagram/comments/1ykjlnq/))
+- Possibly promotional thread: "Being on the App Store doesn't really settle it, since the risk is handing your Instagram login to a third party in the first place." (Dec 13, [r/apps](https://www.reddit.com/r/apps/comments/1yjubk2/))
+
+### Weekly sweep: Dec 12, 2026
+
+Sources: public App Store pages, competitor sites, Reddit (sample of subreddit listings, not a full search). Meta Ad Library, TikTok Creative Center and Quora could not be read this week.
+
+### SocialLite
+What's new
+- Dec 2: app version 3.1.8, generic notes ("New features and app improvements"). [App Store](https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674)
+- Nov 23: version 3.1.7 changelog lists AI post filtering, repost filtering, focus mode and push notifications for Instagram and Snapchat. [App Store](https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674)
+- Dec 4: site refreshed its doomscrolling and YouTube Shorts guides and an alternatives page. [Blog](https://sociallite.app/blog) and [alternatives](https://sociallite.app/sociallite-alternatives/)
+- Nov 16: pricing page now says one plan, $9.99 a month or $29.99 a year, free trial "not guaranteed". [Pricing](https://sociallite.app/pricing/)
+- Dec 1: hiring a Creative & Growth Lead to manage creators and paid campaigns. [Careers](https://sociallite.app/careers/)
+- Ads: one creator style ad naming SocialLite started Nov 2 in the Meta Ad Library. Full ad set not confirmed.
+- 20,232 US ratings, 4.66 stars, #38 in Productivity.
+
+### ScrollGuard
+What's new
+- Dec 8: version 1.3.1 adds Instagram toggles to remove ads and suggested posts and to skip story ads. [App Store](https://apps.apple.com/us/app/scrollguard-block-reels/id6754183872)
+- No new blog posts, ads or Reddit threads seen in the last 30 days. Blog posts are all dated Sep 22. [Blog](https://scrollguard.app/blog)
+- 189 US ratings, 4.29 stars. Site leads with "689+ upvotes on Hacker News". [Site](https://scrollguard.app/)
+
+### UNDOOMED
+What's new
+- Dec 9: version 1.5.7, maintenance only. [App Store](https://apps.apple.com/us/app/undoomed-reels-feed-blocker/id6751837079)
+- Subtitle "Keep Messages, Block Scroll". Plus plan $1.99 a month or $11.99 a year. 115 US ratings, 4.38 stars.
+- No new blog posts, ads or Reddit threads seen in the last 30 days. [Site](https://undoomed.app/blog)
+
+### What people are saying
+- Trust: "Since you have to log in your instagram account inside the app I wonder how safe it is?" (Dec 2, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yb29mx/))
+- Trust again: "you’re essentially giving away your credentials and thats where it becomes a deal breaker for me" (Dec 9, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1ygewi0/))
+- Dismissable blockers: "ah yeah you can just take a 5 minute break!!!" (Dec 11, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yhycav/))
+- A week-one SocialLite user likes "hard mode, to make it a bigger task to change settings" (Dec 11, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yip7pf/))
+- Late nights: "Sometimes I start at 11 PM and suddenly it's 3 or 4 AM." (Dec 7, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yex51k/))
+- YouTube: "“Show less shorts” does nothing" (Dec 12, [r/youtube](https://www.reddit.com/r/youtube/comments/1yj4c29/))
+- Work: "part of my work is with SoMe (I work in events) and I do need to use meta." (Dec 3, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1ybqu3g/))
+
+### Article ideas from this
+- Is it safe to log into Instagram inside a Reels-blocker app?
+- Why you keep switching your app blocker off, and a limit you cannot dismiss
+- Does the YouTube Shorts timer or turning off watch history really remove Shorts?
+- How to stop watching Reels at 11 PM
+- How to use Instagram for work without the feed
+- How to notice you are doomscrolling before 40 minutes are gone
+- How to check Instagram messages without the feed
 
 ## About
 

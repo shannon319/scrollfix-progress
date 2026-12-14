@@ -310,8 +310,18 @@ if (!views) {
   for (const item of views.next_week || []) lines.push(`- ${item}`);
   lines.push("");
 
+  const tasks = (views.done_this_week || []).find((group) => group.channel === "Human tasks");
+  lines.push("## Human tasks", "");
+  if (tasks && tasks.note) lines.push(tasks.note, "");
+  lines.push("Add items here when they open. Remove an item only once it is resolved.", "");
+  for (const group of ownerGroups((tasks && tasks.items) || [])) {
+    lines.push(`### ${group.owner}`, "");
+    for (const item of group.items) lines.push(...viewItemLines(item));
+    lines.push("");
+  }
+
   lines.push("## Log", "");
-  lines.push("Activity log and everything recorded so far, newest first. Open tasks are listed under Human tasks.", "");
+  lines.push("Activity log and everything recorded so far, newest first.", "");
 }
 
 lines.push("Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.", "");
@@ -339,16 +349,13 @@ if (views) {
     }
   }
 
-  const tasks = (views.done_this_week || []).find((group) => group.channel === "Human tasks");
-  lines.push("## Human tasks", "");
-  if (tasks && tasks.note) lines.push(tasks.note, "");
-  for (const group of ownerGroups((tasks && tasks.items) || [])) {
-    lines.push(`### ${group.owner}`, "");
-    for (const item of group.items) lines.push(...viewItemLines(item));
+  lines.push("## GTM", "");
+  if ((views.gtm_read || []).length) {
+    lines.push("### What's happening", "");
+    for (const line of views.gtm_read) lines.push(`- ${line}`);
     lines.push("");
   }
-
-  lines.push("## GTM work", "", "### Overview", "");
+  lines.push("### Performance", "");
   for (const item of views.overview || []) {
     lines.push(`- **${item.label}:** ${item.value}`);
     if (item.detail) lines.push(`  ${item.detail}`);
@@ -382,17 +389,17 @@ if (views) {
   if (earlier) for (const item of earlier.items || []) lines.push(...viewItemLines(item));
   lines.push("");
 
-  lines.push("## Market analysis", "", "### Competitor sweep", "");
+  lines.push("## Market analysis", "", views.market_sentiment || "", "");
+  lines.push("## Competitor analysis", "");
   try {
     const competitors = JSON.parse(readFileSync(join(root, "data", "competitors.json"), "utf8"));
     const weeks = [...(competitors.weeks || [])].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
     for (const week of weeks) {
-      lines.push(`#### ${week.title || week.date}`, "", week.body || "", "");
+      lines.push(`### ${week.title || week.date}`, "", week.body || "", "");
     }
   } catch (error) {
     lines.push("Competitor sweeps could not be read.", "");
   }
-  lines.push("### Market sentiment", "", views.market_sentiment || "", "");
 }
 
 if (isObject(data.about)) {

@@ -57,4 +57,4 @@ Insert a new object at the **start** of the `log` array (newest first):
 | `workstreams[]` | `{id, name, status, summary, bullets?, links[]}`. `status` is `done`, `in progress`, `on hold`, `needs a decision`, or `planned` |
 | `log[]` | Newest first: `{date` or `null`, `title`, `summary`, `links[]`, `workstream` or `null}` |
 
-The page opens on `#progress`. Other tabs: `#human-tasks`, `#gtm` (`#gtm-overview`, `#gtm-creators`, `#gtm-quora`, `#gtm-reddit`, `#gtm-seo`), `#market-analysis`. `views.done_this_week` and each week in `views.all_done` use `{channel, note?, items[{text, owner?, tag: new|updated, links}]}`. Human tasks is its own tab. `views.next_week` is Up next week.
+The page opens on `#progress`. Top tabs: ScrollFix progress (`#progress/done`, `#progress/next`, `#progress/human-tasks`, `#progress/log`), GTM (`#gtm/creators`, `#gtm/quora`, `#gtm/reddit`, `#gtm/seo-aeo`), `#market-analysis`, `#competitors`. Human tasks: add an item when it opens, and remove one only once it is resolved.

@@ -2,21 +2,26 @@
 
 const MAIN_TABS = [
   { id: "progress", label: "ScrollFix progress" },
-  { id: "human-tasks", label: "Human tasks" },
-  { id: "gtm", label: "GTM work" },
-  { id: "market-analysis", label: "Market analysis" }
+  { id: "gtm", label: "GTM" },
+  { id: "market-analysis", label: "Market analysis" },
+  { id: "competitors", label: "Competitor analysis" }
+];
+
+const PROGRESS_TABS = [
+  { id: "progress/done", label: "Done this week" },
+  { id: "progress/next", label: "Up next week" },
+  { id: "progress/human-tasks", label: "Human tasks" },
+  { id: "progress/log", label: "Log" }
 ];
 
 const GTM_TABS = [
-  { id: "gtm-overview", label: "Overview" },
-  { id: "gtm-creators", label: "Creators" },
-  { id: "gtm-quora", label: "Quora" },
-  { id: "gtm-reddit", label: "Reddit" },
-  { id: "gtm-seo", label: "SEO/AEO" }
+  { id: "gtm/creators", label: "Creators" },
+  { id: "gtm/quora", label: "Quora" },
+  { id: "gtm/reddit", label: "Reddit" },
+  { id: "gtm/seo-aeo", label: "SEO/AEO" }
 ];
 
 const MAIN_IDS = new Set(MAIN_TABS.map((tab) => tab.id));
-const GTM_IDS = new Set(GTM_TABS.map((tab) => tab.id));
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 let progress = null;
@@ -181,14 +186,32 @@ function renderLog() {
 }
 
 function routeFromHash() {
-  const raw = (location.hash || "").replace(/^#/, "");
-  if (raw === "human-tasks") return { tab: "human-tasks", sub: null };
-  if (raw === "competitors" || raw === "market-analysis" || raw.startsWith("market")) {
-    return { tab: "market-analysis", sub: null };
+  const aliases = {
+    "human-tasks": "progress/human-tasks",
+    "done-this-week": "progress/done",
+    "next-week": "progress/next",
+    "all-done": "progress/log",
+    "log": "progress/log",
+    "gtm-overview": "gtm/creators",
+    "gtm-creators": "gtm/creators",
+    "gtm-quora": "gtm/quora",
+    "gtm-reddit": "gtm/reddit",
+    "gtm-seo": "gtm/seo-aeo",
+    market: "market-analysis"
+  };
+  let raw = (location.hash || "").replace(/^#/, "");
+  if (aliases[raw]) raw = aliases[raw];
+  if (!raw || raw === "progress" || raw === "progress/done") return { tab: "progress", sub: "progress/done", canonical: raw === "progress/done" ? "#progress/done" : "#progress" };
+  if (raw === "progress/next" || raw === "progress/human-tasks" || raw === "progress/log") {
+    return { tab: "progress", sub: raw, canonical: `#${raw}` };
   }
-  if (raw === "gtm" || raw === "gtm-overview") return { tab: "gtm", sub: "gtm-overview" };
-  if (GTM_IDS.has(raw)) return { tab: "gtm", sub: raw };
-  return { tab: "progress", sub: null };
+  if (raw === "gtm") return { tab: "gtm", sub: "gtm/creators", canonical: "#gtm" };
+  if (raw === "gtm/creators" || raw === "gtm/quora" || raw === "gtm/reddit" || raw === "gtm/seo-aeo") {
+    return { tab: "gtm", sub: raw, canonical: `#${raw}` };
+  }
+  if (raw === "market-analysis") return { tab: "market-analysis", sub: null, canonical: "#market-analysis" };
+  if (raw === "competitors" || raw.startsWith("competitors/")) return { tab: "competitors", sub: null, canonical: "#competitors" };
+  return { tab: "progress", sub: "progress/done", canonical: "#progress" };
 }
 
 function inlineHtml(text) {
@@ -268,6 +291,7 @@ function renderHumanTasks() {
 function renderOverview() {
   const metrics = views().overview || [];
   const missing = views().not_tracked || [];
+  const read = views().gtm_read || [];
   const metricHtml = metrics.map((item) => `
     <article class="metric">
       <h3>${esc(item.label)}</h3>
@@ -278,10 +302,10 @@ function renderOverview() {
   const gaps = missing.length
     ? `<section class="channel"><h3>Not tracked yet</h3><ul class="plain">${missing.map((line) => `<li>${esc(line)}</li>`).join("")}</ul></section>`
     : "";
-  const extra = ["Listings", "Pitches", "Homepage", "Website UX updates"]
-    .map((name) => channelIn("Week of Dec 7 to 13", name) || channelIn("Week of Dec 14, 2026", name))
-    .filter(Boolean);
-  return metricHtml + gaps + channelsHtml(extra);
+  const readHtml = read.length
+    ? `<section class="channel"><h3>What's happening</h3><ul class="plain">${read.map((line) => `<li>${esc(line)}</li>`).join("")}</ul></section>`
+    : "";
+  return metricHtml + gaps + readHtml;
 }
 
 function inFlight(pattern) {
@@ -332,9 +356,7 @@ function renderSeo() {
 
 function renderMarket() {
   const body = views().market_sentiment || "";
-  return `<h2 class="panel-title">Competitor sweep</h2>${renderCompetitors()}
-    <h2 class="panel-title">Market sentiment</h2>
-    <div class="sentiment">${renderSweepBody(body)}</div>`;
+  return `<h2 class="panel-title">Market sentiment</h2><div class="sentiment">${renderSweepBody(body)}</div>`;
 }
 
 function renderCompetitors() {
@@ -347,8 +369,13 @@ function renderCompetitors() {
     </details>`).join("");
 }
 
-function tabButtons(tabs, label) {
-  return `<div class="tabs" role="tablist" aria-label="${esc(label)}">${tabs.map((tab) => `<button type="button" role="tab" id="tab-${tab.id}" data-tab="${tab.id}" aria-controls="panel-${tab.id}" aria-selected="false">${esc(tab.label)}</button>`).join("")}</div>`;
+function tabButtons(tabs, label, listName) {
+  const sub = listName === "main" ? "" : " subtabs";
+  return `<div class="tabs${sub}" role="tablist" aria-label="${esc(label)}" data-tablist="${esc(listName)}">${tabs.map((tab) => `<button type="button" role="tab" id="tab-${tab.id.replace(/[/#]/g, "-")}" data-tab="${esc(tab.id)}" aria-selected="false">${esc(tab.label)}</button>`).join("")}</div>`;
+}
+
+function subPanel(parent, id, body) {
+  return `<div class="subpanel" data-parent="${esc(parent)}" data-subpanel="${esc(id)}" role="tabpanel" tabindex="-1" hidden>${body}</div>`;
 }
 
 function render() {
@@ -358,16 +385,6 @@ function render() {
   if (!location.hash) history.replaceState(null, "", "#progress");
   const updated = meta.last_updated || "";
   const friendly = formatDate(updated) || updated;
-  const headerLinks = ((progress.about && progress.about.links) || [])
-    .map((link) => linkHtml(link.url, link.label))
-    .join("");
-  const gtmPanels = [
-    ["gtm-overview", renderOverview()],
-    ["gtm-creators", renderCreators()],
-    ["gtm-quora", renderQuora()],
-    ["gtm-reddit", renderReddit()],
-    ["gtm-seo", renderSeo()]
-  ].map(([id, body]) => `<div class="subpanel" id="panel-${id}" role="tabpanel" aria-labelledby="tab-${id}" tabindex="-1" hidden>${body}</div>`).join("");
 
   document.getElementById("app").innerHTML = `
     <header>
@@ -375,28 +392,30 @@ function render() {
         <h1>${esc(title)}</h1>
         <p class="updated">Last updated <time datetime="${esc(updated)}">${esc(friendly)}</time></p>
       </div>
-      <p class="header-links">${headerLinks}</p>
     </header>
-    ${tabButtons(MAIN_TABS, "Sections")}
-    <section class="panel" id="panel-progress" role="tabpanel" aria-labelledby="tab-progress" tabindex="-1">
-      <h2 class="panel-title">${esc(weekHeading())}</h2>
-      ${renderDoneThisWeek()}
-      <h2 class="panel-title">Up next week</h2>
-      ${renderNextWeek()}
-      <h2 class="panel-title">Log</h2>
-      ${renderLog()}
+    ${tabButtons(MAIN_TABS, "Sections", "main")}
+    <section class="panel" id="panel-progress" data-panel="progress" role="tabpanel" tabindex="-1">
+      ${tabButtons(PROGRESS_TABS, "ScrollFix progress", "progress")}
+      ${subPanel("progress", "progress/done", `<h2 class="panel-title">${esc(weekHeading())}</h2>${renderDoneThisWeek()}`)}
+      ${subPanel("progress", "progress/next", `<h2 class="panel-title">Up next week</h2>${renderNextWeek()}`)}
+      ${subPanel("progress", "progress/human-tasks", `<h2 class="panel-title">Human tasks</h2>${renderHumanTasks()}`)}
+      ${subPanel("progress", "progress/log", `<h2 class="panel-title">Log</h2>${renderLog()}`)}
     </section>
-    <section class="panel" id="panel-human-tasks" role="tabpanel" aria-labelledby="tab-human-tasks" tabindex="-1" hidden>
-      <h2 class="panel-title">Human tasks</h2>
-      ${renderHumanTasks()}
+    <section class="panel" id="panel-gtm" data-panel="gtm" role="tabpanel" tabindex="-1" hidden>
+      <h2 class="panel-title">GTM</h2>
+      ${renderOverview()}
+      ${tabButtons(GTM_TABS, "GTM", "gtm")}
+      ${subPanel("gtm", "gtm/creators", renderCreators())}
+      ${subPanel("gtm", "gtm/quora", renderQuora())}
+      ${subPanel("gtm", "gtm/reddit", renderReddit())}
+      ${subPanel("gtm", "gtm/seo-aeo", renderSeo())}
     </section>
-    <section class="panel" id="panel-gtm" role="tabpanel" aria-labelledby="tab-gtm" tabindex="-1" hidden>
-      <h2 class="panel-title">GTM work</h2>
-      ${tabButtons(GTM_TABS, "GTM work")}
-      ${gtmPanels}
-    </section>
-    <section class="panel" id="panel-market-analysis" role="tabpanel" aria-labelledby="tab-market-analysis" tabindex="-1" hidden>
+    <section class="panel" id="panel-market-analysis" data-panel="market-analysis" role="tabpanel" tabindex="-1" hidden>
       ${renderMarket()}
+    </section>
+    <section class="panel" id="panel-competitors" data-panel="competitors" role="tabpanel" tabindex="-1" hidden>
+      <h2 class="panel-title">Competitor analysis</h2>
+      ${renderCompetitors()}
     </section>
   `;
   applyRoute(routeFromHash(), false);
@@ -404,25 +423,34 @@ function render() {
 
 function applyRoute(route, focusPanel) {
   const tab = MAIN_IDS.has(route.tab) ? route.tab : "progress";
-  const sub = route.sub && GTM_IDS.has(route.sub) ? route.sub : "gtm-overview";
-  document.querySelectorAll(".tabs[aria-label='Sections'] [data-tab]").forEach((button) => {
+  const sub = route.sub;
+  document.querySelectorAll("[data-tablist='main'] [data-tab]").forEach((button) => {
     const selected = button.getAttribute("data-tab") === tab;
     button.setAttribute("aria-selected", String(selected));
     button.tabIndex = selected ? 0 : -1;
   });
-  document.querySelectorAll(".tabs[aria-label='GTM work'] [data-tab]").forEach((button) => {
+  document.querySelectorAll("[data-tablist='progress'] [data-tab]").forEach((button) => {
+    const selected = tab === "progress" && button.getAttribute("data-tab") === sub;
+    button.setAttribute("aria-selected", String(selected));
+    button.tabIndex = selected ? 0 : -1;
+  });
+  document.querySelectorAll("[data-tablist='gtm'] [data-tab]").forEach((button) => {
     const selected = tab === "gtm" && button.getAttribute("data-tab") === sub;
     button.setAttribute("aria-selected", String(selected));
     button.tabIndex = selected ? 0 : -1;
   });
-  document.querySelectorAll("#panel-progress, #panel-human-tasks, #panel-gtm, #panel-market-analysis").forEach((panel) => {
-    panel.hidden = panel.id !== `panel-${tab}`;
+  document.querySelectorAll("[data-panel]").forEach((panel) => {
+    panel.hidden = panel.getAttribute("data-panel") !== tab;
   });
-  document.querySelectorAll(".subpanel").forEach((panel) => {
-    panel.hidden = tab !== "gtm" || panel.id !== `panel-${sub}`;
+  document.querySelectorAll("[data-subpanel]").forEach((panel) => {
+    const parent = panel.getAttribute("data-parent");
+    panel.hidden = parent !== tab || panel.getAttribute("data-subpanel") !== sub;
   });
+  if (route.canonical && location.hash !== route.canonical) {
+    history.replaceState(null, "", route.canonical);
+  }
   if (focusPanel) {
-    const panel = document.getElementById(tab === "gtm" ? `panel-${sub}` : `panel-${tab}`);
+    const panel = document.querySelector(`[data-subpanel="${sub}"]`) || document.getElementById(`panel-${tab}`);
     if (panel) panel.focus();
   }
 }
