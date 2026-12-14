@@ -283,26 +283,116 @@ lines.push(`# ${data.meta.title}`, "");
 lines.push(data.meta.subtitle, "");
 lines.push(`Last updated: ${data.meta.last_updated}`, "");
 
+function weekChannel(label, name) {
+  const week = (views.all_done || []).find((item) => item.label === label);
+  return week && (week.channels || []).find((group) => group.channel === name);
+}
+
+function ownerGroups(items) {
+  const order = ["Shayaan", "Shannon"];
+  return order.map((owner) => ({ owner, items: items.filter((item) => item.owner === owner) })).filter((group) => group.items.length);
+}
+
 if (!views) {
   lines.push("Views are missing from data/progress.json.", "");
 } else {
-  lines.push("## Done this week", "");
-  lines.push(...channelLines(views.done_this_week));
+  const weekLabel = (views.all_done || [])[0] && views.all_done[0].label;
+  const doneHeading = weekLabel && /^Week of /i.test(weekLabel)
+    ? `Done this week (${weekLabel.replace(/^Week of /, "week of ")})`
+    : "Done this week (week of Dec 14, 2026)";
+  lines.push(`## ${doneHeading}`, "");
+  const fresh = ((weekChannel("Week of Dec 14, 2026", "Articles") || {}).items || []).filter((item) => item.tag === "new");
+  const summary = (weekChannel("Week of Dec 14, 2026", "Done this week") || {}).items || [];
+  for (const item of [...fresh, ...summary]) lines.push(...viewItemLines(item));
+  lines.push("");
 
-  lines.push("## Next week", "");
+  lines.push("## Up next week", "");
   for (const item of views.next_week || []) lines.push(`- ${item}`);
   lines.push("");
 
-  lines.push("## All done so far", "");
+  lines.push("## Log", "");
+  lines.push("Activity log and everything recorded so far, newest first. Open tasks are listed under Human tasks.", "");
+}
+
+lines.push("Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.", "");
+if (!log.length) lines.push("No activity yet.", "");
+for (const item of log) {
+  const heading = item.date ? `### ${item.date}: ${item.title}` : `### ${item.title}`;
+  lines.push(heading, "");
+  if (!item.date) lines.push("Date: none", "");
+  lines.push(workstreamLine(item.workstream), "");
+  lines.push(mdText(item.summary));
+  const linked = linkLines(item.links);
+  if (linked.length) lines.push("", ...linked);
+  lines.push("");
+}
+
+if (views) {
   for (const week of views.all_done || []) {
     lines.push(`### ${week.label}`, "");
     for (const group of week.channels || []) {
+      if (group.channel === "Human tasks" || group.channel === "Next week") continue;
       lines.push(`#### ${group.channel}`, "");
       if (group.note) lines.push(group.note, "");
       for (const item of group.items || []) lines.push(...viewItemLines(item));
       lines.push("");
     }
   }
+
+  const tasks = (views.done_this_week || []).find((group) => group.channel === "Human tasks");
+  lines.push("## Human tasks", "");
+  if (tasks && tasks.note) lines.push(tasks.note, "");
+  for (const group of ownerGroups((tasks && tasks.items) || [])) {
+    lines.push(`### ${group.owner}`, "");
+    for (const item of group.items) lines.push(...viewItemLines(item));
+    lines.push("");
+  }
+
+  lines.push("## GTM work", "", "### Overview", "");
+  for (const item of views.overview || []) {
+    lines.push(`- **${item.label}:** ${item.value}`);
+    if (item.detail) lines.push(`  ${item.detail}`);
+    lines.push(`  As of ${item.as_of}. Source: ${item.source}`);
+  }
+  if ((views.not_tracked || []).length) {
+    lines.push("", "#### Not tracked yet", "");
+    for (const line of views.not_tracked) lines.push(`- ${line}`);
+  }
+  lines.push("", "### Creators", "");
+  lines.push("10 creator emails are drafted in Shannon's Gmail and none have been sent. Waiting on Shannon. No email addresses are listed.", "");
+  const creators = weekChannel("Week of Dec 7 to 13", "Creators");
+  if (creators) for (const item of creators.items || []) lines.push(...viewItemLines(item));
+  lines.push("", "### Quora", "");
+  lines.push("In flight: new answers every 3 days. Not blocked.", "");
+  const quora = weekChannel("Week of Dec 7 to 13", "Quora");
+  if (quora) for (const item of quora.items || []) lines.push(...viewItemLines(item));
+  lines.push("", "### Reddit", "");
+  lines.push("Blocked. Waiting on Shannon to turn on routing the browser through her computer. Reddit blocks the posting browser.", "");
+  const reddit = weekChannel("Week of Dec 7 to 13", "Reddit");
+  if (reddit) for (const item of reddit.items || []) lines.push(...viewItemLines(item));
+  lines.push("", "### SEO/AEO", "", "#### Search and AI visibility", "");
+  for (const line of views.visibility || []) lines.push(`- ${line}`);
+  lines.push("", "#### This week", "");
+  const articles = weekChannel("Week of Dec 14, 2026", "Articles");
+  if (articles) for (const item of articles.items || []) lines.push(...viewItemLines(item));
+  const backend = weekChannel("Week of Dec 14, 2026", "Backend");
+  if (backend) for (const item of backend.items || []) lines.push(...viewItemLines(item));
+  lines.push("", "#### Guides already published", "");
+  const earlier = weekChannel("Week of Dec 7 to 13", "Articles");
+  if (earlier) for (const item of earlier.items || []) lines.push(...viewItemLines(item));
+  lines.push("");
+
+  lines.push("## Market analysis", "", "### Competitor sweep", "");
+  try {
+    const competitors = JSON.parse(readFileSync(join(root, "data", "competitors.json"), "utf8"));
+    const weeks = [...(competitors.weeks || [])].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    for (const week of weeks) {
+      lines.push(`#### ${week.title || week.date}`, "", week.body || "", "");
+    }
+  } catch (error) {
+    lines.push("Competitor sweeps could not be read.", "");
+  }
+  lines.push("### Market sentiment", "", views.market_sentiment || "", "");
 }
 
 if (isObject(data.about)) {
@@ -315,20 +405,6 @@ if (isObject(data.about)) {
     for (const link of aboutLinks) lines.push(`- [${link.label}](${link.url})`);
     lines.push("");
   }
-}
-
-lines.push("## Log", "");
-lines.push("Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.", "");
-if (!log.length) lines.push("No activity yet.", "");
-for (const item of log) {
-  const heading = item.date ? `### ${item.date}: ${item.title}` : `### ${item.title}`;
-  lines.push(heading, "");
-  if (!item.date) lines.push("Date: none", "");
-  lines.push(workstreamLine(item.workstream), "");
-  lines.push(mdText(item.summary));
-  const linked = linkLines(item.links);
-  if (linked.length) lines.push("", ...linked);
-  lines.push("");
 }
 
 writeFileSync(outPath, `${lines.join("\n").replace(/\n{3,}/g, "\n\n").trim()}\n`);

@@ -25,13 +25,15 @@ The HTML page renders `data/progress.json` in the browser. These files are the s
 - `workstreams[]`: `{id, name, status, summary, bullets?, links[]}`. `status` is one of `done`, `in progress`, `on hold`, `needs a decision`, `planned`
 - `log[]`: newest first. `{date (YYYY-MM-DD or null), title, summary, links[], workstream}`. Leave `date` null when it is unknown. Null dates stay after dated entries.
 
-The page has four tabs. Hash: `#done-this-week` (default), `#next-week`, `#all-done`, `#log`.
+The page has four tabs. Hash: `#progress` (default), `#human-tasks`, `#gtm` (sub-tabs `#gtm-overview`, `#gtm-creators`, `#gtm-quora`, `#gtm-reddit`, `#gtm-seo`), `#market-analysis`. Older hashes `#done-this-week`, `#next-week`, `#all-done`, `#log`, and `#competitors` still open the matching tab.
 
 The page reads `views` in `data/progress.json`:
 
-- `views.done_this_week[]`: `{channel, note?, items[]}`. Item: `{text, owner?, tag: new|updated, links[]}`. Human tasks is one channel in this list.
-- `views.next_week[]`: plain sentences.
-- `views.all_done[]`: `{label, channels[]}`. Newest week first. Same item shape as done this week.
+- `views.done_this_week[]`: `{channel, note?, items[]}`. Item: `{text, owner?, tag: new|updated, links[]}`. Human tasks is its own tab, not the progress tab.
+- `views.next_week[]`: plain sentences, shown as Up next week.
+- `views.all_done[]`: `{label, channels[]}`. Newest week first. Merged into the Log on the progress tab.
+- `views.overview[]`: `{label, value, detail?, as_of, source}` for the GTM overview. `views.not_tracked[]` and `views.visibility[]` are plain sentences.
+- `views.market_sentiment`: markdown for the Market analysis tab.
 
 ## Updating
 

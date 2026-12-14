@@ -1005,8 +1005,13 @@
         "channel": "Competitor analysis",
         "items": [
           {
-            "text": "FeedOff, a free iPhone app with nearly our pitch (no Reels, DMs kept), is new to watch.",
-            "links": []
+            "text": "FeedOff is new to our watch list. It was released Oct 1, 2026, and shipped v1.1.2 on Dec 14. Free iPhone app, Instagram without Reels, Explore, suggested posts and ads, DMs kept. 22 US ratings.",
+            "links": [
+              {
+                "label": "App Store",
+                "url": "https://apps.apple.com/us/app/feedoff-block-reels-shorts/id6815511380"
+              }
+            ]
           },
           {
             "text": "SocialLite: no product change; two Reddit threads praising it look possibly promotional.",
@@ -1164,8 +1169,13 @@
             "channel": "Competitor analysis",
             "items": [
               {
-                "text": "FeedOff, a free iPhone app with nearly our pitch (no Reels, DMs kept), is new to watch.",
-                "links": []
+                "text": "FeedOff is new to our watch list. It was released Oct 1, 2026, and shipped v1.1.2 on Dec 14. Free iPhone app, Instagram without Reels, Explore, suggested posts and ads, DMs kept. 22 US ratings.",
+                "links": [
+                  {
+                    "label": "App Store",
+                    "url": "https://apps.apple.com/us/app/feedoff-block-reels-shorts/id6815511380"
+                  }
+                ]
               },
               {
                 "text": "SocialLite: no product change; two Reddit threads praising it look possibly promotional.",
@@ -1827,6 +1837,72 @@
           }
         ]
       }
-    ]
+    ],
+    "overview": [
+      {
+        "label": "Search impressions and clicks",
+        "value": "72 impressions, 2 clicks",
+        "detail": "Up from 65 impressions and 1 click. First click on a guide from a non-brand search.",
+        "as_of": "Dec 7 to 13, 2026",
+        "source": "Progress record, Search"
+      },
+      {
+        "label": "Paying subscribers",
+        "value": "5 paying subscribers, MRR $9.30, flat",
+        "detail": "No new trials since Nov 25.",
+        "as_of": "Week of Dec 14, 2026",
+        "source": "Progress record, Revenue"
+      },
+      {
+        "label": "RevenueCat snapshot",
+        "value": "2 paying users, 2 active trials, 3 canceled",
+        "detail": "That note prices the app at $1.99/month or $20/year with a free trial. The about record says $1.99/month or $19.99/year, with a free trial.",
+        "as_of": "Dec 13, 2026",
+        "source": "RevenueCat, stated in the Dec 13 update"
+      },
+      {
+        "label": "App Store listing",
+        "value": "ScrollFix: Hide Shorts & Reels, v1.2.4, 8 US ratings, 5.0, free",
+        "detail": "Released Dec 12, 2026 (9:47 AM CT). No change since the Dec 12 snapshot.",
+        "as_of": "Dec 14, 2026",
+        "source": "iTunes lookup"
+      },
+      {
+        "label": "Guides on the sitemap",
+        "value": "14 guides",
+        "detail": "The daily limit guide was published later the same day, after this check.",
+        "as_of": "Dec 14, 2026, about 6:57 to 7:07 AM CT",
+        "source": "https://www.scrollfixapp.com/sitemap.xml and https://www.scrollfixapp.com/guides"
+      },
+      {
+        "label": "App Store campaign links",
+        "value": "54 tagged links mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit)",
+        "detail": "Downloads won't count until we have the App Store Connect provider ID.",
+        "as_of": "Dec 13, 2026",
+        "source": "Progress record"
+      },
+      {
+        "label": "Quora views",
+        "value": "About 13k views on the Shorts question and about 4.3k on the Reels question",
+        "as_of": "Dec 13, 2026",
+        "source": "Progress record, Quora"
+      }
+    ],
+    "not_tracked": [
+      "App Store downloads. 54 campaign links are mapped, and downloads won't count until we have the App Store Connect provider ID.",
+      "A trial count newer than the Dec 13 RevenueCat snapshot. The Dec 14 note only says no new trials since Nov 25.",
+      "Claude citations. Claude was not reachable on the Dec 14 check."
+    ],
+    "visibility": [
+      "Checked Mon Dec 14, 2026, about 6:57 to 7:07 AM CT. Questions: 10 picked from the 14 guides on the sitemap and guides page.",
+      "Sources: Apify Google search scraper (google.com, US, English, desktop, page 1), Perplexity Sonar API, and an OpenAI search API used as a proxy for ChatGPT search. Consumer ChatGPT and perplexity.ai were not checked directly. Claude was not reachable.",
+      "Google page 1: ScrollFix on 1 of 10 questions. \"How to hide Instagram Reels on iPhone\" was #8 (scrollfixapp.com/guides/block-instagram-reels-iphone). A separate Google run a few minutes earlier did not show ScrollFix, so that rank is on the edge of page 1, not a stable ranking.",
+      "Google AI Overview appeared on the questions checked and did not cite ScrollFix.",
+      "Perplexity (Sonar API) did not cite ScrollFix. ChatGPT (OpenAI search API) did not cite ScrollFix.",
+      "The ScrollFix App Store listing appeared in none of the 10 Google page 1 results or AI answers.",
+      "DuckDuckGo, question 1 only, about 6:57 AM CT: ScrollFix was not in the top 10.",
+      "Of the named competitors: ScrollGuard appeared in Google AI Overview (questions 2 and 3) and Perplexity (question 1). SocialLite appeared only via a dev.to post title in Perplexity sources, and with one sec and Opal in one Google result title. UNDOOMED did not appear."
+    ],
+    "market_sentiment": "Checked Mon Dec 14, 2026, about 7:00 to 8:30 AM CT, from public pages. Reddit listings are a partial sample, strongest for Dec 12 to Dec 14. Quora was not reachable (429 and 403). Meta Ad Library was not reachable. TikTok Creative Center returned no data for a logged-out visit, so ads are inconclusive.\n\n### No setting turns Reels off\n- \"Honestly tried every setting in the all and cant find any way to fully disable Reels, is there anyway to do it?\" (Dec 13, [r/ProductivityApps](https://www.reddit.com/r/ProductivityApps/comments/1yjz9fa/))\n- \"On iPhone apps can't see inside Instagram like that, so the closest you get is a daily limit under Settings > Time management\" (reply, same thread)\n- \"whatever blocker you end up using, test it for a few days before paying. some are great at hiding distracting stuff until the next app update breaks everything\" (top reply, score 4, same thread)\n- \"Look for a blocker that kicks you out of the video feed even when you open a clip someone sent you. That's a pretty easy loophole to overlook\" (reply, same thread)\n\n### Keeping chats while dropping Reels\n- \"I didn't want to delete the apps completely, because my chats and some genuinely good content are in there.\" (Dec 12, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yj4u8r/). The poster turned out to be the Slowth developer.)\n- \"Friends send reels instead of just talking, so deleting the app never stuck for me.\" (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yju3ze/))\n- \"i'll open inst to check one thing and suddenly 40 minutes are gone.\" (same thread)\n\n### Reels in the feed you did not ask for\n- \"Sometimes I open Instagram to check what my friends posted, and end up scrolling through 20 random reels instead.\" (Dec 14, [r/Instagram](https://www.reddit.com/r/Instagram/comments/1ykjlnq/))\n- \"Exhausting to us, 💰 to them.\" (reply, same thread)\n\n### Blockers get beaten, then removed\n- \"I tried all the app blocking apps but I just did everything to get through the blocks. It irritated me so much that I removed the block apps and now I’m back at square one.\" (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yk1ei8/))\n- \"a full block makes you want to beat it. what might work better is only removing the endless part (reels, the home feed) and keeping the messages, so there's less to fight.\" (reply, same thread)\n\n### Screen-time apps that feel preachy\n- \"they all give the same round of motivational quotes, or \"touch grass\", im like ayo i'm in class I ain't touching nothin rn.\" (Dec 14, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1ykgl1k/))\n- \"I dont wanna turn my phone into a dumb phone, I like youtube it helps me on a daily basis.\" (same thread)\n\n### A blocker helped, then watching moved to Shorts\n- The Dec 12 post \"From losing 3 to 10 hrs doom scrolling to 34 mins.\" (141 upvotes, 26 comments) credits \"the free version of a short-form content blocker\" (app not named). ([r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yj2i1j/))\n- \"so....it moved to YT short instead\" (reply, same thread)\n\n### Saved Reels never used\n- \"Last 12 months: 93 saves, 92 of them reels.\" (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yjq2j3/))\n- \"I think the save button is the trick. You tap it, your brain goes \"ok, handled\" and moves on.\" (same thread)\n\n### Dismissable blockers\n- \"it just stops you from clicking on it and theres a very visible top button that says ignore for today or smth like that and i just end up turning it off\" (Dec 14, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yj11hm/))\n- \"every blocker extension lasted maybe 24 hours with me before i turned it off or uninstalled it mid-impulse.\" (same thread)\n- \"every blocker with a five minute break button failed me too, my half-asleep thumb just taps extend until 2am.\" (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yhycav/))\n\n### Friend-sent Reels as a paid feature\n- \"why would they put the reels send from friends as a payed option.\" (Dec 7, Google Play review of ScrollGuard by Spyrospan)\n- \"I just want to stop doomscrolling but I also want to be able to see what my friends send me.\" (same review)\n\n### When Instagram breaks, users blame the blocker\n- Meta outage, evening of Sun Dec 13 into early Mon Dec 14 CT. Instagram, Facebook, WhatsApp, Messenger and Threads failed to load for many users. BBC reports it was resolved by early Dec 14, lasting about three and a half hours. ([BBC](https://www.bbc.com/news/articles/ckedq7xpxql7o))\n- A Dec 13 r/ProductivityApps post blamed ScrollGuard for a blank Instagram. The poster's edit: it was the Meta outage, not ScrollGuard. ([r/ProductivityApps](https://www.reddit.com/r/ProductivityApps/comments/1ykf08h/))\n\n### Screen Time annoyance\n- A Dec 14 r/iphone post wants \"during downtime websites are defaulted to being always allowed like they were before\". No replies yet. ([r/iphone](https://www.reddit.com/r/iphone/comments/1ykisfc/))\n\n### Possibly promotional, not independent demand\nTwo Dec 13 threads came from the same account, with the same second account praising SocialLite in both. That second account's public history also includes vendor mentions in unrelated subs. No tie to SocialLite was confirmed. Do not treat these as independent demand.\n- \"Now i’m just a bit worried about logging in with third party app. Does that mess your instagram account at all?\" (Dec 13, [r/apps](https://www.reddit.com/r/apps/comments/1yjubk2/))\n- \"Being on the App Store doesn't really settle it, since the risk is handing your Instagram login to a third party in the first place. I'd keep 2FA on and check Instagram's login activity now and then\" (reply in that thread, from another user)\n- \"With Opal, it mostly felt like i was on a timer.\" and \"i think i have tried every blocking app that exists, and sociallite is by far the best\" (Dec 13, [r/IPhoneApps](https://www.reddit.com/r/IPhoneApps/comments/1yjzo6b/))\n- \"I remember stuff still slipping through when i switched to Safari with ScrollGuard.\" (same thread)\n\n### Patterns worth acting on\n1. FeedOff is new to our watch list. It was released Oct 1, 2026, and shipped v1.1.2 on Dec 14. It is a free iPhone app with almost the same pitch as ScrollFix (Instagram without Reels, Explore, suggested posts and ads, DMs kept, plus a Screen Time shield that blocks the real apps and points to FeedOff). Worth a closer look before the next pricing or listing decision. [App Store](https://apps.apple.com/us/app/feedoff-block-reels-shorts/id6815511380)\n2. Friend-sent Reels are a fault line. A Dec 7 ScrollGuard Play review is angry that watching Reels from friends is paid. A Dec 13 Reddit reply warns about the \"clip someone sent you\" loophole. minulo's Dec 7 update now opens only that one Reel. How ScrollFix handles a Reel sent in a DM is worth stating plainly on the listing.\n3. Login trust is still the live objection (the Dec 13 r/apps reply on handing an Instagram login to a third party, in a thread flagged possibly promotional; the Nov 30 ScrollGuard suspension review). The Meta outage on Dec 13 also showed users will blame their blocker when Instagram breaks.\n4. \"Remove the endless part, keep the messages\" showed up in user words again this week (Dec 13 r/digitalminimalism reply, Dec 12 chats post). That is ScrollFix's core message.\n5. Some SocialLite Reddit chatter this week may be seeded. Don't treat those two threads as independent demand signals."
   }
 }
