@@ -142,6 +142,7 @@ Things a person on the team needs to do or decide.
 - Send creator and pitch emails (Shannon).
 - Retry App Comrade (their submit form is broken).
 - Plan a Product Hunt launch.
+- Set up a ScrollFix LinkedIn company page (Shayaan approved). Branding and copy will match the new website, https://www.scrollfixapp.com/.
 
 ## All done so far
 
