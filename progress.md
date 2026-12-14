@@ -4,130 +4,51 @@
 
 What's been done, what's in flight, and what needs a call.
 
-Last updated: 2026-12-13
+Last updated: 2026-12-14
 
 ## Done this week
-
-### Since the last update (Dec 13, 2026)
-
-- Homepage is live at [scrollfixapp.com](https://www.scrollfixapp.com/). The other pages haven't changed yet.
-- Directory listings are in [Listings](#channel-listings). SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.
-- 2 new answers were posted Dec 13. See [Quora](#channel-quora). A routine adds new answers every 3 days.
-- 10 creator emails are drafted and waiting for Shannon to send. [See Creators.](#channel-creators)
-- 3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.
-- 54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.
-- Reddit: 2 comments are live, one in the r/iosapps December App Shelf thread and one on an r/ProductivityApps doomscrolling thread. The r/SideProject and r/ProductivityApps posts were both removed. Posting in r/ProductivityApps needs 10 karma in that sub. [See Reddit.](#channel-reddit)
-- Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.
-- Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.
 
 ### Human tasks
 
 Things a person on the team needs to do or decide.
 
-- **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
-- **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
-- **Shannon:** Pick an App Store title (A, B or C).
-- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
-- **Shannon:** Approve the App Store listing copy before and after.
-- **Shannon:** Send the 10 drafted creator emails.
-- **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
-
-### Quora
-
-- New: [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
-- New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
-- New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
-- New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
-- New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
-- Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.
+- **Shannon:** OK to add links to the "how to block Instagram on iPhone" guide from the homepage and two related guides?
+- **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.
+- **Shannon:** Confirm "Undo" in your notes means UNDOOMED.
 
 ### Articles
 
-- Updated: [Block Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/block-instagram-reels-iphone)
-- Updated: [Filtered browsers vs app blockers](https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers)
-- Updated: [YouTube without recommendations](https://www.scrollfixapp.com/guides/youtube-without-recommendations)
-- Updated: [Seven-day intentional social media](https://www.scrollfixapp.com/guides/seven-day-intentional-social-media)
-- Updated: [Hide Instagram Explore and suggested posts](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts)
-- Updated: [Disable YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone)
-- Updated: [Screen Time for Reels and Shorts](https://www.scrollfixapp.com/guides/screen-time-reels-shorts)
-- New: [Free ways to hide Instagram Reels on iPhone](https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone)
-- New: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts)
-- New: [Should you delete Instagram or filter it?](https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it)
-- New: [Why are Instagram Reels so addictive? What's going on and what helps](https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive)
-- New: [How to stop scrolling in bed: a plan for your iPhone](https://www.scrollfixapp.com/guides/stop-scrolling-in-bed)
-- New: [What to do instead of scrolling: ideas for the gaps in your day](https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling)
-- New: [How to block Instagram on iPhone](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone)
-
-### Website UX updates
-
-- Added a call to action to every guide.
+- Updated: [Turn off YouTube recommendations on iPhone](https://www.scrollfixapp.com/guides/youtube-without-recommendations), new title and description
+- Updated: [Turn off YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone), new title and description
+- Updated: [Can Screen Time block only Reels or Shorts?](https://www.scrollfixapp.com/guides/screen-time-reels-shorts), new title and description
+- Updated: [Hide Instagram Explore and suggested posts on iPhone](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts), new title and description
+- Updated: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts), new CTA headline
+- YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.
+- No new guides published this week so far.
 
 ### Backend
 
-- Connected RevenueCat to Grok Bot
-- Submitted and verified Google Search Console
-- Requested Google indexing for the guides.
+- Requested Google indexing for the 2 guides Google hadn't found yet (how-to-block-instagram-on-iphone, stop-scrolling-in-bed). The other 12 guides are on Google.
+- Shipped title, description, CTA and QR changes to the site.
 
-### Content engine
+### Performance
 
-- New: AEO content engine: customer jobs and personas, voice and tone, confirmed product facts, a research and claims ledger, three article formats, and an AEO playbook. The rulebook every new article follows.
+- Search (Dec 7 to 13): 72 impressions, 2 clicks, up from 65 and 1. First click on a guide from a non-brand search.
+- Revenue: 5 paying subscribers, MRR $9.30, flat. No new trials since Nov 25.
 
-### Progress page
+### Competitor analysis
 
-- New: ScrollFix progress page [(this page)](https://shannon319.github.io/scrollfix-progress/)
+- FeedOff, a free iPhone app with nearly our pitch (no Reels, DMs kept), is new to watch.
+- SocialLite: no product change; two Reddit threads praising it look possibly promotional.
+- ScrollGuard charges for watching Reels friends send (Android); UNDOOMED quiet.
 
-### Content plan
+### Done this week
 
-- New: Content and channel plan
-
-### Reddit
-
-- [r/iosapps App Shelf comment (live)](https://www.reddit.com/r/iosapps/s/eoiASRsXRy)
-- [r/ProductivityApps doomscrolling thread comment (live)](https://www.reddit.com/r/ProductivityApps/s/w7pheVf5Qg)
-- [r/SideProject post (removed)](https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/)
-- [r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)](https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65)
-- Approach: a co-founder angle, approved doomscrolling lines, and no "Honestly" openers.
-
-### Market and competitor analysis
-
-- [Ran the first weekly competitor sweep](#competitors)
-
-### Homepage
-
-- New homepage design is live at [scrollfixapp.com](https://www.scrollfixapp.com/) (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).
-
-### Creators
-
-- Digital wellness creators picked for a free-year offer. 10 emails are drafted in Shannon's Gmail and none have been sent yet.
-- Nik Sol, Tier A, drafted
-- Jose Briones, Moving Offline, Tier A, drafted
-- Charlie DT, Tier A, drafted
-- Pia Ceres, Semi-Offline, Tier A, drafted
-- Aditi Mandal, Take Back Your Time, Tier A, drafted
-- Owen Hill, Phone Bad Life Good, Tier A, drafted
-- Marisha Pink, The Digital Diet Coach, Tier A, drafted
-- Julianne August, Overcome Digital Distraction, Tier A, drafted
-- Phoneaholics Anonymous (Amy and Ramiro), Tier A, drafted
-- Colin Corby, The Digital Detox Coach, Tier B, drafted
-- Jason Chin, The Digital Minimalist, Tier A, not drafted (no public email)
-- Catherine Price, Tier B, not drafted (contact form only)
-- Skipped for now because they can only be reached by YouTube, Substack message or post: Notes From Slavy, unwiredo, Your Friend Owen, Matthew Cassinelli, C. A. McLaren, Charlie Rewilding, Andrew Loura.
-
-### Listings
-
-- [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live, Dec 12.
-- [Indie Apps](https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577): live, Dec 12.
-- [Plinth](https://www.ontheplinth.com/): accepted into the collection, Dec 12. Pam emailed them to fix the link to https://www.scrollfixapp.com/, and we're waiting on a reply.
-- Hand Daily: pending, submitted Dec 12.
-- Digital Minimalist tools library: pending, submitted Dec 12.
-- Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.
-- App Comrade: not submitted, their submit form is broken.
-- AlternativeTo: submitted Dec 13 with the icon and screenshots, listed against Socialite, in the free review queue.
-- SaaSHub: submitted Dec 13 on the free option. The website was verified correct on the listing. Pending approval, which takes one week to a few months.
-
-### Pitches
-
-- New: Pitch emails drafted for 9to5Mac Indie App Spotlight, 148Apps, Indie Dev Monday and No Distractions.
+- Weekly competitor and Reddit sweep
+- Search and AI visibility check: ScrollFix shows on Google page 1 for 1 of 10 target questions and isn't cited in any AI answer yet
+- Indexing requests for 2 new guides
+- Title, description, CTA and QR updates on guides
+- 6 new article ideas queued from real Reddit questions
 
 ## Next week
 
@@ -143,10 +64,75 @@ Things a person on the team needs to do or decide.
 - Retry App Comrade (their submit form is broken).
 - Plan a Product Hunt launch.
 - Set up a ScrollFix LinkedIn company page (Shayaan approved). Branding and copy will match the new website, https://www.scrollfixapp.com/.
+- Write the top queued guides (Reels sent by friends, Reels to Shorts switching)
+- Recheck indexing for the 2 new guides
+- Closer look at FeedOff
 
 ## All done so far
 
+### Week of Dec 14, 2026
+
+#### Articles
+
+- Updated: [Turn off YouTube recommendations on iPhone](https://www.scrollfixapp.com/guides/youtube-without-recommendations), new title and description
+- Updated: [Turn off YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone), new title and description
+- Updated: [Can Screen Time block only Reels or Shorts?](https://www.scrollfixapp.com/guides/screen-time-reels-shorts), new title and description
+- Updated: [Hide Instagram Explore and suggested posts on iPhone](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts), new title and description
+- Updated: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts), new CTA headline
+- YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.
+- No new guides published this week so far.
+
+#### Backend
+
+- Requested Google indexing for the 2 guides Google hadn't found yet (how-to-block-instagram-on-iphone, stop-scrolling-in-bed). The other 12 guides are on Google.
+- Shipped title, description, CTA and QR changes to the site.
+
+#### Performance
+
+- Search (Dec 7 to 13): 72 impressions, 2 clicks, up from 65 and 1. First click on a guide from a non-brand search.
+- Revenue: 5 paying subscribers, MRR $9.30, flat. No new trials since Nov 25.
+
+#### Competitor analysis
+
+- FeedOff, a free iPhone app with nearly our pitch (no Reels, DMs kept), is new to watch.
+- SocialLite: no product change; two Reddit threads praising it look possibly promotional.
+- ScrollGuard charges for watching Reels friends send (Android); UNDOOMED quiet.
+
+#### Done this week
+
+- Weekly competitor and Reddit sweep
+- Search and AI visibility check: ScrollFix shows on Google page 1 for 1 of 10 target questions and isn't cited in any AI answer yet
+- Indexing requests for 2 new guides
+- Title, description, CTA and QR updates on guides
+- 6 new article ideas queued from real Reddit questions
+
+#### Next week
+
+- Write the top queued guides (Reels sent by friends, Reels to Shorts switching)
+- Recheck indexing for the 2 new guides
+- Closer look at FeedOff
+
+#### Human tasks
+
+Things a person on the team needs to do or decide.
+
+- **Shannon:** OK to add links to the "how to block Instagram on iPhone" guide from the homepage and two related guides?
+- **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.
+- **Shannon:** Confirm "Undo" in your notes means UNDOOMED.
+
 ### Week of Dec 7 to 13
+
+#### Since the last update (Dec 13, 2026)
+
+- Homepage is live at [scrollfixapp.com](https://www.scrollfixapp.com/). The other pages haven't changed yet.
+- Directory listings are in [Listings](#channel-listings). SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.
+- 2 new answers were posted Dec 13. See [Quora](#channel-quora). A routine adds new answers every 3 days.
+- 10 creator emails are drafted and waiting for Shannon to send. [See Creators.](#channel-creators)
+- 3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.
+- 54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.
+- Reddit: 2 comments are live, one in the r/iosapps December App Shelf thread and one on an r/ProductivityApps doomscrolling thread. The r/SideProject and r/ProductivityApps posts were both removed. Posting in r/ProductivityApps needs 10 karma in that sub. [See Reddit.](#channel-reddit)
+- Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.
+- Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.
 
 #### Quora
 

@@ -3,7 +3,7 @@
     "schema_version": 3,
     "title": "ScrollFix progress",
     "subtitle": "What's been done, what's in flight, and what needs a call.",
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   "about": {
     "summary": "ScrollFix is an iPhone-only app that filters Reels, Shorts, Explore, suggested posts and ads on Instagram and YouTube, keeping friends, DMs and subscriptions.",
@@ -851,165 +851,22 @@
   "views": {
     "done_this_week": [
       {
-        "channel": "Since the last update (Dec 13, 2026)",
-        "items": [
-          {
-            "text": "Homepage is live at scrollfixapp.com. The other pages haven't changed yet.",
-            "links": [
-              {
-                "label": "scrollfixapp.com",
-                "url": "https://www.scrollfixapp.com/"
-              }
-            ]
-          },
-          {
-            "text": "Directory listings are in Listings. SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.",
-            "links": [
-              {
-                "label": "Listings",
-                "url": "#channel-listings"
-              }
-            ]
-          },
-          {
-            "text": "2 new answers were posted Dec 13. See Quora. A routine adds new answers every 3 days.",
-            "links": [
-              {
-                "label": "Quora",
-                "url": "#channel-quora"
-              }
-            ]
-          },
-          {
-            "text": "10 creator emails are drafted and waiting for Shannon to send.",
-            "tail": {
-              "label": "See Creators.",
-              "url": "#channel-creators"
-            },
-            "links": []
-          },
-          {
-            "text": "3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.",
-            "links": []
-          },
-          {
-            "text": "54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.",
-            "links": []
-          },
-          {
-            "text": "Reddit: 2 comments are live, one in the r/iosapps December App Shelf thread and one on an r/ProductivityApps doomscrolling thread. The r/SideProject and r/ProductivityApps posts were both removed. Posting in r/ProductivityApps needs 10 karma in that sub.",
-            "links": [],
-            "tail": {
-              "label": "See Reddit.",
-              "url": "#channel-reddit"
-            }
-          },
-          {
-            "text": "Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.",
-            "links": []
-          },
-          {
-            "text": "Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.",
-            "links": []
-          }
-        ]
-      },
-      {
         "channel": "Human tasks",
         "note": "Things a person on the team needs to do or decide.",
         "items": [
           {
-            "owner": "Shayaan",
-            "text": "Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.",
-            "links": []
-          },
-          {
-            "owner": "Shayaan",
-            "text": "60+ hours claim: the App Store description says \"Take back 60+ hours a week\", but screenshot 6 and the homepage say \"60+ hours a month\". Shannon thinks month is right. Confirm and fix the description.",
+            "owner": "Shannon",
+            "text": "OK to add links to the \"how to block Instagram on iPhone\" guide from the homepage and two related guides?",
             "links": []
           },
           {
             "owner": "Shannon",
-            "text": "Pick an App Store title (A, B or C).",
-            "links": []
-          },
-          {
-            "owner": "Shayaan",
-            "text": "App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.",
+            "text": "Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.",
             "links": []
           },
           {
             "owner": "Shannon",
-            "text": "Approve the App Store listing copy before and after.",
-            "links": []
-          },
-          {
-            "owner": "Shannon",
-            "text": "Send the 10 drafted creator emails.",
-            "links": []
-          },
-          {
-            "owner": "Shayaan",
-            "text": "Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.",
-            "links": []
-          }
-        ]
-      },
-      {
-        "channel": "Quora",
-        "items": [
-          {
-            "text": "How to turn off Instagram Reels",
-            "tag": "new",
-            "links": [
-              {
-                "label": "How to turn off Instagram Reels",
-                "url": "https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32"
-              }
-            ]
-          },
-          {
-            "text": "How to turn off YouTube Shorts",
-            "tag": "new",
-            "links": [
-              {
-                "label": "How to turn off YouTube Shorts",
-                "url": "https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32"
-              }
-            ]
-          },
-          {
-            "text": "Staying in touch after deleting Instagram",
-            "tag": "new",
-            "links": [
-              {
-                "label": "Staying in touch after deleting Instagram",
-                "url": "https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32"
-              }
-            ]
-          },
-          {
-            "text": "How do I turn off YouTube shorts?",
-            "tag": "new",
-            "links": [
-              {
-                "label": "How do I turn off YouTube shorts?",
-                "url": "https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32"
-              }
-            ]
-          },
-          {
-            "text": "How do I get an Instagram version without suggested reels?",
-            "tag": "new",
-            "links": [
-              {
-                "label": "How do I get an Instagram version without suggested reels?",
-                "url": "https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32"
-              }
-            ]
-          },
-          {
-            "text": "Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.",
+            "text": "Confirm \"Undo\" in your notes means UNDOOMED.",
             "links": []
           }
         ]
@@ -1018,88 +875,48 @@
         "channel": "Articles",
         "items": [
           {
-            "text": "Block Instagram Reels on iPhone",
+            "text": "Turn off YouTube recommendations on iPhone, new title and description",
             "tag": "updated",
             "links": [
               {
-                "label": "Block Instagram Reels on iPhone",
-                "url": "https://www.scrollfixapp.com/guides/block-instagram-reels-iphone"
-              }
-            ]
-          },
-          {
-            "text": "Filtered browsers vs app blockers",
-            "tag": "updated",
-            "links": [
-              {
-                "label": "Filtered browsers vs app blockers",
-                "url": "https://www.scrollfixapp.com/guides/filtered-browsers-vs-app-blockers"
-              }
-            ]
-          },
-          {
-            "text": "YouTube without recommendations",
-            "tag": "updated",
-            "links": [
-              {
-                "label": "YouTube without recommendations",
+                "label": "Turn off YouTube recommendations on iPhone",
                 "url": "https://www.scrollfixapp.com/guides/youtube-without-recommendations"
               }
             ]
           },
           {
-            "text": "Seven-day intentional social media",
+            "text": "Turn off YouTube Shorts on iPhone, new title and description",
             "tag": "updated",
             "links": [
               {
-                "label": "Seven-day intentional social media",
-                "url": "https://www.scrollfixapp.com/guides/seven-day-intentional-social-media"
-              }
-            ]
-          },
-          {
-            "text": "Hide Instagram Explore and suggested posts",
-            "tag": "updated",
-            "links": [
-              {
-                "label": "Hide Instagram Explore and suggested posts",
-                "url": "https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts"
-              }
-            ]
-          },
-          {
-            "text": "Disable YouTube Shorts on iPhone",
-            "tag": "updated",
-            "links": [
-              {
-                "label": "Disable YouTube Shorts on iPhone",
+                "label": "Turn off YouTube Shorts on iPhone",
                 "url": "https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone"
               }
             ]
           },
           {
-            "text": "Screen Time for Reels and Shorts",
+            "text": "Can Screen Time block only Reels or Shorts?, new title and description",
             "tag": "updated",
             "links": [
               {
-                "label": "Screen Time for Reels and Shorts",
+                "label": "Can Screen Time block only Reels or Shorts?",
                 "url": "https://www.scrollfixapp.com/guides/screen-time-reels-shorts"
               }
             ]
           },
           {
-            "text": "Free ways to hide Instagram Reels on iPhone",
-            "tag": "new",
+            "text": "Hide Instagram Explore and suggested posts on iPhone, new title and description",
+            "tag": "updated",
             "links": [
               {
-                "label": "Free ways to hide Instagram Reels on iPhone",
-                "url": "https://www.scrollfixapp.com/guides/free-ways-to-hide-reels-iphone"
+                "label": "Hide Instagram Explore and suggested posts on iPhone",
+                "url": "https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts"
               }
             ]
           },
           {
-            "text": "Why you can't fully turn off YouTube Shorts",
-            "tag": "new",
+            "text": "Why you can't fully turn off YouTube Shorts, new CTA headline",
+            "tag": "updated",
             "links": [
               {
                 "label": "Why you can't fully turn off YouTube Shorts",
@@ -1108,64 +925,11 @@
             ]
           },
           {
-            "text": "Should you delete Instagram or filter it?",
-            "tag": "new",
-            "links": [
-              {
-                "label": "Should you delete Instagram or filter it?",
-                "url": "https://www.scrollfixapp.com/guides/delete-instagram-or-filter-it"
-              }
-            ]
+            "text": "YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.",
+            "links": []
           },
           {
-            "text": "Why are Instagram Reels so addictive? What's going on and what helps",
-            "tag": "new",
-            "links": [
-              {
-                "label": "Why are Instagram Reels so addictive? What's going on and what helps",
-                "url": "https://www.scrollfixapp.com/guides/why-are-instagram-reels-so-addictive"
-              }
-            ]
-          },
-          {
-            "text": "How to stop scrolling in bed: a plan for your iPhone",
-            "tag": "new",
-            "links": [
-              {
-                "label": "How to stop scrolling in bed: a plan for your iPhone",
-                "url": "https://www.scrollfixapp.com/guides/stop-scrolling-in-bed"
-              }
-            ]
-          },
-          {
-            "text": "What to do instead of scrolling: ideas for the gaps in your day",
-            "tag": "new",
-            "links": [
-              {
-                "label": "What to do instead of scrolling: ideas for the gaps in your day",
-                "url": "https://www.scrollfixapp.com/guides/what-to-do-instead-of-scrolling"
-              }
-            ]
-          },
-          {
-            "text": "How to block Instagram on iPhone",
-            "tag": "new",
-            "links": [
-              {
-                "label": "How to block Instagram on iPhone",
-                "url": "https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "channel": "Website UX updates",
-        "image": "assets/cta-card.png",
-        "imageAlt": "New App Store call-to-action card on the guides",
-        "items": [
-          {
-            "text": "Added a call to action to every guide.",
+            "text": "No new guides published this week so far.",
             "links": []
           }
         ]
@@ -1174,249 +938,66 @@
         "channel": "Backend",
         "items": [
           {
-            "text": "Connected RevenueCat to Grok Bot",
+            "text": "Requested Google indexing for the 2 guides Google hadn't found yet (how-to-block-instagram-on-iphone, stop-scrolling-in-bed). The other 12 guides are on Google.",
             "links": []
           },
           {
-            "text": "Submitted and verified Google Search Console",
-            "links": []
-          },
-          {
-            "text": "Requested Google indexing for the guides.",
+            "text": "Shipped title, description, CTA and QR changes to the site.",
             "links": []
           }
         ]
       },
       {
-        "channel": "Content engine",
+        "channel": "Performance",
         "items": [
           {
-            "text": "AEO content engine: customer jobs and personas, voice and tone, confirmed product facts, a research and claims ledger, three article formats, and an AEO playbook. The rulebook every new article follows.",
-            "tag": "new",
+            "text": "Search (Dec 7 to 13): 72 impressions, 2 clicks, up from 65 and 1. First click on a guide from a non-brand search.",
+            "links": []
+          },
+          {
+            "text": "Revenue: 5 paying subscribers, MRR $9.30, flat. No new trials since Nov 25.",
             "links": []
           }
         ]
       },
       {
-        "channel": "Progress page",
+        "channel": "Competitor analysis",
         "items": [
           {
-            "text": "ScrollFix progress page",
-            "tag": "new",
-            "tail": {
-              "label": "(this page)",
-              "url": "https://shannon319.github.io/scrollfix-progress/"
-            },
+            "text": "FeedOff, a free iPhone app with nearly our pitch (no Reels, DMs kept), is new to watch.",
+            "links": []
+          },
+          {
+            "text": "SocialLite: no product change; two Reddit threads praising it look possibly promotional.",
+            "links": []
+          },
+          {
+            "text": "ScrollGuard charges for watching Reels friends send (Android); UNDOOMED quiet.",
             "links": []
           }
         ]
       },
       {
-        "channel": "Content plan",
+        "channel": "Done this week",
         "items": [
           {
-            "text": "Content and channel plan",
-            "tag": "new",
-            "links": []
-          }
-        ]
-      },
-      {
-        "channel": "Reddit",
-        "items": [
-          {
-            "text": "r/iosapps App Shelf comment (live)",
-            "links": [
-              {
-                "label": "r/iosapps App Shelf comment (live)",
-                "url": "https://www.reddit.com/r/iosapps/s/eoiASRsXRy"
-              }
-            ]
-          },
-          {
-            "text": "r/ProductivityApps doomscrolling thread comment (live)",
-            "links": [
-              {
-                "label": "r/ProductivityApps doomscrolling thread comment (live)",
-                "url": "https://www.reddit.com/r/ProductivityApps/s/w7pheVf5Qg"
-              }
-            ]
-          },
-          {
-            "text": "r/SideProject post (removed)",
-            "links": [
-              {
-                "label": "r/SideProject post (removed)",
-                "url": "https://www.reddit.com/r/SideProject/comments/1yjg7g4/scrollfix_instagram_and_youtube_without_reels/"
-              }
-            ]
-          },
-          {
-            "text": "r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)",
-            "links": [
-              {
-                "label": "r/ProductivityApps post (removed by AutoModerator, needs 10 sub karma)",
-                "url": "https://www.reddit.com/r/ProductivityApps/s/4XmbgFSj65"
-              }
-            ]
-          },
-          {
-            "text": "Approach: a co-founder angle, approved doomscrolling lines, and no \"Honestly\" openers.",
-            "links": []
-          }
-        ]
-      },
-      {
-        "channel": "Market and competitor analysis",
-        "items": [
-          {
-            "text": "Ran the first weekly competitor sweep",
-            "links": [
-              {
-                "label": "Ran the first weekly competitor sweep",
-                "url": "#competitors"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "channel": "Homepage",
-        "items": [
-          {
-            "text": "New homepage design is live at scrollfixapp.com (images split out, page about 74 KB instead of 6.4 MB; other pages unchanged).",
-            "links": [
-              {
-                "label": "scrollfixapp.com",
-                "url": "https://www.scrollfixapp.com/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "channel": "Creators",
-        "items": [
-          {
-            "text": "Digital wellness creators picked for a free-year offer. 10 emails are drafted in Shannon's Gmail and none have been sent yet.",
+            "text": "Weekly competitor and Reddit sweep",
             "links": []
           },
           {
-            "text": "Nik Sol, Tier A, drafted",
+            "text": "Search and AI visibility check: ScrollFix shows on Google page 1 for 1 of 10 target questions and isn't cited in any AI answer yet",
             "links": []
           },
           {
-            "text": "Jose Briones, Moving Offline, Tier A, drafted",
+            "text": "Indexing requests for 2 new guides",
             "links": []
           },
           {
-            "text": "Charlie DT, Tier A, drafted",
+            "text": "Title, description, CTA and QR updates on guides",
             "links": []
           },
           {
-            "text": "Pia Ceres, Semi-Offline, Tier A, drafted",
-            "links": []
-          },
-          {
-            "text": "Aditi Mandal, Take Back Your Time, Tier A, drafted",
-            "links": []
-          },
-          {
-            "text": "Owen Hill, Phone Bad Life Good, Tier A, drafted",
-            "links": []
-          },
-          {
-            "text": "Marisha Pink, The Digital Diet Coach, Tier A, drafted",
-            "links": []
-          },
-          {
-            "text": "Julianne August, Overcome Digital Distraction, Tier A, drafted",
-            "links": []
-          },
-          {
-            "text": "Phoneaholics Anonymous (Amy and Ramiro), Tier A, drafted",
-            "links": []
-          },
-          {
-            "text": "Colin Corby, The Digital Detox Coach, Tier B, drafted",
-            "links": []
-          },
-          {
-            "text": "Jason Chin, The Digital Minimalist, Tier A, not drafted (no public email)",
-            "links": []
-          },
-          {
-            "text": "Catherine Price, Tier B, not drafted (contact form only)",
-            "links": []
-          },
-          {
-            "text": "Skipped for now because they can only be reached by YouTube, Substack message or post: Notes From Slavy, unwiredo, Your Friend Owen, Matthew Cassinelli, C. A. McLaren, Charlie Rewilding, Andrew Loura.",
-            "links": []
-          }
-        ]
-      },
-      {
-        "channel": "Listings",
-        "items": [
-          {
-            "text": "Get Indie Apps: live, Dec 12.",
-            "links": [
-              {
-                "label": "Get Indie Apps",
-                "url": "https://getindieapps.com/app/scrollfix-hide-shorts-and-reels"
-              }
-            ]
-          },
-          {
-            "text": "Indie Apps: live, Dec 12.",
-            "links": [
-              {
-                "label": "Indie Apps",
-                "url": "https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577"
-              }
-            ]
-          },
-          {
-            "text": "Plinth: accepted into the collection, Dec 12. Pam emailed them to fix the link to https://www.scrollfixapp.com/, and we're waiting on a reply.",
-            "links": [
-              {
-                "label": "Plinth",
-                "url": "https://www.ontheplinth.com/"
-              }
-            ]
-          },
-          {
-            "text": "Hand Daily: pending, submitted Dec 12.",
-            "links": []
-          },
-          {
-            "text": "Digital Minimalist tools library: pending, submitted Dec 12.",
-            "links": []
-          },
-          {
-            "text": "Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.",
-            "links": []
-          },
-          {
-            "text": "App Comrade: not submitted, their submit form is broken.",
-            "links": []
-          },
-          {
-            "text": "AlternativeTo: submitted Dec 13 with the icon and screenshots, listed against Socialite, in the free review queue.",
-            "links": []
-          },
-          {
-            "text": "SaaSHub: submitted Dec 13 on the free option. The website was verified correct on the listing. Pending approval, which takes one week to a few months.",
-            "links": []
-          }
-        ]
-      },
-      {
-        "channel": "Pitches",
-        "items": [
-          {
-            "text": "Pitch emails drafted for 9to5Mac Indie App Spotlight, 148Apps, Indie Dev Monday and No Distractions.",
-            "tag": "new",
+            "text": "6 new article ideas queued from real Reddit questions",
             "links": []
           }
         ]
@@ -1434,12 +1015,253 @@
       "Send creator and pitch emails (Shannon).",
       "Retry App Comrade (their submit form is broken).",
       "Plan a Product Hunt launch.",
-      "Set up a ScrollFix LinkedIn company page (Shayaan approved). Branding and copy will match the new website, https://www.scrollfixapp.com/."
+      "Set up a ScrollFix LinkedIn company page (Shayaan approved). Branding and copy will match the new website, https://www.scrollfixapp.com/.",
+      "Write the top queued guides (Reels sent by friends, Reels to Shorts switching)",
+      "Recheck indexing for the 2 new guides",
+      "Closer look at FeedOff"
     ],
     "all_done": [
       {
+        "label": "Week of Dec 14, 2026",
+        "channels": [
+          {
+            "channel": "Articles",
+            "items": [
+              {
+                "text": "Turn off YouTube recommendations on iPhone, new title and description",
+                "tag": "updated",
+                "links": [
+                  {
+                    "label": "Turn off YouTube recommendations on iPhone",
+                    "url": "https://www.scrollfixapp.com/guides/youtube-without-recommendations"
+                  }
+                ]
+              },
+              {
+                "text": "Turn off YouTube Shorts on iPhone, new title and description",
+                "tag": "updated",
+                "links": [
+                  {
+                    "label": "Turn off YouTube Shorts on iPhone",
+                    "url": "https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone"
+                  }
+                ]
+              },
+              {
+                "text": "Can Screen Time block only Reels or Shorts?, new title and description",
+                "tag": "updated",
+                "links": [
+                  {
+                    "label": "Can Screen Time block only Reels or Shorts?",
+                    "url": "https://www.scrollfixapp.com/guides/screen-time-reels-shorts"
+                  }
+                ]
+              },
+              {
+                "text": "Hide Instagram Explore and suggested posts on iPhone, new title and description",
+                "tag": "updated",
+                "links": [
+                  {
+                    "label": "Hide Instagram Explore and suggested posts on iPhone",
+                    "url": "https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts"
+                  }
+                ]
+              },
+              {
+                "text": "Why you can't fully turn off YouTube Shorts, new CTA headline",
+                "tag": "updated",
+                "links": [
+                  {
+                    "label": "Why you can't fully turn off YouTube Shorts",
+                    "url": "https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts"
+                  }
+                ]
+              },
+              {
+                "text": "YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.",
+                "links": []
+              },
+              {
+                "text": "No new guides published this week so far.",
+                "links": []
+              }
+            ]
+          },
+          {
+            "channel": "Backend",
+            "items": [
+              {
+                "text": "Requested Google indexing for the 2 guides Google hadn't found yet (how-to-block-instagram-on-iphone, stop-scrolling-in-bed). The other 12 guides are on Google.",
+                "links": []
+              },
+              {
+                "text": "Shipped title, description, CTA and QR changes to the site.",
+                "links": []
+              }
+            ]
+          },
+          {
+            "channel": "Performance",
+            "items": [
+              {
+                "text": "Search (Dec 7 to 13): 72 impressions, 2 clicks, up from 65 and 1. First click on a guide from a non-brand search.",
+                "links": []
+              },
+              {
+                "text": "Revenue: 5 paying subscribers, MRR $9.30, flat. No new trials since Nov 25.",
+                "links": []
+              }
+            ]
+          },
+          {
+            "channel": "Competitor analysis",
+            "items": [
+              {
+                "text": "FeedOff, a free iPhone app with nearly our pitch (no Reels, DMs kept), is new to watch.",
+                "links": []
+              },
+              {
+                "text": "SocialLite: no product change; two Reddit threads praising it look possibly promotional.",
+                "links": []
+              },
+              {
+                "text": "ScrollGuard charges for watching Reels friends send (Android); UNDOOMED quiet.",
+                "links": []
+              }
+            ]
+          },
+          {
+            "channel": "Done this week",
+            "items": [
+              {
+                "text": "Weekly competitor and Reddit sweep",
+                "links": []
+              },
+              {
+                "text": "Search and AI visibility check: ScrollFix shows on Google page 1 for 1 of 10 target questions and isn't cited in any AI answer yet",
+                "links": []
+              },
+              {
+                "text": "Indexing requests for 2 new guides",
+                "links": []
+              },
+              {
+                "text": "Title, description, CTA and QR updates on guides",
+                "links": []
+              },
+              {
+                "text": "6 new article ideas queued from real Reddit questions",
+                "links": []
+              }
+            ]
+          },
+          {
+            "channel": "Next week",
+            "items": [
+              {
+                "text": "Write the top queued guides (Reels sent by friends, Reels to Shorts switching)",
+                "links": []
+              },
+              {
+                "text": "Recheck indexing for the 2 new guides",
+                "links": []
+              },
+              {
+                "text": "Closer look at FeedOff",
+                "links": []
+              }
+            ]
+          },
+          {
+            "channel": "Human tasks",
+            "note": "Things a person on the team needs to do or decide.",
+            "items": [
+              {
+                "owner": "Shannon",
+                "text": "OK to add links to the \"how to block Instagram on iPhone\" guide from the homepage and two related guides?",
+                "links": []
+              },
+              {
+                "owner": "Shannon",
+                "text": "Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.",
+                "links": []
+              },
+              {
+                "owner": "Shannon",
+                "text": "Confirm \"Undo\" in your notes means UNDOOMED.",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
         "label": "Week of Dec 7 to 13",
         "channels": [
+          {
+            "channel": "Since the last update (Dec 13, 2026)",
+            "items": [
+              {
+                "text": "Homepage is live at scrollfixapp.com. The other pages haven't changed yet.",
+                "links": [
+                  {
+                    "label": "scrollfixapp.com",
+                    "url": "https://www.scrollfixapp.com/"
+                  }
+                ]
+              },
+              {
+                "text": "Directory listings are in Listings. SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.",
+                "links": [
+                  {
+                    "label": "Listings",
+                    "url": "#channel-listings"
+                  }
+                ]
+              },
+              {
+                "text": "2 new answers were posted Dec 13. See Quora. A routine adds new answers every 3 days.",
+                "links": [
+                  {
+                    "label": "Quora",
+                    "url": "#channel-quora"
+                  }
+                ]
+              },
+              {
+                "text": "10 creator emails are drafted and waiting for Shannon to send.",
+                "tail": {
+                  "label": "See Creators.",
+                  "url": "#channel-creators"
+                },
+                "links": []
+              },
+              {
+                "text": "3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.",
+                "links": []
+              },
+              {
+                "text": "54 tagged App Store campaign links are mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit). Downloads won't count until we have the App Store Connect provider ID.",
+                "links": []
+              },
+              {
+                "text": "Reddit: 2 comments are live, one in the r/iosapps December App Shelf thread and one on an r/ProductivityApps doomscrolling thread. The r/SideProject and r/ProductivityApps posts were both removed. Posting in r/ProductivityApps needs 10 karma in that sub.",
+                "links": [],
+                "tail": {
+                  "label": "See Reddit.",
+                  "url": "#channel-reddit"
+                }
+              },
+              {
+                "text": "Where things stand: 2 paying users, 2 active trials, 3 canceled. Analytics are in RevenueCat. Pricing is $1.99/month or $20/year with a free trial. Socialite, ScrollGuard and Undo all message around blocking.",
+                "links": []
+              },
+              {
+                "text": "Open next: an onboarding UX pass, a loose GTM strategy, channels to test (Reddit SEO comments, App Store Optimization, the Astro tool needs Shannon's OK, micro-influencers, simple screen-capture reels), a 5 to 10 person beta cohort via a UT intern, an onboarding analytics event plan, and the UT intern program.",
+                "links": []
+              }
+            ]
+          },
           {
             "channel": "Quora",
             "items": [
