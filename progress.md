@@ -143,16 +143,6 @@ Things a person on the team needs to do or decide.
 - Retry App Comrade (their submit form is broken).
 - Plan a Product Hunt launch.
 
-## Needs your decision
-
-- **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
-- **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
-- **Shannon:** Pick an App Store title (A, B or C).
-- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
-- **Shannon:** Approve the App Store listing copy before and after.
-- **Shannon:** Send the 10 drafted creator emails.
-- **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
-
 ## All done so far
 
 ### Week of Dec 7 to 13

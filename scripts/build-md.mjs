@@ -293,14 +293,6 @@ if (!views) {
   for (const item of views.next_week || []) lines.push(`- ${item}`);
   lines.push("");
 
-  lines.push("## Needs your decision", "");
-  for (const item of views.decisions || []) {
-    const owner = item.owner ? `**${item.owner}:** ` : "";
-    lines.push(`- ${owner}${item.text}`);
-    for (const link of linkLines(item.links)) lines.push(`  ${link}`);
-  }
-  lines.push("");
-
   lines.push("## All done so far", "");
   for (const week of views.all_done || []) {
     lines.push(`### ${week.label}`, "");

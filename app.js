@@ -3,7 +3,6 @@
 const TABS = [
   { id: "done-this-week", label: "Done this week" },
   { id: "next-week", label: "Next week" },
-  { id: "needs-your-decision", label: "Needs your decision" },
   { id: "all-done", label: "All done so far" },
   { id: "log", label: "Log" }
 ];
@@ -113,16 +112,6 @@ function renderNextWeek() {
   const items = (progress.views && progress.views.next_week) || [];
   if (!items.length) return '<p class="empty">Nothing listed for next week.</p>';
   return `<ul class="plain next-list">${items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
-}
-
-function renderDecisions() {
-  const items = (progress.views && progress.views.decisions) || [];
-  if (!items.length) return '<p class="empty">Nothing waiting on you.</p>';
-  return `<ul class="plain next-list">${items.map((item) => {
-    const links = (item.links || []).map((link) => ` ${linkHtml(link.url, link.label)}`).join("");
-    const owner = item.owner ? `<strong>${esc(item.owner)}:</strong> ` : "";
-    return `<li>${owner}${esc(item.text || "")}${links}</li>`;
-  }).join("")}</ul>`;
 }
 
 function renderAllDone() {
@@ -243,7 +232,6 @@ function render() {
   const panels = [
     ["done-this-week", "Done this week", renderDoneThisWeek()],
     ["next-week", "Next week", renderNextWeek()],
-    ["needs-your-decision", "Needs your decision", renderDecisions()],
     ["all-done", "All done so far", renderAllDone()],
     ["log", "Log", renderLog()]
   ].map(([id, label, body]) => `

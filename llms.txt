@@ -25,13 +25,12 @@ The HTML page renders `data/progress.json` in the browser. These files are the s
 - `workstreams[]`: `{id, name, status, summary, bullets?, links[]}`. `status` is one of `done`, `in progress`, `on hold`, `needs a decision`, `planned`
 - `log[]`: newest first. `{date (YYYY-MM-DD or null), title, summary, links[], workstream}`. Leave `date` null when it is unknown. Null dates stay after dated entries.
 
-The page has five tabs. Hash: `#done-this-week` (default), `#next-week`, `#needs-your-decision`, `#all-done`, `#log`.
+The page has four tabs. Hash: `#done-this-week` (default), `#next-week`, `#all-done`, `#log`.
 
 The page reads `views` in `data/progress.json`:
 
-- `views.done_this_week[]`: `{channel, items[]}`. Item: `{text, tag: new|updated, links[]}`.
+- `views.done_this_week[]`: `{channel, note?, items[]}`. Item: `{text, owner?, tag: new|updated, links[]}`. Human tasks is one channel in this list.
 - `views.next_week[]`: plain sentences.
-- `views.decisions[]`: `{text, links?}`. One sentence each, saying what Shannon needs to do.
 - `views.all_done[]`: `{label, channels[]}`. Newest week first. Same item shape as done this week.
 
 ## Updating
