@@ -547,9 +547,79 @@
         }
       ],
       "links": []
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "status": "in progress",
+      "summary": "Company page is set up and branded. Posts start the week of Dec 21, drafts first, 2 a week.",
+      "bullets": [
+        {
+          "text": "Company page branded"
+        },
+        {
+          "text": "Posts, 2 a week, starting the week of Dec 21"
+        }
+      ],
+      "links": [
+        {
+          "label": "LinkedIn company page",
+          "url": "https://www.linkedin.com/company/scrollfix/"
+        }
+      ]
+    },
+    {
+      "id": "app-store",
+      "name": "App Store",
+      "status": "in progress",
+      "summary": "6 new screenshots are designed. Upload is blocked on App Store Connect access.",
+      "bullets": [
+        {
+          "text": "6 new screenshots designed"
+        },
+        {
+          "text": "Upload blocked on App Store Connect access"
+        }
+      ],
+      "links": []
     }
   ],
   "log": [
+    {
+      "date": "2026-12-14",
+      "title": "New homepage live",
+      "summary": "New homepage deployed to production. Review carousel restored with App Store reviews, including a new one. Co-founder section removed. Trial line simplified.",
+      "workstream": "website-design",
+      "links": [
+        {
+          "label": "https://www.scrollfixapp.com/",
+          "url": "https://www.scrollfixapp.com/"
+        },
+        {
+          "label": "Landing page pull request",
+          "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "LinkedIn company page branded",
+      "summary": "Tagline: iPhone app that hides Reels, Shorts and ads on Instagram and YouTube to open up space in your day. New About and specialties, Visit website button, and a new phone banner.",
+      "workstream": "linkedin",
+      "links": [
+        {
+          "label": "LinkedIn company page",
+          "url": "https://www.linkedin.com/company/scrollfix/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "New App Store screenshots",
+      "summary": "6 new screenshots designed. Upload is blocked on App Store Connect access.",
+      "workstream": "app-store",
+      "links": []
+    },
     {
       "date": "2026-12-12",
       "title": "Three more website guides published",
@@ -903,6 +973,16 @@
             "owner": "Shannon",
             "text": "Confirm \"Undo\" in your notes means UNDOOMED.",
             "links": []
+          },
+          {
+            "owner": "Shayaan",
+            "text": "Upload the 6 new App Store screenshots in App Store Connect (Shannon has the files), or give Shannon or Ryan access to do it.",
+            "links": []
+          },
+          {
+            "owner": "Shayaan",
+            "text": "Add Shannon to the Vercel team (shayaan-jagtaps-projects) so her website merges deploy on their own.",
+            "links": []
           }
         ]
       },
@@ -1045,6 +1125,32 @@
           {
             "text": "6 new article ideas queued from real Reddit questions",
             "links": []
+          },
+          {
+            "text": "New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line \"Free for 7 days, then $1.99 per month or $19.99 per year.\" in the hero and bottom call to action.",
+            "links": [
+              {
+                "label": "https://www.scrollfixapp.com/",
+                "url": "https://www.scrollfixapp.com/"
+              },
+              {
+                "label": "Landing page pull request",
+                "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24"
+              }
+            ]
+          },
+          {
+            "text": "ScrollFix LinkedIn company page set up and branded: tagline, About, specialties, Visit website button, and a new banner with the app on a phone.",
+            "links": [
+              {
+                "label": "LinkedIn company page",
+                "url": "https://www.linkedin.com/company/scrollfix/"
+              }
+            ]
+          },
+          {
+            "text": "New App Store screenshots designed (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Ready to upload once someone has App Store Connect access.",
+            "links": []
           }
         ]
       }
@@ -1061,10 +1167,11 @@
       "Send creator and pitch emails (Shannon).",
       "Retry App Comrade (their submit form is broken).",
       "Plan a Product Hunt launch.",
-      "Set up a ScrollFix LinkedIn company page (Shayaan approved). Branding and copy will match the new website, https://www.scrollfixapp.com/.",
       "Write the top queued guides (Reels sent by friends, Reels to Shorts switching)",
       "Recheck indexing for the 2 new guides",
-      "Closer look at FeedOff"
+      "Closer look at FeedOff",
+      "LinkedIn company posts, 2 a week, starting the week of Dec 21 (drafts first).",
+      "Workshop Shannon's App Store testing ideas into a test plan (Friday Dec 18)."
     ],
     "all_done": [
       {
@@ -1209,6 +1316,32 @@
               {
                 "text": "6 new article ideas queued from real Reddit questions",
                 "links": []
+              },
+              {
+                "text": "New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line \"Free for 7 days, then $1.99 per month or $19.99 per year.\" in the hero and bottom call to action.",
+                "links": [
+                  {
+                    "label": "https://www.scrollfixapp.com/",
+                    "url": "https://www.scrollfixapp.com/"
+                  },
+                  {
+                    "label": "Landing page pull request",
+                    "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24"
+                  }
+                ]
+              },
+              {
+                "text": "ScrollFix LinkedIn company page set up and branded: tagline, About, specialties, Visit website button, and a new banner with the app on a phone.",
+                "links": [
+                  {
+                    "label": "LinkedIn company page",
+                    "url": "https://www.linkedin.com/company/scrollfix/"
+                  }
+                ]
+              },
+              {
+                "text": "New App Store screenshots designed (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Ready to upload once someone has App Store Connect access.",
+                "links": []
               }
             ]
           },
@@ -1281,6 +1414,16 @@
               {
                 "owner": "Shannon",
                 "text": "Confirm \"Undo\" in your notes means UNDOOMED.",
+                "links": []
+              },
+              {
+                "owner": "Shayaan",
+                "text": "Upload the 6 new App Store screenshots in App Store Connect (Shannon has the files), or give Shannon or Ryan access to do it.",
+                "links": []
+              },
+              {
+                "owner": "Shayaan",
+                "text": "Add Shannon to the Vercel team (shayaan-jagtaps-projects) so her website merges deploy on their own.",
                 "links": []
               }
             ]

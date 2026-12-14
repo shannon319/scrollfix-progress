@@ -14,6 +14,11 @@ Last updated: 2026-12-14
 - Indexing requests for 2 new guides
 - Title, description, CTA and QR updates on guides
 - 6 new article ideas queued from real Reddit questions
+- New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line "Free for 7 days, then $1.99 per month or $19.99 per year." in the hero and bottom call to action.
+  - [https://www.scrollfixapp.com/](https://www.scrollfixapp.com/)
+  - [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24)
+- ScrollFix [LinkedIn company page](https://www.linkedin.com/company/scrollfix/) set up and branded: tagline, About, specialties, Visit website button, and a new banner with the app on a phone.
+- New App Store screenshots designed (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Ready to upload once someone has App Store Connect access.
 
 ## Up next week
 
@@ -28,10 +33,11 @@ Last updated: 2026-12-14
 - Send creator and pitch emails (Shannon).
 - Retry App Comrade (their submit form is broken).
 - Plan a Product Hunt launch.
-- Set up a ScrollFix LinkedIn company page (Shayaan approved). Branding and copy will match the new website, https://www.scrollfixapp.com/.
 - Write the top queued guides (Reels sent by friends, Reels to Shorts switching)
 - Recheck indexing for the 2 new guides
 - Closer look at FeedOff
+- LinkedIn company posts, 2 a week, starting the week of Dec 21 (drafts first).
+- Workshop Shannon's App Store testing ideas into a test plan (Friday Dec 18).
 
 ## Human tasks
 
@@ -45,6 +51,8 @@ Add items here when they open. Remove an item only once it is resolved.
 - **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
 - **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
 - **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
+- **Shayaan:** Upload the 6 new App Store screenshots in App Store Connect (Shannon has the files), or give Shannon or Ryan access to do it.
+- **Shayaan:** Add Shannon to the Vercel team (shayaan-jagtaps-projects) so her website merges deploy on their own.
 
 ### Shannon
 
@@ -60,6 +68,29 @@ Add items here when they open. Remove an item only once it is resolved.
 Activity log and everything recorded so far, newest first.
 
 Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.
+
+### 2026-12-14: New homepage live
+
+Workstream: Website design (`website-design`)
+
+New homepage deployed to production. Review carousel restored with App Store reviews, including a new one. Co-founder section removed. Trial line simplified.
+
+- [https://www.scrollfixapp.com/](https://www.scrollfixapp.com/)
+- [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24)
+
+### 2026-12-14: LinkedIn company page branded
+
+Workstream: LinkedIn (`linkedin`)
+
+Tagline: iPhone app that hides Reels, Shorts and ads on Instagram and YouTube to open up space in your day. New About and specialties, Visit website button, and a new phone banner.
+
+- [LinkedIn company page](https://www.linkedin.com/company/scrollfix/)
+
+### 2026-12-14: New App Store screenshots
+
+Workstream: App Store (`app-store`)
+
+6 new screenshots designed. Upload is blocked on App Store Connect access.
 
 ### 2026-12-12: Three more website guides published
 
@@ -187,6 +218,11 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 - Indexing requests for 2 new guides
 - Title, description, CTA and QR updates on guides
 - 6 new article ideas queued from real Reddit questions
+- New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line "Free for 7 days, then $1.99 per month or $19.99 per year." in the hero and bottom call to action.
+  - [https://www.scrollfixapp.com/](https://www.scrollfixapp.com/)
+  - [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24)
+- ScrollFix [LinkedIn company page](https://www.linkedin.com/company/scrollfix/) set up and branded: tagline, About, specialties, Visit website button, and a new banner with the app on a phone.
+- New App Store screenshots designed (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Ready to upload once someone has App Store Connect access.
 
 ### Week of Dec 7 to 13
 

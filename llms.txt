@@ -40,4 +40,4 @@ The page reads `views` in `data/progress.json`:
 
 Edit `data/progress.json` only. Put a new log entry at the start of `log`. Set `meta.last_updated`. Run `node scripts/build-md.mjs`. A GitHub Action regenerates `progress.md` on push to main when the JSON changes.
 
-Workstream ids currently in the file: `website-guides`, `aeo`, `quora`, `content-plan`, `aso`, `directory-listings`, `x-test`, `reddit`, `website-design`, `onboarding-ux`, `gtm`, `micro-influencers`, `screen-capture-reels`, `alpha-cohort`, `onboarding-analytics`, `ut-intern`.
+Workstream ids currently in the file: `website-guides`, `aeo`, `quora`, `content-plan`, `aso`, `directory-listings`, `x-test`, `reddit`, `website-design`, `onboarding-ux`, `gtm`, `micro-influencers`, `screen-capture-reels`, `alpha-cohort`, `onboarding-analytics`, `ut-intern`, `linkedin`, `app-store`.
