@@ -310,7 +310,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 ### What's happening
 
 - Search for Dec 7 to 13 was 72 impressions and 2 clicks, up from 65 and 1. That included the first click on a guide from a non-brand search.
-- The week of Dec 14 records 5 paying subscribers and $9.30 MRR, flat, with no new trials since Nov 25. The Dec 13 RevenueCat snapshot was 2 paying users, 2 active trials, and 3 canceled.
+- The week of Dec 14 records 5 paying subscribers and $9.30 MRR, flat, with no new trials since Nov 25.
 - Quora answers are on a 3-day rhythm. As of Dec 13, the Shorts question had about 13k views and the Reels question about 4.3k.
 - Ten creator emails are drafted in Shannon's Gmail and none have been sent.
 - Reddit posting is blocked until Shannon turns on routing the browser through her computer.
@@ -325,11 +325,8 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 - **Paying subscribers:** 5 paying subscribers, MRR $9.30, flat
   No new trials since Nov 25.
   As of Week of Dec 14, 2026. Source: Progress record, Revenue
-- **RevenueCat snapshot:** 2 paying users, 2 active trials, 3 canceled
-  That note prices the app at $1.99/month or $20/year with a free trial. The about record says $1.99/month or $19.99/year, with a free trial.
-  As of Dec 13, 2026. Source: RevenueCat, stated in the Dec 13 update
 - **App Store listing:** ScrollFix: Hide Shorts & Reels, v1.2.4, 8 US ratings, 5.0, free
-  Released Dec 12, 2026 (9:47 AM CT). No change since the Dec 12 snapshot.
+  v1.2.4 was released Dec 12, 2026 (9:47 AM CT). The app first launched in Oct 2026. No change in this version since the Dec 12 snapshot.
   As of Dec 14, 2026. Source: iTunes lookup
 - **Guides on the sitemap:** 14 guides
   The daily limit guide was published later the same day, after this check.
@@ -343,7 +340,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 #### Not tracked yet
 
 - App Store downloads. 54 campaign links are mapped, and downloads won't count until we have the App Store Connect provider ID.
-- A trial count newer than the Dec 13 RevenueCat snapshot. The Dec 14 note only says no new trials since Nov 25.
+- A trial count newer than Nov 25. The Dec 14 note only says no new trials since Nov 25.
 - Claude citations. Claude was not reachable on the Dec 14 check.
 
 ### Creators
