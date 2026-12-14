@@ -25,13 +25,13 @@ Things a person on the team needs to do or decide.
 
 ### Articles
 
+- New: [New guide: How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work)
 - Updated: [Turn off YouTube recommendations on iPhone](https://www.scrollfixapp.com/guides/youtube-without-recommendations), new title and description
 - Updated: [Turn off YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone), new title and description
 - Updated: [Can Screen Time block only Reels or Shorts?](https://www.scrollfixapp.com/guides/screen-time-reels-shorts), new title and description
 - Updated: [Hide Instagram Explore and suggested posts on iPhone](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts), new title and description
 - Updated: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts), new CTA headline
 - YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.
-- No new guides published this week so far.
 
 ### Backend
 
@@ -81,13 +81,13 @@ Things a person on the team needs to do or decide.
 
 #### Articles
 
+- New: [New guide: How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work)
 - Updated: [Turn off YouTube recommendations on iPhone](https://www.scrollfixapp.com/guides/youtube-without-recommendations), new title and description
 - Updated: [Turn off YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone), new title and description
 - Updated: [Can Screen Time block only Reels or Shorts?](https://www.scrollfixapp.com/guides/screen-time-reels-shorts), new title and description
 - Updated: [Hide Instagram Explore and suggested posts on iPhone](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts), new title and description
 - Updated: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts), new CTA headline
 - YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.
-- No new guides published this week so far.
 
 #### Backend
 

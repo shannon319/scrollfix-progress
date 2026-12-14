@@ -910,6 +910,16 @@
         "channel": "Articles",
         "items": [
           {
+            "text": "New guide: How does Instagram's daily limit work, and does it stop Reels?",
+            "tag": "new",
+            "links": [
+              {
+                "label": "New guide: How does Instagram's daily limit work, and does it stop Reels?",
+                "url": "https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work"
+              }
+            ]
+          },
+          {
             "text": "Turn off YouTube recommendations on iPhone, new title and description",
             "tag": "updated",
             "links": [
@@ -961,10 +971,6 @@
           },
           {
             "text": "YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.",
-            "links": []
-          },
-          {
-            "text": "No new guides published this week so far.",
             "links": []
           }
         ]
@@ -1063,6 +1069,16 @@
             "channel": "Articles",
             "items": [
               {
+                "text": "New guide: How does Instagram's daily limit work, and does it stop Reels?",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "New guide: How does Instagram's daily limit work, and does it stop Reels?",
+                    "url": "https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work"
+                  }
+                ]
+              },
+              {
                 "text": "Turn off YouTube recommendations on iPhone, new title and description",
                 "tag": "updated",
                 "links": [
@@ -1114,10 +1130,6 @@
               },
               {
                 "text": "YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.",
-                "links": []
-              },
-              {
-                "text": "No new guides published this week so far.",
                 "links": []
               }
             ]
