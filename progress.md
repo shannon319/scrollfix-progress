@@ -4,10 +4,13 @@
 
 What's been done, what's in flight, and what needs a call.
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 ## Done this week (week of Dec 14, 2026)
 
+- New: New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
+  - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
+  - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
 - New: [New guide: How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work)
 - Weekly competitor and Reddit sweep
 - Search and AI visibility check: ScrollFix shows on Google page 1 for 1 of 10 target questions and isn't cited in any AI answer yet
@@ -68,6 +71,15 @@ Add items here when they open. Remove an item only once it is resolved.
 Activity log and everything recorded so far, newest first.
 
 Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.
+
+### 2026-12-15: New guide: How to see only friends' posts on Instagram
+
+Workstream: Website guides (`website-guides`)
+
+Published Dec 15, 2026. Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
+
+- [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
+- [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
 
 ### 2026-12-14: New homepage live
 
@@ -186,6 +198,9 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Articles
 
+- New: New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
+  - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
+  - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
 - New: [New guide: How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work)
 - Updated: [Turn off YouTube recommendations on iPhone](https://www.scrollfixapp.com/guides/youtube-without-recommendations), new title and description
 - Updated: [Turn off YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone), new title and description
@@ -434,6 +449,9 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 #### This week
 
+- New: New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
+  - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
+  - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
 - New: [New guide: How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work)
 - Updated: [Turn off YouTube recommendations on iPhone](https://www.scrollfixapp.com/guides/youtube-without-recommendations), new title and description
 - Updated: [Turn off YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone), new title and description
