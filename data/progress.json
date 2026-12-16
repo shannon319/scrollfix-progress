@@ -1006,6 +1006,20 @@
         "channel": "Articles",
         "items": [
           {
+            "text": "New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).",
+            "tag": "new",
+            "links": [
+              {
+                "label": "How to stop Instagram opening to Reels",
+                "url": "https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels"
+              },
+              {
+                "label": "Pull request 26",
+                "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26"
+              }
+            ]
+          },
+          {
             "text": "New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.",
             "tag": "new",
             "links": [
@@ -1210,6 +1224,20 @@
           {
             "channel": "Articles",
             "items": [
+              {
+                "text": "New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How to stop Instagram opening to Reels",
+                    "url": "https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels"
+                  },
+                  {
+                    "label": "Pull request 26",
+                    "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26"
+                  }
+                ]
+              },
               {
                 "text": "New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.",
                 "tag": "new",

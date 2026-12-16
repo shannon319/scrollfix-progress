@@ -8,6 +8,9 @@ Last updated: 2026-12-15
 
 ## Done this week (week of Dec 14, 2026)
 
+- New: New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).
+  - [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
+  - [Pull request 26](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26)
 - New: New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
   - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
   - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
@@ -198,6 +201,9 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Articles
 
+- New: New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).
+  - [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
+  - [Pull request 26](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26)
 - New: New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
   - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
   - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
@@ -449,6 +455,9 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 #### This week
 
+- New: New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).
+  - [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
+  - [Pull request 26](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26)
 - New: New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
   - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
   - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
