@@ -244,7 +244,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 #### Since the last update (Dec 13, 2026)
 
 - Homepage is live at [scrollfixapp.com](https://www.scrollfixapp.com/). The other pages haven't changed yet.
-- Directory listings are in [Listings](#channel-listings). SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.
+- Directory listings are in [Listings](#channel-directory-listings). SaaSHub is on the free option (approval can take one week to a few months). AlternativeTo was submitted with the icon and screenshots, listed against Socialite. Pam emailed Plinth to fix the site link. A daily inbox check watches approvals.
 - 2 new answers were posted Dec 13. See [Quora](#channel-quora). A routine adds new answers every 3 days.
 - 10 creator emails are drafted and waiting for Shannon to send. [See Creators.](#channel-creators)
 - 3 SEO articles were posted Dec 12. A routine publishes 5 articles a week on weekdays, starting Dec 14. 5 guide pages are queued for Google indexing. The screen-time reels and shorts guide is already indexed.
@@ -334,17 +334,17 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 - Catherine Price, Tier B, not drafted (contact form only)
 - Skipped for now because they can only be reached by YouTube, Substack message or post: Notes From Slavy, unwiredo, Your Friend Owen, Matthew Cassinelli, C. A. McLaren, Charlie Rewilding, Andrew Loura.
 
-#### Listings
+#### Directory listings
 
-- [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live, Dec 12.
-- [Indie Apps](https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577): live, Dec 12.
-- [Plinth](https://www.ontheplinth.com/): accepted into the collection, Dec 12. Pam emailed them to fix the link to https://www.scrollfixapp.com/, and we're waiting on a reply.
-- Hand Daily: pending, submitted Dec 12.
-- Digital Minimalist tools library: pending, submitted Dec 12.
-- Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.
-- App Comrade: not submitted, their submit form is broken.
-- AlternativeTo: submitted Dec 13 with the icon and screenshots, listed against Socialite, in the free review queue.
-- SaaSHub: submitted Dec 13 on the free option. The website was verified correct on the listing. Pending approval, which takes one week to a few months.
+- [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live Dec 12
+- Indie Apps: live Dec 12
+- Plinth: accepted Dec 12; website fix requested Dec 13, no reply; public collection links to App Store only
+- Hand Daily: in review
+- Digital Minimalist: in review
+- Swipe: submitted Dec 13, shortlist
+- App Comrade: not submitted, form broken
+- AlternativeTo: submitted Dec 13, free queue, page 404
+- [SaaSHub](https://www.saashub.com/scrollfix): live Dec 16
 
 #### Pitches
 

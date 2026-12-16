@@ -1494,7 +1494,7 @@
                 "links": [
                   {
                     "label": "Listings",
-                    "url": "#channel-listings"
+                    "url": "#channel-directory-listings"
                   }
                 ]
               },
@@ -1942,10 +1942,10 @@
             ]
           },
           {
-            "channel": "Listings",
+            "channel": "Directory listings",
             "items": [
               {
-                "text": "Get Indie Apps: live, Dec 12.",
+                "text": "Get Indie Apps: live Dec 12",
                 "links": [
                   {
                     "label": "Get Indie Apps",
@@ -1954,46 +1954,41 @@
                 ]
               },
               {
-                "text": "Indie Apps: live, Dec 12.",
+                "text": "Indie Apps: live Dec 12",
+                "links": []
+              },
+              {
+                "text": "Plinth: accepted Dec 12; website fix requested Dec 13, no reply; public collection links to App Store only",
+                "links": []
+              },
+              {
+                "text": "Hand Daily: in review",
+                "links": []
+              },
+              {
+                "text": "Digital Minimalist: in review",
+                "links": []
+              },
+              {
+                "text": "Swipe: submitted Dec 13, shortlist",
+                "links": []
+              },
+              {
+                "text": "App Comrade: not submitted, form broken",
+                "links": []
+              },
+              {
+                "text": "AlternativeTo: submitted Dec 13, free queue, page 404",
+                "links": []
+              },
+              {
+                "text": "SaaSHub: live Dec 16",
                 "links": [
                   {
-                    "label": "Indie Apps",
-                    "url": "https://indie-apps.com/apps/scrollfix-hide-shorts-reels-030577"
+                    "label": "SaaSHub",
+                    "url": "https://www.saashub.com/scrollfix"
                   }
                 ]
-              },
-              {
-                "text": "Plinth: accepted into the collection, Dec 12. Pam emailed them to fix the link to https://www.scrollfixapp.com/, and we're waiting on a reply.",
-                "links": [
-                  {
-                    "label": "Plinth",
-                    "url": "https://www.ontheplinth.com/"
-                  }
-                ]
-              },
-              {
-                "text": "Hand Daily: pending, submitted Dec 12.",
-                "links": []
-              },
-              {
-                "text": "Digital Minimalist tools library: pending, submitted Dec 12.",
-                "links": []
-              },
-              {
-                "text": "Swipe Nov 2026 showcase: submitted Dec 13, on the featuring shortlist.",
-                "links": []
-              },
-              {
-                "text": "App Comrade: not submitted, their submit form is broken.",
-                "links": []
-              },
-              {
-                "text": "AlternativeTo: submitted Dec 13 with the icon and screenshots, listed against Socialite, in the free review queue.",
-                "links": []
-              },
-              {
-                "text": "SaaSHub: submitted Dec 13 on the free option. The website was verified correct on the listing. Pending approval, which takes one week to a few months.",
-                "links": []
               }
             ]
           },
