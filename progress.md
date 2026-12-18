@@ -4,10 +4,16 @@
 
 What's been done, what's in flight, and what needs a call.
 
-Last updated: 2026-12-15
+Last updated: 2026-12-18
 
 ## Done this week (week of Dec 14, 2026)
 
+- New: New guide: How to stop Instagram Reels from auto scrolling (published Dec 18, 2026, catch-up for Dec 17).
+  - [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling)
+  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
+- New: New guide: Will blocking Instagram Reels just push me to YouTube Shorts? (published Dec 18, 2026, catch-up for Dec 18).
+  - [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts)
+  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
 - New: New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).
   - [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
   - [Pull request 26](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26)
@@ -201,6 +207,12 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Articles
 
+- New: New guide: How to stop Instagram Reels from auto scrolling (published Dec 18, 2026, catch-up for Dec 17).
+  - [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling)
+  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
+- New: New guide: Will blocking Instagram Reels just push me to YouTube Shorts? (published Dec 18, 2026, catch-up for Dec 18).
+  - [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts)
+  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
 - New: New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).
   - [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
   - [Pull request 26](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26)
@@ -261,11 +273,14 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Quora
 
+- New: [How do you delete the Explore feature on Instagram?](https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32) Posted Dec 18, 2026.
+- New: [How do I remove shorts from YouTube permanently?](https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32) Posted Dec 18, 2026.
 - New: [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
 - New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 - New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
 - New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
+- 7 answers are live.
 - Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.
 
 #### Articles
@@ -423,11 +438,14 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 In flight: new answers every 3 days. Not blocked.
 
+- New: [How do you delete the Explore feature on Instagram?](https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32) Posted Dec 18, 2026.
+- New: [How do I remove shorts from YouTube permanently?](https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32) Posted Dec 18, 2026.
 - New: [How to turn off Instagram Reels](https://www.quora.com/How-do-I-block-reels-on-Instagram/answer/Shannon-Kearns-32)
 - New: [How to turn off YouTube Shorts](https://www.quora.com/How-do-I-disable-or-remove-shorts-from-YouTube/answer/Shannon-Kearns-32)
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 - New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
 - New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
+- 7 answers are live.
 - Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.
 
 ### Reddit
@@ -455,6 +473,12 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 #### This week
 
+- New: New guide: How to stop Instagram Reels from auto scrolling (published Dec 18, 2026, catch-up for Dec 17).
+  - [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling)
+  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
+- New: New guide: Will blocking Instagram Reels just push me to YouTube Shorts? (published Dec 18, 2026, catch-up for Dec 18).
+  - [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts)
+  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
 - New: New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).
   - [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
   - [Pull request 26](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26)

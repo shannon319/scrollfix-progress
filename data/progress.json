@@ -3,7 +3,7 @@
     "schema_version": 3,
     "title": "ScrollFix progress",
     "subtitle": "What's been done, what's in flight, and what needs a call.",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-18"
   },
   "about": {
     "summary": "ScrollFix is an iPhone-only app that filters Reels, Shorts, Explore, suggested posts and ads on Instagram and YouTube, keeping friends, DMs and subscriptions.",
@@ -1006,6 +1006,34 @@
         "channel": "Articles",
         "items": [
           {
+            "text": "New guide: How to stop Instagram Reels from auto scrolling (published Dec 18, 2026, catch-up for Dec 17).",
+            "tag": "new",
+            "links": [
+              {
+                "label": "How to stop Instagram Reels from auto scrolling",
+                "url": "https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling"
+              },
+              {
+                "label": "Pull request 27",
+                "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27"
+              }
+            ]
+          },
+          {
+            "text": "New guide: Will blocking Instagram Reels just push me to YouTube Shorts? (published Dec 18, 2026, catch-up for Dec 18).",
+            "tag": "new",
+            "links": [
+              {
+                "label": "Will blocking Instagram Reels just push me to YouTube Shorts?",
+                "url": "https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts"
+              },
+              {
+                "label": "Pull request 27",
+                "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27"
+              }
+            ]
+          },
+          {
             "text": "New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).",
             "tag": "new",
             "links": [
@@ -1224,6 +1252,34 @@
           {
             "channel": "Articles",
             "items": [
+              {
+                "text": "New guide: How to stop Instagram Reels from auto scrolling (published Dec 18, 2026, catch-up for Dec 17).",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How to stop Instagram Reels from auto scrolling",
+                    "url": "https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling"
+                  },
+                  {
+                    "label": "Pull request 27",
+                    "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27"
+                  }
+                ]
+              },
+              {
+                "text": "New guide: Will blocking Instagram Reels just push me to YouTube Shorts? (published Dec 18, 2026, catch-up for Dec 18).",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "Will blocking Instagram Reels just push me to YouTube Shorts?",
+                    "url": "https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts"
+                  },
+                  {
+                    "label": "Pull request 27",
+                    "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27"
+                  }
+                ]
+              },
               {
                 "text": "New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).",
                 "tag": "new",
@@ -1573,6 +1629,26 @@
             "channel": "Quora",
             "items": [
               {
+                "text": "How do you delete the Explore feature on Instagram? Posted Dec 18, 2026.",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How do you delete the Explore feature on Instagram?",
+                    "url": "https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32"
+                  }
+                ]
+              },
+              {
+                "text": "How do I remove shorts from YouTube permanently? Posted Dec 18, 2026.",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How do I remove shorts from YouTube permanently?",
+                    "url": "https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32"
+                  }
+                ]
+              },
+              {
                 "text": "How to turn off Instagram Reels",
                 "tag": "new",
                 "links": [
@@ -1621,6 +1697,10 @@
                     "url": "https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32"
                   }
                 ]
+              },
+              {
+                "text": "7 answers are live.",
+                "links": []
               },
               {
                 "text": "Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.",
