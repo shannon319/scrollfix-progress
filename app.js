@@ -319,14 +319,14 @@ function flightHtml(lines) {
 
 function renderCreators() {
   const group = channelIn("Week of Dec 7 to 13", "Creators");
-  return `<p class="note">10 creator emails are drafted in Shannon's Gmail and none have been sent. Waiting on Shannon. No email addresses are listed here.</p>`
+  return `<p class="note">14 unsent ScrollFix drafts are in Shannon's Gmail Drafts (10 creator outreach emails and 4 editorial and directory pitches: 9to5Mac, 148Apps, Indie Dev Monday, No Distractions). Waiting on Shannon. No email addresses are listed here.</p>`
     + (group ? channelsHtml([group]) : "")
     + flightHtml(inFlight(/creator|pitch email/i));
 }
 
 function renderQuora() {
   const group = channelIn("Week of Dec 7 to 13", "Quora");
-  return `<p class="note">In flight: new answers every 3 days. Not blocked.</p>`
+  return `<p class="note">7 live answers, including 2 posted Dec 18. New answers continue every 3 days.</p>`
     + (group ? channelsHtml([group]) : "")
     + flightHtml(inFlight(/quora/i));
 }

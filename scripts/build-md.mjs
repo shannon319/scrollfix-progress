@@ -366,11 +366,11 @@ if (views) {
     for (const line of views.not_tracked) lines.push(`- ${line}`);
   }
   lines.push("", "### Creators", "");
-  lines.push("10 creator emails are drafted in Shannon's Gmail and none have been sent. Waiting on Shannon. No email addresses are listed.", "");
+  lines.push("14 unsent ScrollFix drafts are in Shannon's Gmail Drafts (10 creator outreach emails and 4 editorial and directory pitches: 9to5Mac, 148Apps, Indie Dev Monday, No Distractions). Waiting on Shannon. No email addresses are listed.", "");
   const creators = weekChannel("Week of Dec 7 to 13", "Creators");
   if (creators) for (const item of creators.items || []) lines.push(...viewItemLines(item));
   lines.push("", "### Quora", "");
-  lines.push("In flight: new answers every 3 days. Not blocked.", "");
+  lines.push("7 live answers, including 2 posted Dec 18. New answers continue every 3 days.", "");
   const quora = weekChannel("Week of Dec 7 to 13", "Quora");
   if (quora) for (const item of quora.items || []) lines.push(...viewItemLines(item));
   lines.push("", "### Reddit", "");

@@ -21,20 +21,26 @@ Last updated: 2026-12-18
   - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
   - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
 - New: [New guide: How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work)
+- New: Quora: 2 new co-founder answers posted Dec 18 (catch-up for the paused Dec 16 run) on a high-traffic Instagram Explore question (about 195k views) and a YouTube Shorts permanently question (about 370k views). 7 answers total live, all verified up on Dec 18 with 0 comments and 0 moderation notices.
+  - [How do you delete the Explore feature on Instagram?](https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32)
+  - [How do I remove shorts from YouTube permanently?](https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32)
+- New: Directories: SaaSHub approved and live Dec 16, verified (Officially verified details), full listing filled in. Get Indie Apps tagline updated Dec 16. Dec 18 check confirmed no other changes.
+  - [SaaSHub](https://www.saashub.com/scrollfix)
+  - [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels)
 - Weekly competitor and Reddit sweep
 - Search and AI visibility check: ScrollFix shows on Google page 1 for 1 of 10 target questions and isn't cited in any AI answer yet
-- Indexing requests for 2 new guides
+- Indexing: Dec 16 requests for the friends-only and opening-to-Reels guides, and Dec 18 requests for the two catch-up guides. Today's Search Console check shows 4 of this week's 5 guides as Submitted and indexed. How to see only friends' posts on Instagram is still URL is unknown to Google and is queued for a recheck.
 - Title, description, CTA and QR updates on guides
 - 6 new article ideas queued from real Reddit questions
-- New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line "Free for 7 days, then $1.99 per month or $19.99 per year." in the hero and bottom call to action.
+- New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line "Free for 7 days, then $1.99 per month or $19.99 per year." in the hero and bottom call to action. Also on Dec 14: homepage FAQ refresh, plus setup, demo, and pricing clarifications (PRs 17 and 19 to 23).
   - [https://www.scrollfixapp.com/](https://www.scrollfixapp.com/)
   - [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24)
 - ScrollFix [LinkedIn company page](https://www.linkedin.com/company/scrollfix/) set up and branded: tagline, About, specialties, Visit website button, and a new banner with the app on a phone.
-- New App Store screenshots designed (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Ready to upload once someone has App Store Connect access.
+- New App Store screenshots (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Shannon uploaded all 6 to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet, so they go live with Shayaan's next build. Public listing is still v1.2.4.
 
 ## Up next week
 
-- New Quora answers every 3 days, starting Dec 13.
+- New Quora answers continuing every 3 days.
 - Publish 5 new website guides, one each weekday
 - Submit all ScrollFix site pages to Google Search Console.
 - Finish the App Store optimization plan.
@@ -45,11 +51,12 @@ Last updated: 2026-12-18
 - Send creator and pitch emails (Shannon).
 - Retry App Comrade (their submit form is broken).
 - Plan a Product Hunt launch.
-- Write the top queued guides (Reels sent by friends, Reels to Shorts switching)
+- Write the top queued guide (Reels sent by friends).
 - Recheck indexing for the 2 new guides
 - Closer look at FeedOff
 - LinkedIn company posts, 2 a week, starting the week of Dec 21 (drafts first).
-- Workshop Shannon's App Store testing ideas into a test plan (Friday Dec 18).
+- App Store test plan workshop drafted Dec 14, waiting on Shannon's review.
+- Recheck indexing for the friends-only guide (How to see only friends' posts on Instagram).
 
 ## Human tasks
 
@@ -61,18 +68,17 @@ Add items here when they open. Remove an item only once it is resolved.
 
 - **Shayaan:** Free trial length: the App Store description says Monthly has a 1-week free trial and Yearly has a 2-week free trial, and the info section shows no trial length. Confirm in App Store Connect before we update the listing copy.
 - **Shayaan:** 60+ hours claim: the App Store description says "Take back 60+ hours a week", but screenshot 6 and the homepage say "60+ hours a month". Shannon thinks month is right. Confirm and fix the description.
-- **Shayaan:** App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.
+- **Shayaan:** App Store Connect access (Marketing role) for Ryan: Shannon has access. She still needs Apple ID sign-in and 2FA in our browser so Ryan can pull the pt campaign provider ID from App Analytics.
 - **Shayaan:** Set up a scrollfixapp.com email address for Shannon. The domain already uses Cloudflare Email Routing, so a forwarding address works, or a full mailbox if he prefers.
-- **Shayaan:** Upload the 6 new App Store screenshots in App Store Connect (Shannon has the files), or give Shannon or Ryan access to do it.
 - **Shayaan:** Add Shannon to the Vercel team (shayaan-jagtaps-projects) so her website merges deploy on their own.
 
 ### Shannon
 
 - **Shannon:** Pick an App Store title (A, B or C).
 - **Shannon:** Approve the App Store listing copy before and after.
-- **Shannon:** Send the 10 drafted creator emails.
+- **Shannon:** 14 unsent ScrollFix drafts are in Gmail Drafts: 10 creator outreach emails and 4 editorial and directory pitches (9to5Mac, 148Apps, Indie Dev Monday, No Distractions).
 - **Shannon:** OK to add links to the "how to block Instagram on iPhone" guide from the homepage and two related guides?
-- **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.
+- **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 1 new trial started Dec 17 out of 8 new customers in the last 7 days.
 - **Shannon:** Confirm "Undo" in your notes means UNDOOMED.
 
 ## Log
@@ -80,6 +86,33 @@ Add items here when they open. Remove an item only once it is resolved.
 Activity log and everything recorded so far, newest first.
 
 Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.
+
+### 2026-12-18: Catch-up guides, Quora answers, and routines
+
+Workstream: Website guides (`website-guides`)
+
+2 catch-up guides published and indexed. 2 Quora answers posted (7 live total). Routines resumed.
+
+- [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling)
+- [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts)
+- [How do you delete the Explore feature on Instagram?](https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32)
+- [How do I remove shorts from YouTube permanently?](https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32)
+
+### 2026-12-16: SaaSHub live, Get Indie Apps tagline, opening-to-Reels guide
+
+Workstream: Directory listings (`directory-listings`)
+
+SaaSHub approved and live Dec 16, verified (Officially verified details), full listing filled in. Get Indie Apps tagline updated Dec 16. Opening-to-Reels guide published.
+
+- [SaaSHub](https://www.saashub.com/scrollfix)
+- [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels)
+- [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
+
+### 2026-12-15: App Store screenshots uploaded to v1.2.5
+
+Workstream: App Store (`app-store`)
+
+Shannon uploaded all 6 new screenshots to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet. They go live with Shayaan's next build. Public listing is still v1.2.4.
 
 ### 2026-12-15: New guide: How to see only friends' posts on Instagram
 
@@ -234,8 +267,8 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Performance
 
-- Search (Dec 7 to 13): 72 impressions, 2 clicks, up from 65 and 1. First click on a guide from a non-brand search.
-- Revenue: 5 paying subscribers, MRR $9.30, flat. No new trials since Nov 25.
+- Search Console (scrollfixapp.com), as of Dec 18: 323 impressions and 4 clicks over the last 28 days (Nov 21 to Dec 18, finalized through Dec 16). Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16).
+- RevenueCat, as of Dec 18: 4 active paying subscriptions, 1 active trial, $7.31 MRR. 1 new trial started Dec 17. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.
 
 #### Competitor analysis
 
@@ -246,16 +279,22 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Done this week
 
+- New: Quora: 2 new co-founder answers posted Dec 18 (catch-up for the paused Dec 16 run) on a high-traffic Instagram Explore question (about 195k views) and a YouTube Shorts permanently question (about 370k views). 7 answers total live, all verified up on Dec 18 with 0 comments and 0 moderation notices.
+  - [How do you delete the Explore feature on Instagram?](https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32)
+  - [How do I remove shorts from YouTube permanently?](https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32)
+- New: Directories: SaaSHub approved and live Dec 16, verified (Officially verified details), full listing filled in. Get Indie Apps tagline updated Dec 16. Dec 18 check confirmed no other changes.
+  - [SaaSHub](https://www.saashub.com/scrollfix)
+  - [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels)
 - Weekly competitor and Reddit sweep
 - Search and AI visibility check: ScrollFix shows on Google page 1 for 1 of 10 target questions and isn't cited in any AI answer yet
-- Indexing requests for 2 new guides
+- Indexing: Dec 16 requests for the friends-only and opening-to-Reels guides, and Dec 18 requests for the two catch-up guides. Today's Search Console check shows 4 of this week's 5 guides as Submitted and indexed. How to see only friends' posts on Instagram is still URL is unknown to Google and is queued for a recheck.
 - Title, description, CTA and QR updates on guides
 - 6 new article ideas queued from real Reddit questions
-- New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line "Free for 7 days, then $1.99 per month or $19.99 per year." in the hero and bottom call to action.
+- New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line "Free for 7 days, then $1.99 per month or $19.99 per year." in the hero and bottom call to action. Also on Dec 14: homepage FAQ refresh, plus setup, demo, and pricing clarifications (PRs 17 and 19 to 23).
   - [https://www.scrollfixapp.com/](https://www.scrollfixapp.com/)
   - [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24)
 - ScrollFix [LinkedIn company page](https://www.linkedin.com/company/scrollfix/) set up and branded: tagline, About, specialties, Visit website button, and a new banner with the app on a phone.
-- New App Store screenshots designed (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Ready to upload once someone has App Store Connect access.
+- New App Store screenshots (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Shannon uploaded all 6 to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet, so they go live with Shayaan's next build. Public listing is still v1.2.4.
 
 ### Week of Dec 7 to 13
 
@@ -280,7 +319,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 - New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
 - New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
-- 7 answers are live.
+- 7 answers are live, including 2 posted Dec 18. All 7 were verified up on Dec 18 with 0 comments and 0 moderation notices. 60 profile content views this month.
 - Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.
 
 #### Articles
@@ -357,7 +396,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Directory listings
 
-- [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live Dec 12
+- [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live Dec 12, tagline updated Dec 16
 - Indie Apps: live Dec 12
 - Plinth: accepted Dec 12; website fix requested Dec 13, no reply; public collection links to App Store only
 - Hand Daily: in review
@@ -365,7 +404,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 - Swipe: submitted Dec 13, shortlist
 - App Comrade: not submitted, form broken
 - AlternativeTo: submitted Dec 13, free queue, page 404
-- [SaaSHub](https://www.saashub.com/scrollfix): live Dec 16
+- [SaaSHub](https://www.saashub.com/scrollfix): live Dec 16, verified (Officially verified details), full listing filled in
 
 #### Pitches
 
@@ -381,43 +420,45 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 ### What's happening
 
-- Search for Dec 7 to 13 was 72 impressions and 2 clicks, up from 65 and 1. That included the first click on a guide from a non-brand search.
-- The week of Dec 14 records 5 paying subscribers and $9.30 MRR, flat, with no new trials since Nov 25.
-- Quora answers are on a 3-day rhythm. As of Dec 13, the Shorts question had about 13k views and the Reels question about 4.3k.
-- Ten creator emails are drafted in Shannon's Gmail and none have been sent.
+- RevenueCat on Dec 18: 4 active paying subscriptions, 1 active trial (1 new trial started Dec 17), $7.31 MRR. Last 28 days: $3.98 revenue, 30 new customers, 37 active users. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.
+- Google Search Console for scrollfixapp.com: 323 impressions and 4 clicks over the last 28 days (Nov 21 to Dec 18, finalized through Dec 16). Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16). Partial data shows 70 impressions and 1 click on Dec 17 and 21 impressions so far on Dec 18. The daily limit guide picked up 34 impressions at average position 8.7.
+- The sitemap has 19 guides, up from 14.
+- Quora: 7 live answers, including 2 posted Dec 18. 60 profile content views this month. New answers continue every 3 days.
+- 14 unsent ScrollFix drafts are in Shannon's Gmail Drafts: 10 creator outreach emails and 4 editorial and directory pitches (9to5Mac, 148Apps, Indie Dev Monday, No Distractions).
 - Reddit posting is blocked until Shannon turns on routing the browser through her computer.
-- On the morning of Dec 14, ScrollFix was on Google page 1 for 1 of 10 target questions, and no checked AI answer cited it. Fourteen guides were on the sitemap then. The daily limit guide was published later that day.
-- App Store downloads are not tracked yet.
+- Shannon uploaded all 6 new App Store screenshots to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet. They go live with Shayaan's next build. The public listing is still v1.2.4.
+- SaaSHub was approved and went live Dec 16, verified (Officially verified details), with the full listing filled in. The Get Indie Apps tagline was updated Dec 16. A Dec 18 check found no other directory changes.
+- App Store downloads are not tracked yet. Shannon has App Store Connect access and still needs Apple ID sign-in and 2FA in our browser so Ryan can pull the pt campaign provider ID from App Analytics.
 
 ### Performance
 
-- **Search impressions and clicks:** 72 impressions, 2 clicks
-  Up from 65 impressions and 1 click. First click on a guide from a non-brand search.
-  As of Dec 7 to 13, 2026. Source: Progress record, Search
-- **Paying subscribers:** 5 paying subscribers, MRR $9.30, flat
-  No new trials since Nov 25.
-  As of Week of Dec 14, 2026. Source: Progress record, Revenue
+- **Search impressions and clicks:** 323 impressions and 4 clicks over the last 28 days
+  Nov 21 to Dec 18, finalized through Dec 16. Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16). Partial data: 70 impressions and 1 click on Dec 17, and 21 impressions so far on Dec 18. The daily limit guide picked up 34 impressions at average position 8.7.
+  As of Dec 18, 2026. Source: Google Search Console (scrollfixapp.com)
+- **Paying subscribers:** 4 active paying subscriptions, 1 active trial, $7.31 MRR
+  1 new trial started Dec 17. Last 28 days: $3.98 revenue, 30 new customers, 37 active users. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.
+  As of Dec 18, 2026. Source: RevenueCat
 - **App Store listing:** ScrollFix: Hide Shorts & Reels, v1.2.4, 8 US ratings, 5.0, free
-  v1.2.4 was released Dec 12, 2026 (9:47 AM CT). The app first launched in Oct 2026. No change in this version since the Dec 12 snapshot.
-  As of Dec 14, 2026. Source: iTunes lookup
-- **Guides on the sitemap:** 14 guides
-  The daily limit guide was published later the same day, after this check.
-  As of Dec 14, 2026, about 6:57 to 7:07 AM CT. Source: https://www.scrollfixapp.com/sitemap.xml and https://www.scrollfixapp.com/guides
+  Public listing is still v1.2.4. v1.2.4 was released Dec 12, 2026 (9:47 AM CT). The app first launched in Oct 2026. Screenshots for version 1.2.5 were uploaded Dec 15 and are not submitted for review. Ratings shown here are from the Dec 14 iTunes lookup.
+  As of Dec 18, 2026. Source: iTunes lookup
+- **Guides on the sitemap:** 19 guides
+  Up from 14.
+  As of Dec 18, 2026. Source: https://www.scrollfixapp.com/sitemap.xml
 - **App Store campaign links:** 54 tagged links mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit)
   Downloads won't count until we have the App Store Connect provider ID.
   As of Dec 13, 2026. Source: Progress record
-- **Quora views:** About 13k views on the Shorts question and about 4.3k on the Reels question
-  As of Dec 13, 2026. Source: Progress record, Quora
+- **Quora:** 7 live answers, 60 profile content views this month
+  2 of the 7 were posted Dec 18. All 7 were verified up on Dec 18 with 0 comments and 0 moderation notices.
+  As of Dec 18, 2026. Source: Quora
 
 #### Not tracked yet
 
 - App Store downloads. 54 campaign links are mapped, and downloads won't count until we have the App Store Connect provider ID.
-- A trial count newer than Nov 25. The Dec 14 note only says no new trials since Nov 25.
 - Claude citations. Claude was not reachable on the Dec 14 check.
 
 ### Creators
 
-10 creator emails are drafted in Shannon's Gmail and none have been sent. Waiting on Shannon. No email addresses are listed.
+14 unsent ScrollFix drafts are in Shannon's Gmail Drafts (10 creator outreach emails and 4 editorial and directory pitches: 9to5Mac, 148Apps, Indie Dev Monday, No Distractions). Waiting on Shannon. No email addresses are listed.
 
 - Digital wellness creators picked for a free-year offer. 10 emails are drafted in Shannon's Gmail and none have been sent yet.
 - Nik Sol, Tier A, drafted
@@ -436,7 +477,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 ### Quora
 
-In flight: new answers every 3 days. Not blocked.
+7 live answers, including 2 posted Dec 18. New answers continue every 3 days.
 
 - New: [How do you delete the Explore feature on Instagram?](https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32) Posted Dec 18, 2026.
 - New: [How do I remove shorts from YouTube permanently?](https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32) Posted Dec 18, 2026.
@@ -445,7 +486,7 @@ In flight: new answers every 3 days. Not blocked.
 - New: [Staying in touch after deleting Instagram](https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32)
 - New: [How do I turn off YouTube shorts?](https://www.quora.com/How-do-I-turn-off-YouTube-shorts/answer/Shannon-Kearns-32)
 - New: [How do I get an Instagram version without suggested reels?](https://www.quora.com/How-do-I-get-an-Instagram-version-without-suggested-reels/answer/Shannon-Kearns-32)
-- 7 answers are live.
+- 7 answers are live, including 2 posted Dec 18. All 7 were verified up on Dec 18 with 0 comments and 0 moderation notices. 60 profile content views this month.
 - Posted Dec 13 on Shannon's Co-founder at ScrollFix credential. About 13k views on the Shorts question and about 4.3k on the Reels question. A routine adds new answers every 3 days.
 
 ### Reddit

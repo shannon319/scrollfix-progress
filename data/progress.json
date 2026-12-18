@@ -290,7 +290,7 @@
       "id": "quora",
       "name": "Quora",
       "status": "in progress",
-      "summary": "Three cofounder answers posted Dec 12, with disclosure. Wording revisions are queued. New answers about every 3 days.",
+      "summary": "7 answers are live. Wording revisions were done Dec 12. 2 new co-founder answers were posted Dec 18. New answers continue every 3 days.",
       "bullets": [
         {
           "text": "How to turn off Instagram Reels",
@@ -305,10 +305,10 @@
           "url": "https://www.quora.com/I-deleted-Instagram-but-I-am-really-addicted-to-it-How-do-I-stop-that/answer/Shannon-Kearns-32"
         },
         {
-          "text": "Queued wording: open with platforms profiting from short-form, and mention that ads and other distractions are filtered too"
+          "text": "Wording revisions done Dec 12"
         },
         {
-          "text": "New answers about every 3 days"
+          "text": "7 answers live. New answers continue every 3 days"
         }
       ],
       "links": []
@@ -336,12 +336,20 @@
     },
     {
       "id": "directory-listings",
-      "name": "Free directory listings",
-      "status": "on hold",
-      "summary": "Paused to focus on Quora and articles.",
+      "name": "Directory listings",
+      "status": "in progress",
+      "summary": "Active. SaaSHub is live and verified as of Dec 16. Get Indie Apps tagline was updated Dec 16. A Dec 18 check found no other changes.",
       "bullets": [
         {
-          "text": "Paused to focus on Quora and articles."
+          "text": "SaaSHub live and verified Dec 16",
+          "url": "https://www.saashub.com/scrollfix"
+        },
+        {
+          "text": "Get Indie Apps tagline updated Dec 16",
+          "url": "https://getindieapps.com/app/scrollfix-hide-shorts-and-reels"
+        },
+        {
+          "text": "Dec 18 check: no other changes"
         }
       ],
       "links": []
@@ -386,17 +394,15 @@
     {
       "id": "website-design",
       "name": "Website design",
-      "status": "needs a decision",
-      "summary": "Homepage redesign is done in Figma. Headline pick is still open.",
+      "status": "done",
+      "summary": "New homepage has been live since Dec 13 at https://www.scrollfixapp.com/. Dec 14 added an FAQ refresh plus setup, demo, and pricing clarifications.",
       "bullets": [
         {
-          "text": "Homepage redesign done in Figma"
+          "text": "New homepage live since Dec 13",
+          "url": "https://www.scrollfixapp.com/"
         },
         {
-          "text": "Headline options were previewed"
-        },
-        {
-          "text": "A pick is still open"
+          "text": "Dec 14 FAQ refresh and setup, demo, and pricing clarifications (PRs 17 and 19 to 23)"
         }
       ],
       "links": []
@@ -572,19 +578,73 @@
       "id": "app-store",
       "name": "App Store",
       "status": "in progress",
-      "summary": "6 new screenshots are designed. Upload is blocked on App Store Connect access.",
+      "summary": "Shannon uploaded all 6 new screenshots to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet. They go live with Shayaan's next build. Public listing is still v1.2.4.",
       "bullets": [
         {
-          "text": "6 new screenshots designed"
+          "text": "6 screenshots uploaded to v1.2.5 on Dec 15"
         },
         {
-          "text": "Upload blocked on App Store Connect access"
+          "text": "Not submitted for review"
+        },
+        {
+          "text": "Public listing is still v1.2.4"
         }
       ],
       "links": []
     }
   ],
   "log": [
+    {
+      "date": "2026-12-18",
+      "title": "Catch-up guides, Quora answers, and routines",
+      "summary": "2 catch-up guides published and indexed. 2 Quora answers posted (7 live total). Routines resumed.",
+      "workstream": "website-guides",
+      "links": [
+        {
+          "label": "How to stop Instagram Reels from auto scrolling",
+          "url": "https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling"
+        },
+        {
+          "label": "Will blocking Instagram Reels just push me to YouTube Shorts?",
+          "url": "https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts"
+        },
+        {
+          "label": "How do you delete the Explore feature on Instagram?",
+          "url": "https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32"
+        },
+        {
+          "label": "How do I remove shorts from YouTube permanently?",
+          "url": "https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "SaaSHub live, Get Indie Apps tagline, opening-to-Reels guide",
+      "summary": "SaaSHub approved and live Dec 16, verified (Officially verified details), full listing filled in. Get Indie Apps tagline updated Dec 16. Opening-to-Reels guide published.",
+      "workstream": "directory-listings",
+      "links": [
+        {
+          "label": "SaaSHub",
+          "url": "https://www.saashub.com/scrollfix"
+        },
+        {
+          "label": "Get Indie Apps",
+          "url": "https://getindieapps.com/app/scrollfix-hide-shorts-and-reels"
+        },
+        {
+          "label": "How to stop Instagram opening to Reels",
+          "url": "https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "App Store screenshots uploaded to v1.2.5",
+      "summary": "Shannon uploaded all 6 new screenshots to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet. They go live with Shayaan's next build. Public listing is still v1.2.4.",
+      "workstream": "app-store",
+      "links": []
+    },
     {
       "date": "2026-12-15",
       "title": "New guide: How to see only friends' posts on Instagram",
@@ -785,7 +845,7 @@
   ],
   "weeks": [
     {
-      "label": "Week of Dec 7 to 13 (this week)",
+      "label": "Week of Dec 7 to 13 (past)",
       "start": "2026-12-07",
       "items": [
         {
@@ -885,7 +945,7 @@
       ]
     },
     {
-      "label": "Week of Dec 14 to 20 (planned)",
+      "label": "Week of Dec 14 to 20 (this week)",
       "start": "2026-12-14",
       "items": [
         {
@@ -957,7 +1017,7 @@
           },
           {
             "owner": "Shayaan",
-            "text": "App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.",
+            "text": "App Store Connect access (Marketing role) for Ryan: Shannon has access. She still needs Apple ID sign-in and 2FA in our browser so Ryan can pull the pt campaign provider ID from App Analytics.",
             "links": []
           },
           {
@@ -967,7 +1027,7 @@
           },
           {
             "owner": "Shannon",
-            "text": "Send the 10 drafted creator emails.",
+            "text": "14 unsent ScrollFix drafts are in Gmail Drafts: 10 creator outreach emails and 4 editorial and directory pitches (9to5Mac, 148Apps, Indie Dev Monday, No Distractions).",
             "links": []
           },
           {
@@ -982,17 +1042,12 @@
           },
           {
             "owner": "Shannon",
-            "text": "Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.",
+            "text": "Ask Shayaan to test the in-app paywall on a real iPhone: 1 new trial started Dec 17 out of 8 new customers in the last 7 days.",
             "links": []
           },
           {
             "owner": "Shannon",
             "text": "Confirm \"Undo\" in your notes means UNDOOMED.",
-            "links": []
-          },
-          {
-            "owner": "Shayaan",
-            "text": "Upload the 6 new App Store screenshots in App Store Connect (Shannon has the files), or give Shannon or Ryan access to do it.",
             "links": []
           },
           {
@@ -1144,11 +1199,11 @@
         "channel": "Performance",
         "items": [
           {
-            "text": "Search (Dec 7 to 13): 72 impressions, 2 clicks, up from 65 and 1. First click on a guide from a non-brand search.",
+            "text": "Search Console (scrollfixapp.com), as of Dec 18: 323 impressions and 4 clicks over the last 28 days (Nov 21 to Dec 18, finalized through Dec 16). Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16).",
             "links": []
           },
           {
-            "text": "Revenue: 5 paying subscribers, MRR $9.30, flat. No new trials since Nov 25.",
+            "text": "RevenueCat, as of Dec 18: 4 active paying subscriptions, 1 active trial, $7.31 MRR. 1 new trial started Dec 17. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.",
             "links": []
           }
         ]
@@ -1179,6 +1234,34 @@
         "channel": "Done this week",
         "items": [
           {
+            "text": "Quora: 2 new co-founder answers posted Dec 18 (catch-up for the paused Dec 16 run) on a high-traffic Instagram Explore question (about 195k views) and a YouTube Shorts permanently question (about 370k views). 7 answers total live, all verified up on Dec 18 with 0 comments and 0 moderation notices.",
+            "tag": "new",
+            "links": [
+              {
+                "label": "How do you delete the Explore feature on Instagram?",
+                "url": "https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32"
+              },
+              {
+                "label": "How do I remove shorts from YouTube permanently?",
+                "url": "https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32"
+              }
+            ]
+          },
+          {
+            "text": "Directories: SaaSHub approved and live Dec 16, verified (Officially verified details), full listing filled in. Get Indie Apps tagline updated Dec 16. Dec 18 check confirmed no other changes.",
+            "tag": "new",
+            "links": [
+              {
+                "label": "SaaSHub",
+                "url": "https://www.saashub.com/scrollfix"
+              },
+              {
+                "label": "Get Indie Apps",
+                "url": "https://getindieapps.com/app/scrollfix-hide-shorts-and-reels"
+              }
+            ]
+          },
+          {
             "text": "Weekly competitor and Reddit sweep",
             "links": []
           },
@@ -1187,7 +1270,7 @@
             "links": []
           },
           {
-            "text": "Indexing requests for 2 new guides",
+            "text": "Indexing: Dec 16 requests for the friends-only and opening-to-Reels guides, and Dec 18 requests for the two catch-up guides. Today's Search Console check shows 4 of this week's 5 guides as Submitted and indexed. How to see only friends' posts on Instagram is still URL is unknown to Google and is queued for a recheck.",
             "links": []
           },
           {
@@ -1199,7 +1282,7 @@
             "links": []
           },
           {
-            "text": "New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line \"Free for 7 days, then $1.99 per month or $19.99 per year.\" in the hero and bottom call to action.",
+            "text": "New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line \"Free for 7 days, then $1.99 per month or $19.99 per year.\" in the hero and bottom call to action. Also on Dec 14: homepage FAQ refresh, plus setup, demo, and pricing clarifications (PRs 17 and 19 to 23).",
             "links": [
               {
                 "label": "https://www.scrollfixapp.com/",
@@ -1221,14 +1304,14 @@
             ]
           },
           {
-            "text": "New App Store screenshots designed (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Ready to upload once someone has App Store Connect access.",
+            "text": "New App Store screenshots (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Shannon uploaded all 6 to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet, so they go live with Shayaan's next build. Public listing is still v1.2.4.",
             "links": []
           }
         ]
       }
     ],
     "next_week": [
-      "New Quora answers every 3 days, starting Dec 13.",
+      "New Quora answers continuing every 3 days.",
       "Publish 5 new website guides, one each weekday",
       "Submit all ScrollFix site pages to Google Search Console.",
       "Finish the App Store optimization plan.",
@@ -1239,11 +1322,12 @@
       "Send creator and pitch emails (Shannon).",
       "Retry App Comrade (their submit form is broken).",
       "Plan a Product Hunt launch.",
-      "Write the top queued guides (Reels sent by friends, Reels to Shorts switching)",
+      "Write the top queued guide (Reels sent by friends).",
       "Recheck indexing for the 2 new guides",
       "Closer look at FeedOff",
       "LinkedIn company posts, 2 a week, starting the week of Dec 21 (drafts first).",
-      "Workshop Shannon's App Store testing ideas into a test plan (Friday Dec 18)."
+      "App Store test plan workshop drafted Dec 14, waiting on Shannon's review.",
+      "Recheck indexing for the friends-only guide (How to see only friends' posts on Instagram)."
     ],
     "all_done": [
       {
@@ -1391,11 +1475,11 @@
             "channel": "Performance",
             "items": [
               {
-                "text": "Search (Dec 7 to 13): 72 impressions, 2 clicks, up from 65 and 1. First click on a guide from a non-brand search.",
+                "text": "Search Console (scrollfixapp.com), as of Dec 18: 323 impressions and 4 clicks over the last 28 days (Nov 21 to Dec 18, finalized through Dec 16). Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16).",
                 "links": []
               },
               {
-                "text": "Revenue: 5 paying subscribers, MRR $9.30, flat. No new trials since Nov 25.",
+                "text": "RevenueCat, as of Dec 18: 4 active paying subscriptions, 1 active trial, $7.31 MRR. 1 new trial started Dec 17. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.",
                 "links": []
               }
             ]
@@ -1426,6 +1510,34 @@
             "channel": "Done this week",
             "items": [
               {
+                "text": "Quora: 2 new co-founder answers posted Dec 18 (catch-up for the paused Dec 16 run) on a high-traffic Instagram Explore question (about 195k views) and a YouTube Shorts permanently question (about 370k views). 7 answers total live, all verified up on Dec 18 with 0 comments and 0 moderation notices.",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How do you delete the Explore feature on Instagram?",
+                    "url": "https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32"
+                  },
+                  {
+                    "label": "How do I remove shorts from YouTube permanently?",
+                    "url": "https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32"
+                  }
+                ]
+              },
+              {
+                "text": "Directories: SaaSHub approved and live Dec 16, verified (Officially verified details), full listing filled in. Get Indie Apps tagline updated Dec 16. Dec 18 check confirmed no other changes.",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "SaaSHub",
+                    "url": "https://www.saashub.com/scrollfix"
+                  },
+                  {
+                    "label": "Get Indie Apps",
+                    "url": "https://getindieapps.com/app/scrollfix-hide-shorts-and-reels"
+                  }
+                ]
+              },
+              {
                 "text": "Weekly competitor and Reddit sweep",
                 "links": []
               },
@@ -1434,7 +1546,7 @@
                 "links": []
               },
               {
-                "text": "Indexing requests for 2 new guides",
+                "text": "Indexing: Dec 16 requests for the friends-only and opening-to-Reels guides, and Dec 18 requests for the two catch-up guides. Today's Search Console check shows 4 of this week's 5 guides as Submitted and indexed. How to see only friends' posts on Instagram is still URL is unknown to Google and is queued for a recheck.",
                 "links": []
               },
               {
@@ -1446,7 +1558,7 @@
                 "links": []
               },
               {
-                "text": "New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line \"Free for 7 days, then $1.99 per month or $19.99 per year.\" in the hero and bottom call to action.",
+                "text": "New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line \"Free for 7 days, then $1.99 per month or $19.99 per year.\" in the hero and bottom call to action. Also on Dec 14: homepage FAQ refresh, plus setup, demo, and pricing clarifications (PRs 17 and 19 to 23).",
                 "links": [
                   {
                     "label": "https://www.scrollfixapp.com/",
@@ -1468,7 +1580,7 @@
                 ]
               },
               {
-                "text": "New App Store screenshots designed (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Ready to upload once someone has App Store Connect access.",
+                "text": "New App Store screenshots (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Shannon uploaded all 6 to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet, so they go live with Shayaan's next build. Public listing is still v1.2.4.",
                 "links": []
               }
             ]
@@ -1477,7 +1589,7 @@
             "channel": "Next week",
             "items": [
               {
-                "text": "Write the top queued guides (Reels sent by friends, Reels to Shorts switching)",
+                "text": "Write the top queued guide (Reels sent by friends).",
                 "links": []
               },
               {
@@ -1511,7 +1623,7 @@
               },
               {
                 "owner": "Shayaan",
-                "text": "App Store Connect access (Marketing role) for Ryan, for App Store search data and listing edits.",
+                "text": "App Store Connect access (Marketing role) for Ryan: Shannon has access. She still needs Apple ID sign-in and 2FA in our browser so Ryan can pull the pt campaign provider ID from App Analytics.",
                 "links": []
               },
               {
@@ -1521,7 +1633,7 @@
               },
               {
                 "owner": "Shannon",
-                "text": "Send the 10 drafted creator emails.",
+                "text": "14 unsent ScrollFix drafts are in Gmail Drafts: 10 creator outreach emails and 4 editorial and directory pitches (9to5Mac, 148Apps, Indie Dev Monday, No Distractions).",
                 "links": []
               },
               {
@@ -1536,17 +1648,12 @@
               },
               {
                 "owner": "Shannon",
-                "text": "Ask Shayaan to test the in-app paywall on a real iPhone: 18 new customers in two weeks, 0 trials started.",
+                "text": "Ask Shayaan to test the in-app paywall on a real iPhone: 1 new trial started Dec 17 out of 8 new customers in the last 7 days.",
                 "links": []
               },
               {
                 "owner": "Shannon",
                 "text": "Confirm \"Undo\" in your notes means UNDOOMED.",
-                "links": []
-              },
-              {
-                "owner": "Shayaan",
-                "text": "Upload the 6 new App Store screenshots in App Store Connect (Shannon has the files), or give Shannon or Ryan access to do it.",
                 "links": []
               },
               {
@@ -1699,7 +1806,7 @@
                 ]
               },
               {
-                "text": "7 answers are live.",
+                "text": "7 answers are live, including 2 posted Dec 18. All 7 were verified up on Dec 18 with 0 comments and 0 moderation notices. 60 profile content views this month.",
                 "links": []
               },
               {
@@ -2053,7 +2160,7 @@
             "channel": "Directory listings",
             "items": [
               {
-                "text": "Get Indie Apps: live Dec 12",
+                "text": "Get Indie Apps: live Dec 12, tagline updated Dec 16",
                 "links": [
                   {
                     "label": "Get Indie Apps",
@@ -2090,7 +2197,7 @@
                 "links": []
               },
               {
-                "text": "SaaSHub: live Dec 16",
+                "text": "SaaSHub: live Dec 16, verified (Officially verified details), full listing filled in",
                 "links": [
                   {
                     "label": "SaaSHub",
@@ -2131,31 +2238,31 @@
     "overview": [
       {
         "label": "Search impressions and clicks",
-        "value": "72 impressions, 2 clicks",
-        "detail": "Up from 65 impressions and 1 click. First click on a guide from a non-brand search.",
-        "as_of": "Dec 7 to 13, 2026",
-        "source": "Progress record, Search"
+        "value": "323 impressions and 4 clicks over the last 28 days",
+        "detail": "Nov 21 to Dec 18, finalized through Dec 16. Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16). Partial data: 70 impressions and 1 click on Dec 17, and 21 impressions so far on Dec 18. The daily limit guide picked up 34 impressions at average position 8.7.",
+        "as_of": "Dec 18, 2026",
+        "source": "Google Search Console (scrollfixapp.com)"
       },
       {
         "label": "Paying subscribers",
-        "value": "5 paying subscribers, MRR $9.30, flat",
-        "detail": "No new trials since Nov 25.",
-        "as_of": "Week of Dec 14, 2026",
-        "source": "Progress record, Revenue"
+        "value": "4 active paying subscriptions, 1 active trial, $7.31 MRR",
+        "detail": "1 new trial started Dec 17. Last 28 days: $3.98 revenue, 30 new customers, 37 active users. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.",
+        "as_of": "Dec 18, 2026",
+        "source": "RevenueCat"
       },
       {
         "label": "App Store listing",
         "value": "ScrollFix: Hide Shorts & Reels, v1.2.4, 8 US ratings, 5.0, free",
-        "detail": "v1.2.4 was released Dec 12, 2026 (9:47 AM CT). The app first launched in Oct 2026. No change in this version since the Dec 12 snapshot.",
-        "as_of": "Dec 14, 2026",
+        "detail": "Public listing is still v1.2.4. v1.2.4 was released Dec 12, 2026 (9:47 AM CT). The app first launched in Oct 2026. Screenshots for version 1.2.5 were uploaded Dec 15 and are not submitted for review. Ratings shown here are from the Dec 14 iTunes lookup.",
+        "as_of": "Dec 18, 2026",
         "source": "iTunes lookup"
       },
       {
         "label": "Guides on the sitemap",
-        "value": "14 guides",
-        "detail": "The daily limit guide was published later the same day, after this check.",
-        "as_of": "Dec 14, 2026, about 6:57 to 7:07 AM CT",
-        "source": "https://www.scrollfixapp.com/sitemap.xml and https://www.scrollfixapp.com/guides"
+        "value": "19 guides",
+        "detail": "Up from 14.",
+        "as_of": "Dec 18, 2026",
+        "source": "https://www.scrollfixapp.com/sitemap.xml"
       },
       {
         "label": "App Store campaign links",
@@ -2165,15 +2272,15 @@
         "source": "Progress record"
       },
       {
-        "label": "Quora views",
-        "value": "About 13k views on the Shorts question and about 4.3k on the Reels question",
-        "as_of": "Dec 13, 2026",
-        "source": "Progress record, Quora"
+        "label": "Quora",
+        "value": "7 live answers, 60 profile content views this month",
+        "detail": "2 of the 7 were posted Dec 18. All 7 were verified up on Dec 18 with 0 comments and 0 moderation notices.",
+        "as_of": "Dec 18, 2026",
+        "source": "Quora"
       }
     ],
     "not_tracked": [
       "App Store downloads. 54 campaign links are mapped, and downloads won't count until we have the App Store Connect provider ID.",
-      "A trial count newer than Nov 25. The Dec 14 note only says no new trials since Nov 25.",
       "Claude citations. Claude was not reachable on the Dec 14 check."
     ],
     "visibility": [
@@ -2188,13 +2295,15 @@
     ],
     "market_sentiment": "Checked Mon Dec 14, 2026, about 7:00 to 8:30 AM CT, from public pages. Reddit listings are a partial sample, strongest for Dec 12 to Dec 14. Quora was not reachable (429 and 403). Meta Ad Library was not reachable. TikTok Creative Center returned no data for a logged-out visit, so ads are inconclusive.\n\n### No setting turns Reels off\n- \"Honestly tried every setting in the all and cant find any way to fully disable Reels, is there anyway to do it?\" (Dec 13, [r/ProductivityApps](https://www.reddit.com/r/ProductivityApps/comments/1yjz9fa/))\n- \"On iPhone apps can't see inside Instagram like that, so the closest you get is a daily limit under Settings > Time management\" (reply, same thread)\n- \"whatever blocker you end up using, test it for a few days before paying. some are great at hiding distracting stuff until the next app update breaks everything\" (top reply, score 4, same thread)\n- \"Look for a blocker that kicks you out of the video feed even when you open a clip someone sent you. That's a pretty easy loophole to overlook\" (reply, same thread)\n\n### Keeping chats while dropping Reels\n- \"I didn't want to delete the apps completely, because my chats and some genuinely good content are in there.\" (Dec 12, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yj4u8r/). The poster turned out to be the Slowth developer.)\n- \"Friends send reels instead of just talking, so deleting the app never stuck for me.\" (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yju3ze/))\n- \"i'll open inst to check one thing and suddenly 40 minutes are gone.\" (same thread)\n\n### Reels in the feed you did not ask for\n- \"Sometimes I open Instagram to check what my friends posted, and end up scrolling through 20 random reels instead.\" (Dec 14, [r/Instagram](https://www.reddit.com/r/Instagram/comments/1ykjlnq/))\n- \"Exhausting to us, 💰 to them.\" (reply, same thread)\n\n### Blockers get beaten, then removed\n- \"I tried all the app blocking apps but I just did everything to get through the blocks. It irritated me so much that I removed the block apps and now I’m back at square one.\" (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yk1ei8/))\n- \"a full block makes you want to beat it. what might work better is only removing the endless part (reels, the home feed) and keeping the messages, so there's less to fight.\" (reply, same thread)\n\n### Screen-time apps that feel preachy\n- \"they all give the same round of motivational quotes, or \"touch grass\", im like ayo i'm in class I ain't touching nothin rn.\" (Dec 14, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1ykgl1k/))\n- \"I dont wanna turn my phone into a dumb phone, I like youtube it helps me on a daily basis.\" (same thread)\n\n### A blocker helped, then watching moved to Shorts\n- The Dec 12 post \"From losing 3 to 10 hrs doom scrolling to 34 mins.\" (141 upvotes, 26 comments) credits \"the free version of a short-form content blocker\" (app not named). ([r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yj2i1j/))\n- \"so....it moved to YT short instead\" (reply, same thread)\n\n### Saved Reels never used\n- \"Last 12 months: 93 saves, 92 of them reels.\" (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yjq2j3/))\n- \"I think the save button is the trick. You tap it, your brain goes \"ok, handled\" and moves on.\" (same thread)\n\n### Dismissable blockers\n- \"it just stops you from clicking on it and theres a very visible top button that says ignore for today or smth like that and i just end up turning it off\" (Dec 14, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yj11hm/))\n- \"every blocker extension lasted maybe 24 hours with me before i turned it off or uninstalled it mid-impulse.\" (same thread)\n- \"every blocker with a five minute break button failed me too, my half-asleep thumb just taps extend until 2am.\" (Dec 13, [r/digitalminimalism](https://www.reddit.com/r/digitalminimalism/comments/1yhycav/))\n\n### Friend-sent Reels as a paid feature\n- \"why would they put the reels send from friends as a payed option.\" (Dec 7, Google Play review of ScrollGuard by Spyrospan)\n- \"I just want to stop doomscrolling but I also want to be able to see what my friends send me.\" (same review)\n\n### When Instagram breaks, users blame the blocker\n- Meta outage, evening of Sun Dec 13 into early Mon Dec 14 CT. Instagram, Facebook, WhatsApp, Messenger and Threads failed to load for many users. BBC reports it was resolved by early Dec 14, lasting about three and a half hours. ([BBC](https://www.bbc.com/news/articles/ckedq7xpxql7o))\n- A Dec 13 r/ProductivityApps post blamed ScrollGuard for a blank Instagram. The poster's edit: it was the Meta outage, not ScrollGuard. ([r/ProductivityApps](https://www.reddit.com/r/ProductivityApps/comments/1ykf08h/))\n\n### Screen Time annoyance\n- A Dec 14 r/iphone post wants \"during downtime websites are defaulted to being always allowed like they were before\". No replies yet. ([r/iphone](https://www.reddit.com/r/iphone/comments/1ykisfc/))\n\n### Possibly promotional, not independent demand\nTwo Dec 13 threads came from the same account, with the same second account praising SocialLite in both. That second account's public history also includes vendor mentions in unrelated subs. No tie to SocialLite was confirmed. Do not treat these as independent demand.\n- \"Now i’m just a bit worried about logging in with third party app. Does that mess your instagram account at all?\" (Dec 13, [r/apps](https://www.reddit.com/r/apps/comments/1yjubk2/))\n- \"Being on the App Store doesn't really settle it, since the risk is handing your Instagram login to a third party in the first place. I'd keep 2FA on and check Instagram's login activity now and then\" (reply in that thread, from another user)\n- \"With Opal, it mostly felt like i was on a timer.\" and \"i think i have tried every blocking app that exists, and sociallite is by far the best\" (Dec 13, [r/IPhoneApps](https://www.reddit.com/r/IPhoneApps/comments/1yjzo6b/))\n- \"I remember stuff still slipping through when i switched to Safari with ScrollGuard.\" (same thread)\n\n### Patterns worth acting on\n1. FeedOff is new to our watch list. It was released Oct 1, 2026, and shipped v1.1.2 on Dec 14. It is a free iPhone app with almost the same pitch as ScrollFix (Instagram without Reels, Explore, suggested posts and ads, DMs kept, plus a Screen Time shield that blocks the real apps and points to FeedOff). Worth a closer look before the next pricing or listing decision. [App Store](https://apps.apple.com/us/app/feedoff-block-reels-shorts/id6815511380)\n2. Friend-sent Reels are a fault line. A Dec 7 ScrollGuard Play review is angry that watching Reels from friends is paid. A Dec 13 Reddit reply warns about the \"clip someone sent you\" loophole. minulo's Dec 7 update now opens only that one Reel. How ScrollFix handles a Reel sent in a DM is worth stating plainly on the listing.\n3. Login trust is still the live objection (the Dec 13 r/apps reply on handing an Instagram login to a third party, in a thread flagged possibly promotional; the Nov 30 ScrollGuard suspension review). The Meta outage on Dec 13 also showed users will blame their blocker when Instagram breaks.\n4. \"Remove the endless part, keep the messages\" showed up in user words again this week (Dec 13 r/digitalminimalism reply, Dec 12 chats post). That is ScrollFix's core message.\n5. Some SocialLite Reddit chatter this week may be seeded. Don't treat those two threads as independent demand signals.",
     "gtm_read": [
-      "Search for Dec 7 to 13 was 72 impressions and 2 clicks, up from 65 and 1. That included the first click on a guide from a non-brand search.",
-      "The week of Dec 14 records 5 paying subscribers and $9.30 MRR, flat, with no new trials since Nov 25.",
-      "Quora answers are on a 3-day rhythm. As of Dec 13, the Shorts question had about 13k views and the Reels question about 4.3k.",
-      "Ten creator emails are drafted in Shannon's Gmail and none have been sent.",
+      "RevenueCat on Dec 18: 4 active paying subscriptions, 1 active trial (1 new trial started Dec 17), $7.31 MRR. Last 28 days: $3.98 revenue, 30 new customers, 37 active users. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.",
+      "Google Search Console for scrollfixapp.com: 323 impressions and 4 clicks over the last 28 days (Nov 21 to Dec 18, finalized through Dec 16). Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16). Partial data shows 70 impressions and 1 click on Dec 17 and 21 impressions so far on Dec 18. The daily limit guide picked up 34 impressions at average position 8.7.",
+      "The sitemap has 19 guides, up from 14.",
+      "Quora: 7 live answers, including 2 posted Dec 18. 60 profile content views this month. New answers continue every 3 days.",
+      "14 unsent ScrollFix drafts are in Shannon's Gmail Drafts: 10 creator outreach emails and 4 editorial and directory pitches (9to5Mac, 148Apps, Indie Dev Monday, No Distractions).",
       "Reddit posting is blocked until Shannon turns on routing the browser through her computer.",
-      "On the morning of Dec 14, ScrollFix was on Google page 1 for 1 of 10 target questions, and no checked AI answer cited it. Fourteen guides were on the sitemap then. The daily limit guide was published later that day.",
-      "App Store downloads are not tracked yet."
+      "Shannon uploaded all 6 new App Store screenshots to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet. They go live with Shayaan's next build. The public listing is still v1.2.4.",
+      "SaaSHub was approved and went live Dec 16, verified (Officially verified details), with the full listing filled in. The Get Indie Apps tagline was updated Dec 16. A Dec 18 check found no other directory changes.",
+      "App Store downloads are not tracked yet. Shannon has App Store Connect access and still needs Apple ID sign-in and 2FA in our browser so Ryan can pull the pt campaign provider ID from App Analytics."
     ]
   }
 }
