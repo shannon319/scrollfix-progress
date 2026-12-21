@@ -1353,6 +1353,20 @@
             "channel": "Articles",
             "items": [
               {
+                "text": "Why YouTube's \"Show fewer Shorts\" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "Why YouTube's \"Show fewer Shorts\" button doesn't work",
+                    "url": "https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work"
+                  },
+                  {
+                    "label": "PR #31",
+                    "url": "https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/31"
+                  }
+                ]
+              },
+              {
                 "text": "How does Instagram's daily limit work, and does it stop Reels? (Dec 14)",
                 "tag": "new",
                 "links": [
