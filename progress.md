@@ -8,6 +8,9 @@ Last updated: 2026-12-21
 
 ## Done this week (week of Dec 14 to 20, 2026)
 
+- New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
+  - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
+  - [PR #31](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/31)
 - New: [How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work) (Dec 14)
 - New: [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram) (Dec 15)
 - New: [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels) (Dec 16)
@@ -223,6 +226,9 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Articles
 
+- New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
+  - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
+  - [PR #31](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/31)
 - New: [How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work) (Dec 14)
 - New: [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram) (Dec 15)
 - New: [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels) (Dec 16)
@@ -537,6 +543,9 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 #### This week
 
+- New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
+  - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
+  - [PR #31](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/31)
 - New: [How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work) (Dec 14)
 - New: [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram) (Dec 15)
 - New: [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels) (Dec 16)
