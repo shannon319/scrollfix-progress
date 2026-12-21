@@ -135,10 +135,15 @@ function weekHeading() {
   return "Done this week (week of Dec 14, 2026)";
 }
 
+function newestWeekLabel() {
+  return ((views().all_done || [])[0] && views().all_done[0].label) || "Week of Dec 14, 2026";
+}
+
 function renderDoneThisWeek() {
-  const articles = channelIn("Week of Dec 14, 2026", "Articles");
-  const summary = channelIn("Week of Dec 14, 2026", "Done this week");
-  const fresh = ((articles && articles.items) || []).filter((item) => item.tag === "new");
+  const label = newestWeekLabel();
+  const articles = channelIn(label, "Articles");
+  const summary = channelIn(label, "Done this week");
+  const fresh = (articles && articles.items) || [];
   const rest = (summary && summary.items) || [];
   const items = [...fresh, ...rest];
   if (!items.length) return '<p class="empty">Nothing finished this week.</p>';
@@ -338,10 +343,10 @@ function renderReddit() {
 }
 
 function renderSeo() {
-  const current = channelIn("Week of Dec 14, 2026", "Articles");
+  const current = channelIn(newestWeekLabel(), "Articles");
   const earlier = channelIn("Week of Dec 7 to 13", "Articles");
   const engine = channelIn("Week of Dec 7 to 13", "Content engine");
-  const backend = channelIn("Week of Dec 14, 2026", "Backend");
+  const backend = channelIn(newestWeekLabel(), "Backend");
   const lines = views().visibility || [];
   const check = lines.length
     ? `<section class="channel"><h3>Search and AI visibility</h3><ul class="plain">${lines.map((line) => `<li>${esc(line)}</li>`).join("")}</ul></section>`

@@ -4,59 +4,29 @@
 
 What's been done, what's in flight, and what needs a call.
 
-Last updated: 2026-12-18
+Last updated: 2026-12-21
 
-## Done this week (week of Dec 14, 2026)
+## Done this week (week of Dec 14 to 20, 2026)
 
-- New: New guide: How to stop Instagram Reels from auto scrolling (published Dec 18, 2026, catch-up for Dec 17).
-  - [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling)
-  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
-- New: New guide: Will blocking Instagram Reels just push me to YouTube Shorts? (published Dec 18, 2026, catch-up for Dec 18).
-  - [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts)
-  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
-- New: New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).
-  - [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
-  - [Pull request 26](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26)
-- New: New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
-  - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
-  - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
-- New: [New guide: How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work)
-- New: Quora: 2 new co-founder answers posted Dec 18 (catch-up for the paused Dec 16 run) on a high-traffic Instagram Explore question (about 195k views) and a YouTube Shorts permanently question (about 370k views). 7 answers total live, all verified up on Dec 18 with 0 comments and 0 moderation notices.
-  - [How do you delete the Explore feature on Instagram?](https://www.quora.com/How-do-you-delete-the-Explore-feature-on-Instagram/answer/Shannon-Kearns-32)
-  - [How do I remove shorts from YouTube permanently?](https://www.quora.com/How-do-I-remove-shorts-from-YouTube-permanently/answer/Shannon-Kearns-32)
-- New: Directories: SaaSHub approved and live Dec 16, verified (Officially verified details), full listing filled in. Get Indie Apps tagline updated Dec 16. Dec 18 check confirmed no other changes.
-  - [SaaSHub](https://www.saashub.com/scrollfix)
-  - [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels)
-- Weekly competitor and Reddit sweep
-- Search and AI visibility check: ScrollFix shows on Google page 1 for 1 of 10 target questions and isn't cited in any AI answer yet
-- Indexing: Dec 16 requests for the friends-only and opening-to-Reels guides, and Dec 18 requests for the two catch-up guides. Today's Search Console check shows 4 of this week's 5 guides as Submitted and indexed. How to see only friends' posts on Instagram is still URL is unknown to Google and is queued for a recheck.
-- Title, description, CTA and QR updates on guides
-- 6 new article ideas queued from real Reddit questions
-- New homepage launched at https://www.scrollfixapp.com/: scrollable Before/After feed demo, Save 16% annual pricing badge, the App Store review carousel (5.0 out of 5) and the simpler trial line "Free for 7 days, then $1.99 per month or $19.99 per year." in the hero and bottom call to action. Also on Dec 14: homepage FAQ refresh, plus setup, demo, and pricing clarifications (PRs 17 and 19 to 23).
-  - [https://www.scrollfixapp.com/](https://www.scrollfixapp.com/)
-  - [Landing page pull request](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24)
-- ScrollFix [LinkedIn company page](https://www.linkedin.com/company/scrollfix/) set up and branded: tagline, About, specialties, Visit website button, and a new banner with the app on a phone.
-- New App Store screenshots (6 images: Social media without the distractions, Instagram without Reels, YouTube without Shorts, Privacy and quality first, Hide ads and more, 60+ hours a month). Shannon uploaded all 6 to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet, so they go live with Shayaan's next build. Public listing is still v1.2.4.
+- New: [How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work) (Dec 14)
+- New: [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram) (Dec 15)
+- New: [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels) (Dec 16)
+- New: [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling) (Dec 18)
+- New: [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts) (Dec 18)
+- Updated: Editorial revisions across all 19 guides (PRs #29 and #30, Dec 19).
+  - [PR #29](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/29)
+  - [PR #30](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/30)
+- CTA: added App Store campaign tracking to ScrollFix download links site-wide ([PR #28](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/28), Dec 19).
+- Published 5 new guides and revised all 19 guides. Added App Store campaign tracking to download links.
+- Posted 2 new Quora answers (7 total live).
+- Resubmitted the sitemap and requested indexing for the final 2 unindexed guides. Queued 6 new evidence-backed long-tail topics.
+- ScrollFix v1.2.6 shipped on the App Store (9 US ratings, 5.0 stars).
 
 ## Up next week
 
-- New Quora answers continuing every 3 days.
-- Publish 5 new website guides, one each weekday
-- Submit all ScrollFix site pages to Google Search Console.
-- Finish the App Store optimization plan.
-- Weekly competitor and market sweep (Mondays)
-- Weekly check of where ScrollFix shows up in Google and AI answers
-- Update the App Store listing and screenshots to match the new brand, following App Store optimization best practices.
-- Make an App Store test plan.
-- Send creator and pitch emails (Shannon).
-- Retry App Comrade (their submit form is broken).
-- Plan a Product Hunt launch.
-- Write the top queued guide (Reels sent by friends).
-- Recheck indexing for the 2 new guides
-- Closer look at FeedOff
-- LinkedIn company posts, 2 a week, starting the week of Dec 21 (drafts first).
-- App Store test plan workshop drafted Dec 14, waiting on Shannon's review.
-- Recheck indexing for the friends-only guide (How to see only friends' posts on Instagram).
+- Rewrite titles and meta descriptions on the 3 highest-impression, low-CTR guides at position 5.5 to 7.1 (how-does-instagram-daily-limit-work, how-to-stop-instagram-opening-to-reels, how-to-stop-instagram-reels-from-auto-scrolling).
+- Refresh block-instagram-reels-iphone (position 26.1) and publish the next long-tail guides from the updated topic queue.
+- Sign in again to RevenueCat and App Store Connect to pull revenue and campaign-link download numbers.
 
 ## Human tasks
 
@@ -80,12 +50,20 @@ Add items here when they open. Remove an item only once it is resolved.
 - **Shannon:** OK to add links to the "how to block Instagram on iPhone" guide from the homepage and two related guides?
 - **Shannon:** Ask Shayaan to test the in-app paywall on a real iPhone: 1 new trial started Dec 17 out of 8 new customers in the last 7 days.
 - **Shannon:** Confirm "Undo" in your notes means UNDOOMED.
+- **Shannon:** Homepage headline pick (open).
+- **Shannon:** Sign in to RevenueCat (app.revenuecat.com/login) and App Store Connect (appstoreconnect.apple.com/login) in chat so weekly revenue and download numbers can be pulled.
 
 ## Log
 
 Activity log and everything recorded so far, newest first.
 
 Newest first. Entries with no date are listed after dated entries. Do not invent a date for them.
+
+### 2026-12-21: Week of Dec 14 to 20
+
+Workstream: Website guides (`website-guides`)
+
+5 new guides published and all 19 guides revised. 2 Quora answers posted (7 live). Sitemap resubmitted. ScrollFix v1.2.6 shipped (9 US ratings, 5.0 stars). Search: 437 impressions, 3 clicks, average position 7.4.
 
 ### 2026-12-18: Catch-up guides, Quora answers, and routines
 
@@ -235,6 +213,52 @@ Date: none
 Workstream: none
 
 Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, screen-capture reels, an alpha cohort, onboarding analytics, and a UT intern program.
+
+### Week of Dec 14 to 20, 2026
+
+#### Performance
+
+- Search (Dec 14 to 20 vs Dec 7 to 13): 437 impressions (+507% from 72), 3 clicks (vs 2), average position 7.4 (up from 21.9).
+- Revenue: RevenueCat and App Store Connect were unavailable this week.
+
+#### Articles
+
+- New: [How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work) (Dec 14)
+- New: [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram) (Dec 15)
+- New: [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels) (Dec 16)
+- New: [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling) (Dec 18)
+- New: [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts) (Dec 18)
+- Updated: Editorial revisions across all 19 guides (PRs #29 and #30, Dec 19).
+  - [PR #29](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/29)
+  - [PR #30](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/30)
+- CTA: added App Store campaign tracking to ScrollFix download links site-wide ([PR #28](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/28), Dec 19).
+
+#### Backend
+
+- Resubmitted sitemap.xml in Search Console on Dec 21 (31 URLs, up from 22).
+- Inspected all 19 guides: 17 of 19 indexed. Requested indexing Dec 21 for the remaining 2. 0 pending.
+  - [how-to-block-instagram-on-iphone](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone)
+  - [how-to-see-only-friends-posts-on-instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
+- Site changes: homepage demos, pricing, FAQ and review carousel updates (PRs #21 to #24, Dec 14) and App Store campaign tracking links (PR #28, Dec 19).
+  - [PR #21](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/21)
+  - [PR #24](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24)
+  - [PR #28](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/28)
+- App Store: ScrollFix v1.2.6 shipped Dec 21 (9 US ratings, 5.0 stars).
+
+#### Competitor analysis
+
+- SocialLite: US ratings 20,287 to 20,649 (+362, 4.65 stars). No new version (v3.1.8) or site pages. Newly cited in Google AI Overview for "hide instagram reels on iphone". Dec 19 reviews note lag and black screens while praising DM-sent Reels handling.
+- ScrollGuard: US ratings 194 to 207 (+13, 4.32 stars). No new iOS version (v1.3.1) or site pages. Jumped into Google top 3 and AI Overviews on 3 of 10 tracked queries.
+- UNDOOMED: US ratings 116 to 117 (+1, 4.36 stars). No new iOS version (v1.5.7) or English blog posts. First appearance in a Google AI Overview (YouTube Shorts).
+- Watchlist: FeedOff (free) at 25 US ratings (4.52). minulo shipped v1.0.28 Dec 17 (29 ratings). Fluid Friction appeared across 6 of 10 tracked search queries.
+- Search and AI visibility (10 tracked queries): ScrollFix holds 1 of 10 on Google page 1 (#3 for "filtered browser vs app blocker iphone", dropped from #8 on "hide instagram reels on iphone"). 0 of 10 in Google AI Overviews, Perplexity and ChatGPT.
+
+#### Done this week
+
+- Published 5 new guides and revised all 19 guides. Added App Store campaign tracking to download links.
+- Posted 2 new Quora answers (7 total live).
+- Resubmitted the sitemap and requested indexing for the final 2 unindexed guides. Queued 6 new evidence-backed long-tail topics.
+- ScrollFix v1.2.6 shipped on the App Store (9 US ratings, 5.0 stars).
 
 ### Week of Dec 14, 2026
 
@@ -420,30 +444,30 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 ### What's happening
 
-- RevenueCat on Dec 18: 4 active paying subscriptions, 1 active trial (1 new trial started Dec 17), $7.31 MRR. Last 28 days: $3.98 revenue, 30 new customers, 37 active users. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.
-- Google Search Console for scrollfixapp.com: 323 impressions and 4 clicks over the last 28 days (Nov 21 to Dec 18, finalized through Dec 16). Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16). Partial data shows 70 impressions and 1 click on Dec 17 and 21 impressions so far on Dec 18. The daily limit guide picked up 34 impressions at average position 8.7.
-- The sitemap has 19 guides, up from 14.
-- Quora: 7 live answers, including 2 posted Dec 18. 60 profile content views this month. New answers continue every 3 days.
+- Search for Dec 14 to 20: 437 impressions, up 507% from 72. 3 clicks, vs 2. Average position 7.4, up from 21.9.
+- RevenueCat and App Store Connect were unavailable this week, so revenue and download numbers were not pulled.
+- 5 new guides were published and all 19 guides were revised. App Store campaign tracking was added to download links.
+- 2 new Quora answers were posted. 7 answers are live.
+- ScrollFix v1.2.6 shipped Dec 21, with 9 US ratings and 5.0 stars.
+- On 10 tracked queries, ScrollFix holds 1 of 10 on Google page 1 and 0 of 10 in Google AI Overviews, Perplexity and ChatGPT.
 - 14 unsent ScrollFix drafts are in Shannon's Gmail Drafts: 10 creator outreach emails and 4 editorial and directory pitches (9to5Mac, 148Apps, Indie Dev Monday, No Distractions).
 - Reddit posting is blocked until Shannon turns on routing the browser through her computer.
-- Shannon uploaded all 6 new App Store screenshots to version 1.2.5 on Dec 15 (both iPhone sizes). Nothing submitted for review yet. They go live with Shayaan's next build. The public listing is still v1.2.4.
-- SaaSHub was approved and went live Dec 16, verified (Officially verified details), with the full listing filled in. The Get Indie Apps tagline was updated Dec 16. A Dec 18 check found no other directory changes.
-- App Store downloads are not tracked yet. Shannon has App Store Connect access and still needs Apple ID sign-in and 2FA in our browser so Ryan can pull the pt campaign provider ID from App Analytics.
+- App Store downloads are not tracked yet.
 
 ### Performance
 
-- **Search impressions and clicks:** 323 impressions and 4 clicks over the last 28 days
-  Nov 21 to Dec 18, finalized through Dec 16. Average position improved from 21.9 (Dec 7 to 13) to 11.1 (Dec 14 to 16). Partial data: 70 impressions and 1 click on Dec 17, and 21 impressions so far on Dec 18. The daily limit guide picked up 34 impressions at average position 8.7.
-  As of Dec 18, 2026. Source: Google Search Console (scrollfixapp.com)
-- **Paying subscribers:** 4 active paying subscriptions, 1 active trial, $7.31 MRR
-  1 new trial started Dec 17. Last 28 days: $3.98 revenue, 30 new customers, 37 active users. Last 7 days (Dec 12 to 18): 8 new customers, 1 new trial.
-  As of Dec 18, 2026. Source: RevenueCat
-- **App Store listing:** ScrollFix: Hide Shorts & Reels, v1.2.4, 8 US ratings, 5.0, free
-  Public listing is still v1.2.4. v1.2.4 was released Dec 12, 2026 (9:47 AM CT). The app first launched in Oct 2026. Screenshots for version 1.2.5 were uploaded Dec 15 and are not submitted for review. Ratings shown here are from the Dec 14 iTunes lookup.
-  As of Dec 18, 2026. Source: iTunes lookup
+- **Search impressions and clicks:** 437 impressions, 3 clicks, average position 7.4
+  Dec 14 to 20, vs Dec 7 to 13: 72 impressions, 2 clicks, average position 21.9. Impressions up 507%.
+  As of Dec 14 to 20, 2026. Source: Google Search Console
+- **Revenue:** Not available this week
+  RevenueCat and App Store Connect were unavailable this week.
+  As of Dec 14 to 20, 2026. Source: RevenueCat and App Store Connect
+- **App Store listing:** ScrollFix v1.2.6, 9 US ratings, 5.0 stars
+  v1.2.6 shipped Dec 21. The app first launched in Oct 2026.
+  As of Dec 21, 2026. Source: App Store
 - **Guides on the sitemap:** 19 guides
-  Up from 14.
-  As of Dec 18, 2026. Source: https://www.scrollfixapp.com/sitemap.xml
+  Sitemap resubmitted Dec 21 with 31 URLs, up from 22. 17 of 19 guides indexed.
+  As of Dec 21, 2026. Source: https://www.scrollfixapp.com/sitemap.xml
 - **App Store campaign links:** 54 tagged links mapped by source (site, guides, directories, creator outreach, pitches, Quora, Reddit)
   Downloads won't count until we have the App Store Connect provider ID.
   As of Dec 13, 2026. Source: Progress record
@@ -503,38 +527,34 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 #### Search and AI visibility
 
-- Checked Mon Dec 14, 2026, about 6:57 to 7:07 AM CT. Questions: 10 picked from the 14 guides on the sitemap and guides page.
-- Sources: Apify Google search scraper (google.com, US, English, desktop, page 1), Perplexity Sonar API, and an OpenAI search API used as a proxy for ChatGPT search. Consumer ChatGPT and perplexity.ai were not checked directly. Claude was not reachable.
-- Google page 1: ScrollFix on 1 of 10 questions. "How to hide Instagram Reels on iPhone" was #8 (scrollfixapp.com/guides/block-instagram-reels-iphone). A separate Google run a few minutes earlier did not show ScrollFix, so that rank is on the edge of page 1, not a stable ranking.
-- Google AI Overview appeared on the questions checked and did not cite ScrollFix.
-- Perplexity (Sonar API) did not cite ScrollFix. ChatGPT (OpenAI search API) did not cite ScrollFix.
-- The ScrollFix App Store listing appeared in none of the 10 Google page 1 results or AI answers.
-- DuckDuckGo, question 1 only, about 6:57 AM CT: ScrollFix was not in the top 10.
-- Of the named competitors: ScrollGuard appeared in Google AI Overview (questions 2 and 3) and Perplexity (question 1). SocialLite appeared only via a dev.to post title in Perplexity sources, and with one sec and Opal in one Google result title. UNDOOMED did not appear.
+- Checked for the week of Dec 14 to 20, 2026. 10 tracked queries.
+- ScrollFix holds 1 of 10 on Google page 1: #3 for "filtered browser vs app blocker iphone". It dropped from #8 on "hide instagram reels on iphone".
+- ScrollFix was in 0 of 10 Google AI Overviews, Perplexity answers and ChatGPT answers.
+- SocialLite was newly cited in a Google AI Overview for "hide instagram reels on iphone".
+- ScrollGuard jumped into the Google top 3 and AI Overviews on 3 of 10 tracked queries.
+- UNDOOMED made its first appearance in a Google AI Overview, for YouTube Shorts.
+- Fluid Friction appeared across 6 of 10 tracked search queries.
 
 #### This week
 
-- New: New guide: How to stop Instagram Reels from auto scrolling (published Dec 18, 2026, catch-up for Dec 17).
-  - [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling)
-  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
-- New: New guide: Will blocking Instagram Reels just push me to YouTube Shorts? (published Dec 18, 2026, catch-up for Dec 18).
-  - [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts)
-  - [Pull request 27](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/27)
-- New: New guide: How to stop Instagram opening to Reels (published Dec 16, 2026).
-  - [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels)
-  - [Pull request 26](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/26)
-- New: New guide: How to see only friends' posts on Instagram (published Dec 15, 2026). Covers Instagram's Following and Favorites feeds, why Following doesn't stay on, the 30-day snooze for suggested posts, and ScrollFix as the iPhone option. Three existing guides now link to it.
-  - [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
-  - [Pull request 25](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/25)
-- New: [New guide: How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work)
-- Updated: [Turn off YouTube recommendations on iPhone](https://www.scrollfixapp.com/guides/youtube-without-recommendations), new title and description
-- Updated: [Turn off YouTube Shorts on iPhone](https://www.scrollfixapp.com/guides/disable-youtube-shorts-iphone), new title and description
-- Updated: [Can Screen Time block only Reels or Shorts?](https://www.scrollfixapp.com/guides/screen-time-reels-shorts), new title and description
-- Updated: [Hide Instagram Explore and suggested posts on iPhone](https://www.scrollfixapp.com/guides/hide-instagram-explore-suggested-posts), new title and description
-- Updated: [Why you can't fully turn off YouTube Shorts](https://www.scrollfixapp.com/guides/why-cant-you-turn-off-youtube-shorts), new CTA headline
-- YouTube guides now have YouTube-specific CTA headlines, and every guide's end card has a QR code for desktop readers.
-- Requested Google indexing for the 2 guides Google hadn't found yet (how-to-block-instagram-on-iphone, stop-scrolling-in-bed). The other 12 guides are on Google.
-- Shipped title, description, CTA and QR changes to the site.
+- New: [How does Instagram's daily limit work, and does it stop Reels?](https://www.scrollfixapp.com/guides/how-does-instagram-daily-limit-work) (Dec 14)
+- New: [How to see only friends' posts on Instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram) (Dec 15)
+- New: [How to stop Instagram opening to Reels](https://www.scrollfixapp.com/guides/how-to-stop-instagram-opening-to-reels) (Dec 16)
+- New: [How to stop Instagram Reels from auto scrolling](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-auto-scrolling) (Dec 18)
+- New: [Will blocking Instagram Reels just push me to YouTube Shorts?](https://www.scrollfixapp.com/guides/will-blocking-reels-push-me-to-youtube-shorts) (Dec 18)
+- Updated: Editorial revisions across all 19 guides (PRs #29 and #30, Dec 19).
+  - [PR #29](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/29)
+  - [PR #30](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/30)
+- CTA: added App Store campaign tracking to ScrollFix download links site-wide ([PR #28](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/28), Dec 19).
+- Resubmitted sitemap.xml in Search Console on Dec 21 (31 URLs, up from 22).
+- Inspected all 19 guides: 17 of 19 indexed. Requested indexing Dec 21 for the remaining 2. 0 pending.
+  - [how-to-block-instagram-on-iphone](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone)
+  - [how-to-see-only-friends-posts-on-instagram](https://www.scrollfixapp.com/guides/how-to-see-only-friends-posts-on-instagram)
+- Site changes: homepage demos, pricing, FAQ and review carousel updates (PRs #21 to #24, Dec 14) and App Store campaign tracking links (PR #28, Dec 19).
+  - [PR #21](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/21)
+  - [PR #24](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/24)
+  - [PR #28](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/28)
+- App Store: ScrollFix v1.2.6 shipped Dec 21 (9 US ratings, 5.0 stars).
 
 #### Guides already published
 
@@ -619,6 +639,32 @@ Two Dec 13 threads came from the same account, with the same second account prai
 5. Some SocialLite Reddit chatter this week may be seeded. Don't treat those two threads as independent demand signals.
 
 ## Competitor analysis
+
+### Weekly sweep: Dec 21, 2026
+
+Changes since the Dec 14 sweep.
+
+### SocialLite
+- US ratings 20,287 to 20,649 (+362), 4.65 stars. No new version (v3.1.8) or site pages.
+- Newly cited in Google AI Overview for "hide instagram reels on iphone".
+- Dec 19 reviews note lag and black screens, while praising how it handles Reels sent in DMs.
+
+### ScrollGuard
+- US ratings 194 to 207 (+13), 4.32 stars. No new iOS version (v1.3.1) or site pages.
+- Jumped into the Google top 3 and AI Overviews on 3 of 10 tracked queries.
+
+### UNDOOMED
+- US ratings 116 to 117 (+1), 4.36 stars. No new iOS version (v1.5.7) or English blog posts.
+- First appearance in a Google AI Overview, for YouTube Shorts.
+
+### Watchlist
+- FeedOff is still on the watch list. It was released Oct 1, 2026. Free app, now 25 US ratings, 4.52.
+- minulo shipped v1.0.28 on Dec 17. 29 ratings.
+- Fluid Friction appeared across 6 of 10 tracked search queries.
+
+### Search and AI visibility
+- ScrollFix holds 1 of 10 tracked queries on Google page 1: #3 for "filtered browser vs app blocker iphone". It dropped from #8 on "hide instagram reels on iphone".
+- 0 of 10 in Google AI Overviews, Perplexity and ChatGPT.
 
 ### Weekly sweep: Dec 14, 2026
 

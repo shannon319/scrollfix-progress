@@ -301,8 +301,8 @@ if (!views) {
     ? `Done this week (${weekLabel.replace(/^Week of /, "week of ")})`
     : "Done this week (week of Dec 14, 2026)";
   lines.push(`## ${doneHeading}`, "");
-  const fresh = ((weekChannel("Week of Dec 14, 2026", "Articles") || {}).items || []).filter((item) => item.tag === "new");
-  const summary = (weekChannel("Week of Dec 14, 2026", "Done this week") || {}).items || [];
+  const fresh = ((weekChannel(weekLabel, "Articles") || {}).items || []);
+  const summary = (weekChannel(weekLabel, "Done this week") || {}).items || [];
   for (const item of [...fresh, ...summary]) lines.push(...viewItemLines(item));
   lines.push("");
 
@@ -380,9 +380,10 @@ if (views) {
   lines.push("", "### SEO/AEO", "", "#### Search and AI visibility", "");
   for (const line of views.visibility || []) lines.push(`- ${line}`);
   lines.push("", "#### This week", "");
-  const articles = weekChannel("Week of Dec 14, 2026", "Articles");
+  const reportWeek = (views.all_done || [])[0] && views.all_done[0].label;
+  const articles = weekChannel(reportWeek, "Articles");
   if (articles) for (const item of articles.items || []) lines.push(...viewItemLines(item));
-  const backend = weekChannel("Week of Dec 14, 2026", "Backend");
+  const backend = weekChannel(reportWeek, "Backend");
   if (backend) for (const item of backend.items || []) lines.push(...viewItemLines(item));
   lines.push("", "#### Guides already published", "");
   const earlier = weekChannel("Week of Dec 7 to 13", "Articles");
