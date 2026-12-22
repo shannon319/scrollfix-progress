@@ -8,6 +8,7 @@ Last updated: 2026-12-21
 
 ## Done this week (week of Dec 14 to 20, 2026)
 
+- New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
 - New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
   - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
   - [PR #31](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/31)
@@ -226,6 +227,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Articles
 
+- New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
 - New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
   - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
   - [PR #31](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/31)
@@ -543,6 +545,7 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 #### This week
 
+- New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
 - New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
   - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
   - [PR #31](https://github.com/ScrollFixApp/scroll-fix-landing-page/pull/31)
