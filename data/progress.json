@@ -1353,6 +1353,16 @@
             "channel": "Articles",
             "items": [
               {
+                "text": "How to make YouTube boring on iPhone (Dec 22)",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "How to make YouTube boring on iPhone",
+                    "url": "https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone"
+                  }
+                ]
+              },
+              {
                 "text": "Why YouTube's \"Show fewer Shorts\" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.",
                 "tag": "new",
                 "links": [
