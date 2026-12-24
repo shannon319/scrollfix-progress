@@ -4,10 +4,11 @@
 
 What's been done, what's in flight, and what needs a call.
 
-Last updated: 2026-12-21
+Last updated: 2026-12-24
 
 ## Done this week (week of Dec 14 to 20, 2026)
 
+- Updated: [How to restrict or block Instagram on iPhone (3 ways)](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone) (Updated Dec 24, 2026). Refreshed for iOS 27 first (Time Allowances & Screen Time Schedule) plus iOS 26, cleaned up editorial copy and tracked App Store link, added 3 new incoming cross-links, and requested Google indexing. Demand evidence: 156 Google Search Console impressions over the last 90 days (54 for "how to restrict instagram on iphone", 39 for "how to block instagram on iphone", 38 for "block instagram on iphone", plus variants).
 - New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
 - New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
   - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
@@ -227,6 +228,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Articles
 
+- Updated: [How to restrict or block Instagram on iPhone (3 ways)](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone) (Updated Dec 24, 2026). Refreshed for iOS 27 first (Time Allowances & Screen Time Schedule) plus iOS 26, cleaned up editorial copy and tracked App Store link, added 3 new incoming cross-links, and requested Google indexing. Demand evidence: 156 Google Search Console impressions over the last 90 days (54 for "how to restrict instagram on iphone", 39 for "how to block instagram on iphone", 38 for "block instagram on iphone", plus variants).
 - New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
 - New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
   - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
@@ -545,6 +547,7 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 #### This week
 
+- Updated: [How to restrict or block Instagram on iPhone (3 ways)](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone) (Updated Dec 24, 2026). Refreshed for iOS 27 first (Time Allowances & Screen Time Schedule) plus iOS 26, cleaned up editorial copy and tracked App Store link, added 3 new incoming cross-links, and requested Google indexing. Demand evidence: 156 Google Search Console impressions over the last 90 days (54 for "how to restrict instagram on iphone", 39 for "how to block instagram on iphone", 38 for "block instagram on iphone", plus variants).
 - New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
 - New: Why YouTube's "Show fewer Shorts" button doesn't work (Dec 21). Cross-linked with 4 outgoing guides and 3 incoming guides.
   - [Why YouTube's "Show fewer Shorts" button doesn't work](https://www.scrollfixapp.com/guides/why-youtube-show-fewer-shorts-doesnt-work)
