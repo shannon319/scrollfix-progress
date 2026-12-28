@@ -435,7 +435,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 - [Get Indie Apps](https://getindieapps.com/app/scrollfix-hide-shorts-and-reels): live Dec 12, tagline updated Dec 16
 - Indie Apps: live Dec 12
 - Plinth: accepted Dec 12; website fix requested Dec 13, no reply; public collection links to App Store only
-- Hand Daily: in review
+- Hand Daily: closed/declined Dec 28
 - Digital Minimalist: in review
 - Swipe: submitted Dec 13, shortlist
 - App Comrade: not submitted, form broken
