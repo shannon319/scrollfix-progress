@@ -8,6 +8,7 @@ Last updated: 2026-12-25
 
 ## Done this week (week of Dec 14 to 20, 2026)
 
+- New: Published guide: [Does scrolling affect your sleep? What the research says](https://www.scrollfixapp.com/guides/does-scrolling-affect-sleep) (Dec 30, 2026). Lane: top-of-funnel awareness. Demand: Google autocomplete for 'does scrolling affect' shows 'does scrolling affect sleep' (Dec 30). Inbound links added from stop-scrolling-in-bed, how-to-break-a-doomscrolling-habit, why-are-instagram-reels-so-addictive.
 - New: [How to stop Instagram Reels from showing random things](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-showing-random-things) (December 25, 2026)
 - Updated: [How to restrict or block Instagram on iPhone (3 ways)](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone) (Updated Dec 24, 2026). Refreshed for iOS 27 first (Time Allowances & Screen Time Schedule) plus iOS 26, cleaned up editorial copy and tracked App Store link, added 3 new incoming cross-links, and requested Google indexing. Demand evidence: 156 Google Search Console impressions over the last 90 days (54 for "how to restrict instagram on iphone", 39 for "how to block instagram on iphone", 38 for "block instagram on iphone", plus variants).
 - New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
@@ -229,6 +230,7 @@ Still planned: onboarding UX, GTM, App Store Optimization, micro-influencers, sc
 
 #### Articles
 
+- New: Published guide: [Does scrolling affect your sleep? What the research says](https://www.scrollfixapp.com/guides/does-scrolling-affect-sleep) (Dec 30, 2026). Lane: top-of-funnel awareness. Demand: Google autocomplete for 'does scrolling affect' shows 'does scrolling affect sleep' (Dec 30). Inbound links added from stop-scrolling-in-bed, how-to-break-a-doomscrolling-habit, why-are-instagram-reels-so-addictive.
 - New: [How to stop Instagram Reels from showing random things](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-showing-random-things) (December 25, 2026)
 - Updated: [How to restrict or block Instagram on iPhone (3 ways)](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone) (Updated Dec 24, 2026). Refreshed for iOS 27 first (Time Allowances & Screen Time Schedule) plus iOS 26, cleaned up editorial copy and tracked App Store link, added 3 new incoming cross-links, and requested Google indexing. Demand evidence: 156 Google Search Console impressions over the last 90 days (54 for "how to restrict instagram on iphone", 39 for "how to block instagram on iphone", 38 for "block instagram on iphone", plus variants).
 - New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
@@ -549,6 +551,7 @@ Blocked. Waiting on Shannon to turn on routing the browser through her computer.
 
 #### This week
 
+- New: Published guide: [Does scrolling affect your sleep? What the research says](https://www.scrollfixapp.com/guides/does-scrolling-affect-sleep) (Dec 30, 2026). Lane: top-of-funnel awareness. Demand: Google autocomplete for 'does scrolling affect' shows 'does scrolling affect sleep' (Dec 30). Inbound links added from stop-scrolling-in-bed, how-to-break-a-doomscrolling-habit, why-are-instagram-reels-so-addictive.
 - New: [How to stop Instagram Reels from showing random things](https://www.scrollfixapp.com/guides/how-to-stop-instagram-reels-from-showing-random-things) (December 25, 2026)
 - Updated: [How to restrict or block Instagram on iPhone (3 ways)](https://www.scrollfixapp.com/guides/how-to-block-instagram-on-iphone) (Updated Dec 24, 2026). Refreshed for iOS 27 first (Time Allowances & Screen Time Schedule) plus iOS 26, cleaned up editorial copy and tracked App Store link, added 3 new incoming cross-links, and requested Google indexing. Demand evidence: 156 Google Search Console impressions over the last 90 days (54 for "how to restrict instagram on iphone", 39 for "how to block instagram on iphone", 38 for "block instagram on iphone", plus variants).
 - New: [How to make YouTube boring on iPhone](https://www.scrollfixapp.com/guides/how-to-make-youtube-boring-on-iphone) (Dec 22)
