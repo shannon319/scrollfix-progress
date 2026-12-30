@@ -1078,6 +1078,16 @@
         "channel": "Articles",
         "items": [
           {
+            "text": "Published guide: Does scrolling affect your sleep? What the research says (Dec 30, 2026). Lane: top-of-funnel awareness. Demand: Google autocomplete for 'does scrolling affect' shows 'does scrolling affect sleep' (Dec 30). Inbound links added from stop-scrolling-in-bed, how-to-break-a-doomscrolling-habit, why-are-instagram-reels-so-addictive.",
+            "tag": "new",
+            "links": [
+              {
+                "label": "Does scrolling affect your sleep? What the research says",
+                "url": "https://www.scrollfixapp.com/guides/does-scrolling-affect-sleep"
+              }
+            ]
+          },
+          {
             "text": "How to stop Instagram Reels from showing random things (December 25, 2026)",
             "tag": "new",
             "links": [
@@ -1382,6 +1392,16 @@
           {
             "channel": "Articles",
             "items": [
+              {
+                "text": "Published guide: Does scrolling affect your sleep? What the research says (Dec 30, 2026). Lane: top-of-funnel awareness. Demand: Google autocomplete for 'does scrolling affect' shows 'does scrolling affect sleep' (Dec 30). Inbound links added from stop-scrolling-in-bed, how-to-break-a-doomscrolling-habit, why-are-instagram-reels-so-addictive.",
+                "tag": "new",
+                "links": [
+                  {
+                    "label": "Does scrolling affect your sleep? What the research says",
+                    "url": "https://www.scrollfixapp.com/guides/does-scrolling-affect-sleep"
+                  }
+                ]
+              },
               {
                 "text": "How to stop Instagram Reels from showing random things (December 25, 2026)",
                 "tag": "new",
